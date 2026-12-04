@@ -1559,14 +1559,20 @@ async function loadHrisPlans() {
     const res = await fetch('https://hris.teknomedis.com/api/signup/plans');
     const data = await res.json();
     // /api/signup/plans returns { plans: { starter: {...}, basic: {...}, ... } }
+    // 4 Des 2026: tenant baru = paket OTOMATIS (otomatis + dari/sampai; ≤50 Rp 7.000 / 51+ Rp 5.000) — HRIS hanya
+    // mengirim paket ini bila aktif (tanpa dobel Growth/Pro) + opsi kontrak_1_tahun. Tanpa itu → kartu lama.
     const plansObj = data.plans || {};
+    const kontrak = data.kontrak_1_tahun || null;
     const plans = Object.entries(plansObj).map(([code, p]) => ({
       code,
       name: p.name,
       price: p.price_per_employee || p.price_monthly,
       employee_limit: p.employee_limit,
       features: p.features || [],
-    })).sort((a, b) => (a.price||0) - (b.price||0));
+      otomatis: !!p.otomatis,
+      dari: p.dari,
+      sampai: p.sampai,
+    })).sort((a, b) => (a.otomatis && b.otomatis) ? ((a.dari||0) - (b.dari||0)) : ((a.price||0) - (b.price||0)));
     if (!plans.length) throw new Error('Empty plans');
     // "POPULER" = plan kedua termurah kalau ada 3+, kalau cuma 2 pilih yg kedua
     const popularIdx = plans.length >= 3 ? 1 : (plans.length - 1);
@@ -1574,12 +1580,15 @@ async function loadHrisPlans() {
     grid.innerHTML = plans.map((p, i) => {
       const popular = i === popularIdx && plans.length > 2;
       const unlimited = !p.employee_limit || p.employee_limit >= 999;
+      const rentang = p.sampai ? `${p.dari}–${p.sampai} karyawan` : `${p.dari} karyawan ke atas`;
+      const kontrakLi = (p.otomatis && kontrak && kontrak.tarif && p.price > kontrak.tarif)
+        ? `<li>Kontrak 1 tahun: Rp ${fmtRp(kontrak.tarif)}/karyawan (bayar di muka)</li>` : '';
       const hubUrl = withAffiliateRef(`https://hub.teknomedis.com?product=hris&plan=${encodeURIComponent(p.code || '')}`);
       return `
         <div class="price-card${popular ? ' popular' : ''}">
           ${popular ? '<div class="popular-badge">POPULER</div>' : ''}
           <div class="price-name">${p.name}</div>
-          <div class="price-desc">${unlimited ? 'Unlimited karyawan' : 'Maks ' + p.employee_limit + ' karyawan'}</div>
+          <div class="price-desc">${p.otomatis ? rentang : (unlimited ? 'Unlimited karyawan' : 'Maks ' + p.employee_limit + ' karyawan')}</div>
           <div class="price-amount">${fmtRp(p.price)}</div>
           <div class="price-period">/pegawai/bln</div>
           <ul class="price-features">
@@ -1587,8 +1596,8 @@ async function loadHrisPlans() {
             <li>Payroll PPh21 TER otomatis</li>
             <li>Cuti berjenjang + approval direktur</li>
             <li>Reimbursement + tukar shift</li>
-            <li>${unlimited ? 'Unlimited karyawan + Priority Support' : 'Max ' + p.employee_limit + ' karyawan aktif'}</li>
-            <li>Billing per karyawan aktif</li>
+            <li>${p.otomatis ? 'Tarif otomatis ikut jumlah karyawan aktif' : (unlimited ? 'Unlimited karyawan + Priority Support' : 'Max ' + p.employee_limit + ' karyawan aktif')}</li>
+            <li>Billing per karyawan aktif</li>${kontrakLi}
           </ul>
           <a href="${hubUrl}" target="_blank" class="btn-price ${popular ? 'btn-price-primary' : 'btn-price-outline'}">Beli via Hub</a>
         </div>

@@ -9,18 +9,18 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta name="theme-color" content="#0a2042">
 <title>TeknoMedis — Solusi Digital untuk Rumah Sakit & Klinik</title>
-<meta name="description" content="TeknoMedis menyediakan software profesional untuk manajemen rumah sakit dan klinik.">
+<meta name="description" content="TeknoMedis menyediakan software profesional untuk rumah sakit, klinik, dan usaha: TeknoMedis Care, TeknoMedis ChatBot, dan Cekrek untuk absensi, SDM &amp; penggajian.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TeknoMedis">
 <meta property="og:title" content="TeknoMedis — Solusi Digital untuk Rumah Sakit &amp; Klinik">
-<meta property="og:description" content="Software profesional untuk manajemen rumah sakit dan klinik: rekam medis, telemedicine, dan HRIS.">
+<meta property="og:description" content="Software profesional untuk rumah sakit, klinik, dan usaha: telemedicine, chatbot AI WhatsApp, serta absensi, SDM &amp; penggajian (Cekrek).">
 <meta property="og:image" content="https://www.teknomedis.com/assets/og-teknomedis.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://www.teknomedis.com/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="TeknoMedis — Solusi Digital untuk Rumah Sakit &amp; Klinik">
-<meta name="twitter:description" content="Software profesional untuk manajemen rumah sakit dan klinik.">
+<meta name="twitter:description" content="Software profesional untuk rumah sakit, klinik, dan usaha — termasuk Cekrek untuk absensi, SDM &amp; penggajian.">
 <meta name="twitter:image" content="https://www.teknomedis.com/assets/og-teknomedis.png">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -341,6 +341,169 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
   .price-mode-toggle{width:100%}
   .pmt-btn{flex:1}
 }
+
+/* ===== CEKREK (sorotan beranda + halaman produk #cekrek) — warna merek Cekrek ===== */
+:root{--ck:#EA580C;--ck-tua:#C2410C;--ck-tinta:#1B1F2A;--ck-krem:#FFF4EC;--ck-abu:#5B6170}
+.ck-btns{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.ck-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:10px;font-weight:700;font-size:14.5px;cursor:pointer;border:none;font-family:inherit;text-decoration:none;transition:transform .15s,box-shadow .15s,background .15s}
+.ck-btn svg{width:18px;height:18px;flex-shrink:0}
+.ck-btn-utama{background:var(--ck);color:var(--ck-tinta)}
+.ck-btn-utama:hover{background:#f97316;color:var(--ck-tinta);transform:translateY(-1px);box-shadow:0 8px 22px rgba(234,88,12,.35)}
+.ck-btn-garis{background:rgba(255,255,255,.07);color:#fff;border:1.5px solid rgba(255,255,255,.28)}
+.ck-btn-garis:hover{background:rgba(255,255,255,.14);color:#fff}
+.ck-btn-terang{background:#fff;color:var(--ck-tinta);border:1.5px solid var(--border)}
+.ck-btn-terang:hover{border-color:var(--ck);color:var(--ck-tua)}
+.ck-browser{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 22px 56px rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.12)}
+.ck-browser-bar{height:26px;background:#eef2f7;display:flex;align-items:center;gap:6px;padding:0 12px;border-bottom:1px solid #e2e8f0}
+.ck-browser-bar i{width:9px;height:9px;border-radius:50%;background:#cbd5e1;display:block}
+.ck-browser img,.ck-hp img{display:block;width:100%;height:auto}
+.ck-hp{border-radius:24px;border:7px solid #111827;overflow:hidden;background:#111827;box-shadow:0 16px 36px rgba(15,23,42,.28)}
+/* sorotan di beranda */
+.ck-teaser{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center;background:radial-gradient(700px 320px at 90% 0%,rgba(234,88,12,.30),transparent 60%),linear-gradient(150deg,#1B1F2A 0%,#2a1a10 60%,#3b1a08 100%);color:#fff;border-radius:20px;padding:36px;overflow:hidden}
+.ck-teaser-logo{height:40px;width:auto;display:block;margin-bottom:14px}
+.ck-teaser .ck-baru{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:#fed7aa;background:rgba(234,88,12,.18);border:1px solid rgba(234,88,12,.4);padding:3px 10px;border-radius:999px;margin-bottom:12px}
+.ck-teaser h3{font-size:26px;font-weight:800;line-height:1.25;margin-bottom:10px}
+.ck-teaser p{font-size:14.5px;line-height:1.75;color:rgba(255,255,255,.75);margin-bottom:20px}
+.ck-teaser-visual{position:relative;padding:0 0 18px}
+.ck-teaser-visual .ck-hp{position:absolute;right:-6px;bottom:0;width:30%;border-width:5px;border-radius:18px}
+/* halaman produk */
+#page-cekrek{background:#fff}
+#page-cekrek section{scroll-margin-top:130px}
+.ck-hero{background:radial-gradient(900px 420px at 88% 8%,rgba(234,88,12,.30),transparent 60%),linear-gradient(160deg,#1B1F2A 0%,#24170f 55%,#3b1a08 100%);color:#fff;padding:112px 0 64px;overflow:hidden}
+.ck-hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:center}
+.ck-kembali{display:inline-flex;align-items:center;gap:6px;background:none;border:none;color:rgba(255,255,255,.55);font-family:inherit;font-size:13px;cursor:pointer;padding:0;margin-bottom:22px}
+.ck-kembali:hover{color:#fff}
+.ck-logo{height:46px;width:auto;display:block;margin-bottom:18px}
+.ck-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.4px;color:#fed7aa;background:rgba(234,88,12,.16);border:1px solid rgba(234,88,12,.35);padding:5px 12px;border-radius:999px;margin-bottom:16px}
+.ck-hero h1{font-size:40px;line-height:1.15;font-weight:800;letter-spacing:-.5px;margin-bottom:16px}
+.ck-hero h1 span{color:#fb923c}
+.ck-lead{font-size:16px;line-height:1.75;color:rgba(255,255,255,.76);margin-bottom:24px}
+.ck-store{display:flex;gap:10px 16px;flex-wrap:wrap;align-items:center;margin-top:18px;font-size:13px;color:rgba(255,255,255,.62)}
+.ck-store a{color:#fed7aa;font-weight:600}
+.ck-store a.ck-play{display:inline-flex;align-items:center;gap:8px;background:#000;border:1px solid rgba(255,255,255,.3);color:#fff;padding:8px 14px;border-radius:10px;font-weight:700;font-size:13px}
+.ck-store a.ck-play svg{width:16px;height:16px}
+.ck-trust{display:flex;gap:8px 18px;flex-wrap:wrap;margin-top:20px;font-size:12.5px;color:rgba(255,255,255,.62)}
+.ck-visual{position:relative;padding-bottom:26px}
+.ck-visual .ck-hp{position:absolute;right:-8px;bottom:0;width:31%;border-width:6px;border-radius:22px;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.ck-caption{font-size:11.5px;color:rgba(255,255,255,.45);margin-top:10px}
+.ck-subnav{position:sticky;top:72px;z-index:50;background:rgba(255,255,255,.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.ck-subnav-inner{display:flex;gap:2px;overflow-x:auto;padding:8px 24px;max-width:1100px;margin:0 auto;scrollbar-width:none}
+.ck-subnav-inner::-webkit-scrollbar{display:none}
+.ck-subnav button{flex-shrink:0;background:none;border:none;font-family:inherit;font-size:13px;font-weight:600;color:var(--text2);padding:7px 12px;border-radius:8px;cursor:pointer;white-space:nowrap}
+.ck-subnav button:hover{background:var(--ck-krem);color:var(--ck-tua)}
+.ck-subnav button.ck-sub-cta{margin-left:auto;background:var(--ck);color:var(--ck-tinta)}
+.ck-fakta{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:40px}
+.ck-fakta div{background:var(--ck-krem);border:1px solid #fed7aa;border-radius:14px;padding:16px 18px}
+.ck-fakta b{display:block;font-size:19px;color:var(--ck-tinta);font-weight:800;line-height:1.25}
+.ck-fakta span{font-size:12.5px;color:var(--ck-abu)}
+.ck-head{margin-bottom:28px}
+.ck-head.tengah{text-align:center}
+.ck-head.tengah .ck-desk{margin-left:auto;margin-right:auto}
+.ck-tag{display:inline-block;background:var(--ck-krem);color:var(--ck-tua);font-size:11px;font-weight:800;padding:4px 12px;border-radius:20px;margin-bottom:12px;letter-spacing:.8px;text-transform:uppercase}
+.ck-judul{font-size:30px;font-weight:800;color:var(--ck-tinta);letter-spacing:-.3px;line-height:1.2}
+.ck-desk{font-size:15px;color:var(--text2);margin-top:10px;max-width:660px;line-height:1.7}
+.ck-grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ck-kartu{background:#fff;border:1px solid var(--border);border-radius:14px;padding:20px}
+.ck-kartu h4{font-size:15px;font-weight:700;color:var(--ck-tinta);margin:12px 0 6px}
+.ck-kartu p{font-size:13.5px;color:var(--text2);line-height:1.65}
+.ck-ikon{width:38px;height:38px;border-radius:10px;background:var(--ck-krem);color:var(--ck-tua);display:flex;align-items:center;justify-content:center}
+.ck-ikon svg{width:20px;height:20px}
+.ck-pita{margin-top:22px;padding:16px 20px;border-radius:12px;background:var(--ck-krem);border:1px solid #fed7aa;color:#7c2d12;font-size:14.5px;line-height:1.65;text-align:center}
+.ck-tiga{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ck-tiga .ck-kartu{border-top:4px solid var(--ck)}
+.ck-baris{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;padding:40px 0;border-top:1px solid var(--bg3)}
+.ck-baris:first-child{border-top:none;padding-top:8px}
+.ck-baris.balik .ck-baris-teks{order:2}
+.ck-baris h3{font-size:24px;font-weight:800;color:var(--ck-tinta);margin-bottom:10px;line-height:1.25}
+.ck-baris .ck-sub{font-size:14.5px;color:var(--text2);margin-bottom:16px;line-height:1.7}
+.ck-poin{list-style:none;display:flex;flex-direction:column;gap:10px}
+.ck-poin li{position:relative;padding-left:26px;font-size:14px;line-height:1.6;color:var(--text)}
+.ck-poin li::before{content:'';position:absolute;left:0;top:3px;width:17px;height:17px;border-radius:50%;background:var(--ck-krem) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C2410C' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/10px no-repeat;border:1.5px solid var(--ck)}
+.ck-poin li b{color:var(--ck-tinta)}
+.ck-poin.kecil li{font-size:13px}
+.ck-gambar{display:flex;gap:18px;justify-content:center;align-items:flex-end}
+.ck-gambar .ck-browser{box-shadow:0 18px 44px rgba(15,23,42,.16);border:1px solid var(--border)}
+.ck-gambar .ck-hp{width:min(250px,48%);flex-shrink:0}
+.ck-gambar.dua .ck-browser{flex:1;min-width:0}
+.ck-gambar.dua .ck-hp{width:28%}
+.ck-ket{font-size:11.5px;color:var(--text3);text-align:center;margin-top:10px}
+.ck-lain{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:8px}
+.ck-lain div{background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:12px 14px;font-size:13px;color:var(--text);line-height:1.5}
+.ck-lain b{display:block;color:var(--ck-tinta);font-size:13.5px;margin-bottom:2px}
+.ck-mode{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.ck-mode-kartu{border-radius:16px;padding:24px;border:1.5px solid var(--border);background:#fff}
+.ck-mode-kartu h3{font-size:19px;font-weight:800;color:var(--ck-tinta);margin-bottom:4px}
+.ck-mode-kartu > p{font-size:13.5px;color:var(--text2);margin-bottom:14px;line-height:1.6}
+.ck-mode-kartu.umum{border-color:#fed7aa;background:linear-gradient(180deg,#fff7ed,#fff 60%)}
+.ck-mode-kartu.faskes{border-color:#99f6e4;background:linear-gradient(180deg,#f0fdfa,#fff 60%)}
+.ck-label{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;padding:3px 9px;border-radius:8px;margin-bottom:10px}
+.ck-mode-kartu.umum .ck-label{background:#ffedd5;color:#9a3412}
+.ck-mode-kartu.faskes .ck-label{background:#ccfbf1;color:#115e59}
+.ck-harga{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.ck-harga-kartu{background:#fff;border:1.5px solid var(--border);border-radius:16px;padding:26px;position:relative}
+.ck-harga-kartu.sorot{border-color:var(--ck);box-shadow:0 10px 30px rgba(234,88,12,.12)}
+.ck-label-sorot{position:absolute;top:-11px;left:50%;transform:translateX(-50%);background:var(--ck);color:var(--ck-tinta);font-size:10.5px;font-weight:800;padding:3px 12px;border-radius:10px;white-space:nowrap;letter-spacing:.4px}
+.ck-harga-nama{font-size:15px;font-weight:700;color:var(--ck-tinta)}
+.ck-harga-angka{font-size:34px;font-weight:800;color:var(--ck-tinta);margin:10px 0 4px;line-height:1}
+.ck-harga-satuan{font-size:12.5px;color:var(--text2);margin-bottom:16px}
+.ck-dua{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:22px}
+.ck-panel{background:#fff;border:1px solid var(--border);border-radius:14px;padding:22px}
+.ck-panel h4{font-size:14px;font-weight:800;color:var(--ck-tinta);margin-bottom:12px}
+.ck-tabel{width:100%;border-collapse:collapse;font-size:13.5px}
+.ck-tabel td{padding:9px 6px;border-bottom:1px solid var(--bg3);vertical-align:top}
+.ck-tabel tr:last-child td{border-bottom:none}
+.ck-tabel td.angka{text-align:right;font-weight:700;color:var(--ck-tinta);white-space:nowrap}
+.ck-tabel .rumus{display:block;font-size:12px;color:var(--text3)}
+.ck-langkah{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:ck}
+.ck-langkah > div{background:#fff;border:1px solid var(--border);border-radius:14px;padding:20px}
+.ck-langkah > div::before{counter-increment:ck;content:counter(ck);width:34px;height:34px;border-radius:50%;background:var(--ck);color:var(--ck-tinta);font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.ck-langkah h4{font-size:14.5px;font-weight:700;color:var(--ck-tinta);margin-bottom:6px}
+.ck-langkah p{font-size:13px;color:var(--text2);line-height:1.65}
+.ck-faq{max-width:820px;margin:0 auto}
+.ck-cta{background:radial-gradient(700px 300px at 50% 0%,rgba(234,88,12,.25),transparent 65%),linear-gradient(160deg,#1B1F2A,#2a1a10);color:#fff;text-align:center;padding:60px 0}
+.ck-cta h2{font-size:30px;font-weight:800;margin-bottom:10px}
+.ck-cta p{font-size:15px;color:rgba(255,255,255,.7);max-width:560px;margin:0 auto 24px;line-height:1.7}
+.ck-cta .ck-btns{justify-content:center}
+.ck-cta .ck-kecil{font-size:12.5px;color:rgba(255,255,255,.5);margin-top:18px}
+.ck-cta .ck-kecil a{color:#fed7aa}
+.ck-head + .ck-baris{border-top:none;padding-top:8px}
+#page-cekrek .faq-q:hover,#page-cekrek .faq-item.open .faq-q{color:var(--ck-tua)}
+.nav-links button.nav-ck{color:var(--ck-tua)}
+.nav-links button.nav-ck:hover{color:var(--ck-tua);background:var(--ck-krem)}
+.nav-ck-baru{font-size:9.5px;font-weight:800;letter-spacing:.4px;text-transform:uppercase;background:var(--ck);color:var(--ck-tinta);padding:2px 6px;border-radius:6px;margin-left:6px;line-height:1.3}
+.pc-icon.pc-icon-ck{background:transparent}
+.pc-icon.pc-icon-ck img{width:100%;height:100%;object-fit:contain}
+.info-ck{background:#fff7ed;border:1.5px solid #fed7aa;color:#7c2d12}
+.info-ck button{background:none;border:none;padding:0;font:inherit;font-weight:700;color:var(--ck-tua);cursor:pointer;text-decoration:underline}
+@media(max-width:960px){
+  .ck-teaser{grid-template-columns:1fr;padding:28px}
+  .ck-hero{padding:96px 0 52px}
+  .ck-hero-grid{grid-template-columns:1fr;gap:36px}
+  .ck-hero h1{font-size:32px}
+  .ck-fakta{grid-template-columns:repeat(2,1fr)}
+  .ck-grid3,.ck-tiga{grid-template-columns:repeat(2,1fr)}
+  .ck-baris{grid-template-columns:1fr;gap:24px;padding:32px 0}
+  .ck-baris.balik .ck-baris-teks{order:0}
+  .ck-mode,.ck-dua{grid-template-columns:1fr}
+  .ck-harga{grid-template-columns:1fr;max-width:440px;margin:0 auto}
+  .ck-langkah{grid-template-columns:repeat(2,1fr)}
+  .ck-lain{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+  .ck-teaser h3{font-size:21px}
+  .ck-hero h1{font-size:26px}
+  .ck-judul{font-size:24px}
+  .ck-subnav{top:62px}
+  .ck-grid3,.ck-tiga,.ck-langkah{grid-template-columns:1fr}
+  .ck-lain{grid-template-columns:1fr}
+  .ck-baris h3{font-size:20px}
+  .ck-btn{width:100%}
+  .ck-gambar.dua .ck-hp{width:34%}
+}
+/* Perbaikan lama (bukan khusus Cekrek): isian Bank/Nama rekening di kartu Affiliate memaksa halaman 506 px,
+   sehingga di HP seluruh beranda tampil mengecil. min-width:0 membuat kolom grid boleh menyempit. */
+.affiliate-grid>div{min-width:0}
+.affiliate-grid input,.affiliate-grid textarea{min-width:0;max-width:100%}
 </style>
 </head>
 <body>
@@ -353,6 +516,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
     </div>
     <div class="nav-links">
       <button onclick="showPage('home');smoothTo('produk')">Produk &amp; Harga</button>
+      <button onclick="showProductPage('cekrek')" class="nav-ck">Cekrek<span class="nav-ck-baru">Baru</span></button>
       <button onclick="showPage('home');smoothTo('fitur')">Fitur</button>
       <button onclick="showPage('home');smoothTo('cara-pakai')">Cara Mulai</button>
       <button onclick="showPage('home');smoothTo('playstore')">Play Store</button>
@@ -372,10 +536,10 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       <div>
         <div class="hero-badge">
           <svg width="12" height="12" viewBox="0 0 16 16" fill="#10b981"><path d="M8 0L10.5 5.5L16 6.5L12 10.5L13 16L8 13.5L3 16L4 10.5L0 6.5L5.5 5.5Z"/></svg>
-          Telemedicine · Chatbot AI WhatsApp · Kepegawaian
+          Telemedicine · Chatbot AI WhatsApp · Absensi &amp; Payroll
         </div>
         <h1>Kelola RS/Klinik <span>Tanpa Ribet</span></h1>
-        <p>Software untuk TeknoMedis Care, TeknoMedis ChatBot, HRIS Klinik, dan digitalisasi proses rumah sakit &amp; klinik — <strong style="color:#22d3ee">telemedicine, customer service AI di WhatsApp, sampai kepegawaian</strong> dalam satu ekosistem.</p>
+        <p>Software untuk TeknoMedis Care, TeknoMedis ChatBot, Cekrek, dan digitalisasi proses rumah sakit &amp; klinik — <strong style="color:#22d3ee">telemedicine, customer service AI di WhatsApp, sampai absensi &amp; penggajian karyawan</strong> dalam satu ekosistem. Cekrek juga melayani perusahaan &amp; usaha umum.</p>
         <div class="hero-btns">
           <button class="btn btn-white" onclick="smoothTo('produk')">Lihat Produk</button>
           <button class="btn btn-ghost" onclick="smoothTo('playstore')">Aplikasi Mobile</button>
@@ -407,7 +571,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
             <span class="t-dim"> Klinik:&nbsp;</span><span class="t-white">RS MEDIKA</span><br>
             <span class="t-dim">──────────────────────────────</span><br>
             <br>
-            <span class="t-green">✓ Ready.</span><span class="t-dim"> Care · ChatBot · HRIS · 0 errors</span>
+            <span class="t-green">✓ Ready.</span><span class="t-dim"> Care · ChatBot · Cekrek · 0 errors</span>
           </div>
         </div>
       </div>
@@ -419,9 +583,9 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 <div class="stats-row">
   <div class="stats-inner">
     <div class="stat-card"><div class="stat-num">3</div><div class="stat-label">Produk Software</div></div>
-    <div class="stat-card"><div class="stat-num">75+</div><div class="stat-label">Fitur & API</div></div>
-    <div class="stat-card"><div class="stat-num">24/7</div><div class="stat-label">Dukungan Teknis</div></div>
-    <div class="stat-card" style="border:2px solid #10b981"><div class="stat-num" style="color:#10b981">100%</div><div class="stat-label">Data Terenkripsi</div></div>
+    <div class="stat-card"><div class="stat-num">Cloud</div><div class="stat-label">Tanpa server sendiri</div></div>
+    <div class="stat-card"><div class="stat-num">Web + HP</div><div class="stat-label">Browser &amp; aplikasi Android</div></div>
+    <div class="stat-card" style="border:2px solid #10b981"><div class="stat-num" style="color:#10b981">HTTPS</div><div class="stat-label">Koneksi terenkripsi</div></div>
   </div>
 </div>
 
@@ -479,26 +643,48 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         </div>
       </div>
 
-      <!-- HRIS -->
-      <div class="product-card" onclick="showProductPage('hris')">
+      <!-- Cekrek (menggantikan HRIS, 9 Des 2026) — halaman produk: #page-cekrek (teknomedis.com/#cekrek) -->
+      <div class="product-card" onclick="showProductPage('cekrek')">
         <div class="pc-top">
-          <div class="pc-icon" style="background:#fff;padding:6px"><img src="/assets/hris-icon.png" alt="HRIS" style="width:100%;height:100%;object-fit:contain"></div>
-          <span class="product-status status-saas">Tersedia · SaaS</span>
+          <div class="pc-icon pc-icon-ck"><img src="/assets/cekrek/cekrek-app-192.png" alt="Cekrek" width="192" height="192"></div>
+          <span class="product-status status-new">Baru · SaaS</span>
         </div>
-        <div class="pc-name">HRIS TeknoMedis</div>
-        <div class="pc-desc">Manajemen SDM klinik berbasis cloud — absensi GPS, payroll PPh21 otomatis, cuti berjenjang, dan approval direktur.</div>
+        <div class="pc-name">Cekrek</div>
+        <div class="pc-desc">Absensi, SDM &amp; penggajian — absen selfie + GPS dari HP, jadwal shift, cuti, lembur, sampai gaji dengan BPJS &amp; PPh 21 TER. Untuk klinik &amp; RS maupun perusahaan &amp; usaha umum.</div>
         <div class="pc-features">
-          <span class="pc-feature-tag">Absensi selfie + GPS</span>
-          <span class="pc-feature-tag">Payroll PPh21</span>
-          <span class="pc-feature-tag">Harga per pegawai</span>
-          <span class="pc-feature-tag">Play Store ready</span>
+          <span class="pc-feature-tag">Absen selfie + GPS</span>
+          <span class="pc-feature-tag">Payroll BPJS &amp; PPh 21 TER</span>
+          <span class="pc-feature-tag">Mode Faskes &amp; Umum</span>
+          <span class="pc-feature-tag">Android · iPhone (Web App)</span>
         </div>
         <div class="pc-footer">
-          <span class="pc-cta" style="color:var(--indigo)">Lihat Detail →</span>
-          <span style="font-size:12px;color:var(--text3)">Paket per pegawai</span>
+          <span class="pc-cta" style="color:var(--ck-tua)">Lihat Detail →</span>
+          <span style="font-size:12px;color:var(--text3)">Per karyawan aktif</span>
         </div>
       </div>
 
+    </div>
+  </div>
+</section>
+
+<!-- SOROTAN CEKREK (beranda, 9 Des 2026) — detail di #page-cekrek. Gambar = layar asli Cekrek, data contoh. -->
+<section id="cekrek-sorot" style="background:var(--bg2);padding:8px 0 40px">
+  <div class="container">
+    <div class="ck-teaser">
+      <div>
+        <img class="ck-teaser-logo" src="/assets/cekrek/cekrek-logo-putih.png" srcset="/assets/cekrek/cekrek-logo-putih.png 1x, /assets/cekrek/cekrek-logo-putih@2x.png 2x" alt="Cekrek by TeknoMedis" width="161" height="40">
+        <span class="ck-baru">Produk baru</span>
+        <h3>Absensi, SDM &amp; penggajian dalam satu aplikasi</h3>
+        <p>Karyawan absen selfie + GPS dari HP; cuti, lembur, dan klaim disetujui berjenjang; gaji, BPJS, dan PPh 21 TER dihitung otomatis dari data gaji &amp; absensi. Untuk klinik &amp; rumah sakit maupun perusahaan &amp; usaha umum. Rp 7.000 per karyawan aktif per bulan — turun ke Rp 5.000 untuk 51+ karyawan atau kontrak 1 tahun.</p>
+        <div class="ck-btns">
+          <button class="ck-btn ck-btn-utama" onclick="showProductPage('cekrek')">Lihat Cekrek →</button>
+          <a class="ck-btn ck-btn-garis" href="https://play.google.com/store/apps/details?id=com.teknomedis.cekrek" target="_blank" rel="noopener">Google Play</a>
+        </div>
+      </div>
+      <div class="ck-teaser-visual">
+        <div class="ck-browser"><div class="ck-browser-bar"><i></i><i></i><i></i></div><img src="/assets/cekrek/web-slip.jpg" alt="Rincian slip gaji di web Cekrek (data contoh)" width="1200" height="750" loading="lazy"></div>
+        <div class="ck-hp"><img src="/assets/cekrek/hp-absen.jpg" alt="Absen masuk di aplikasi Cekrek (data contoh)" width="450" height="800" loading="lazy"></div>
+      </div>
     </div>
   </div>
 </section>
@@ -623,7 +809,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       <div class="feature-card">
         <div class="feature-icon">👥</div>
         <div class="feature-title">Urusan Kepegawaian Ikut Beres</div>
-        <div class="feature-desc">Absensi berbasis GPS, cuti, reimbursement, dan approval berjalan dari aplikasi karyawan — tanpa lembar tanda tangan yang tercecer di meja HR.</div>
+        <div class="feature-desc">Lewat <strong>Cekrek</strong>: absensi selfie + GPS, cuti, lembur, reimbursement, dan approval berjalan dari aplikasi karyawan — sampai gaji, BPJS, dan PPh 21 dihitung otomatis. Tanpa lembar tanda tangan yang tercecer di meja HR.</div>
       </div>
       <div class="feature-card">
         <div class="feature-icon">🔄</div>
@@ -687,6 +873,10 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       📌 <strong>Yang perlu Anda siapkan cuma dua:</strong> koneksi internet dan email klinik. Tidak ada server, tidak ada instalasi, tidak ada staf IT yang harus direkrut — semua berjalan lewat browser dan aplikasi Android.
     </div>
 
+    <div class="info-box info-ck" style="margin-top:12px">
+      🟠 <strong>Khusus Cekrek:</strong> tidak lewat Hub — akun dibuatkan tim TeknoMedis setelah konsultasi atau demo, lalu masa coba gratis dimulai. <button type="button" onclick="showProductPage('cekrek');setTimeout(()=>ckKe('ck-mulai'),250)">Lihat cara mulai Cekrek →</button>
+    </div>
+
     <div class="info-box" style="margin-top:12px;display:flex;align-items:center;gap:12px;flex-wrap:wrap">
       <span style="font-weight:700;color:var(--primary);white-space:nowrap">💳 Pembayaran Aman</span>
       <span style="color:var(--text2);font-size:14px">Langganan, top-up saldo WA/AI, &amp; pembayaran pasien di aplikasi Care dibayar lewat <strong>Payment Gateway Xendit</strong> — Virtual Account bank, e-wallet, minimarket, lunas otomatis — atau <strong>Transfer BCA</strong> ke rekening TeknoMedis (kode unik, dicek tim kami).</span>
@@ -701,21 +891,21 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
     <div class="section-head">
       <div class="section-tag">Play Store</div>
       <h2 class="section-title">Aplikasi Mobile TeknoMedis</h2>
-      <p class="section-desc">Wadah resmi download aplikasi Android TeknoMedis. Aplikasi HRIS sudah tersedia di Google Play. Aplikasi pasien & dokter menyusul.</p>
+      <p class="section-desc">Wadah resmi download aplikasi Android TeknoMedis. Aplikasi karyawan Cekrek sudah tersedia di Google Play (pengguna iPhone memakai Web App). Aplikasi pasien &amp; dokter menyusul.</p>
     </div>
 
     <div class="app-grid">
       <div class="app-card">
-        <div class="app-icon" style="background:#fff;border:1px solid var(--border);padding:6px">
-          <img src="/assets/hris-icon.png" alt="HRIS" style="width:100%;height:100%;object-fit:contain">
+        <div class="app-icon" style="background:transparent">
+          <img src="/assets/cekrek/cekrek-app-192.png" alt="Cekrek" width="192" height="192" style="width:100%;height:100%;object-fit:contain">
         </div>
         <div>
-          <div class="app-subtitle">HR & Payroll</div>
-          <div class="app-title">TeknoMedis HRIS</div>
+          <div class="app-subtitle">Absensi, SDM &amp; Payroll</div>
+          <div class="app-title">Cekrek by TeknoMedis</div>
         </div>
-        <div class="app-desc">Aplikasi mobile karyawan untuk absensi GPS, pengajuan cuti, reimbursement, approval, dan aktivitas HR klinik.</div>
-        <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.teknomedis.hris" target="_blank" rel="noopener" style="text-decoration:none;text-align:center;display:inline-block">▶ Download di Google Play</a>
-        <div class="store-note">Resmi di Google Play Store — install & update otomatis.</div>
+        <div class="app-desc">Aplikasi karyawan untuk absen selfie + GPS, melihat jadwal shift, mengajukan cuti, izin, lembur &amp; klaim, dan menerima slip gaji.</div>
+        <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.teknomedis.cekrek" target="_blank" rel="noopener" style="text-decoration:none;text-align:center;display:inline-block">▶ Download di Google Play</a>
+        <div class="store-note">Resmi di Google Play Store. Pengguna iPhone: Web App di <a href="https://cekrek.teknomedis.com/karyawan/" target="_blank" rel="noopener">cekrek.teknomedis.com/karyawan</a>.</div>
       </div>
 
       <div class="app-card">
@@ -797,7 +987,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 <!-- CTA / KONTAK -->
 <section class="cta-section" id="kontak">
   <div class="container">
-    <h2>Siap Digitalisasi RS/Klinik Anda?</h2>
+    <h2>Siap Digitalisasi RS, Klinik, atau Usaha Anda?</h2>
     <p>Konsultasikan kebutuhan Anda secara gratis. Kami bantu dari pemilihan paket, instalasi, hingga training tim.</p>
     <div class="cta-btns">
       <a href="https://wa.me/6288211213393?text=Halo%20TeknoMedis%2C%20saya%20tertarik%20dengan%20produk%20Anda" data-wa-link target="_blank" class="btn-wa">
@@ -815,7 +1005,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       <div style="font-size:18px;font-weight:700;margin-bottom:8px;color:#fff;text-align:center">📞 Atau isi form ini</div>
       <div style="font-size:13px;color:#cbd5e1;margin-bottom:20px;text-align:center">Tim kami akan menghubungi via WhatsApp dalam 24 jam</div>
       <form id="leadForm" onsubmit="submitLead(event)" style="display:flex;flex-direction:column;gap:12px">
-        <input id="lf_clinic" type="text" placeholder="Nama RS / Klinik *" required maxlength="100"
+        <input id="lf_clinic" type="text" placeholder="Nama RS / Klinik / Perusahaan *" required maxlength="100"
                style="padding:12px 14px;background:rgba(0,0,0,0.3);border:1px solid #334155;border-radius:8px;color:#fff;font-size:14px;width:100%">
         <input id="lf_phone" type="tel" placeholder="Nomor HP/WA aktif * (62812xxxxx)" required maxlength="20"
                style="padding:12px 14px;background:rgba(0,0,0,0.3);border:1px solid #334155;border-radius:8px;color:#fff;font-size:14px;width:100%">
@@ -824,7 +1014,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <select id="lf_product"
                 style="padding:12px 14px;background:rgba(0,0,0,0.3);border:1px solid #334155;border-radius:8px;color:#fff;font-size:14px;width:100%">
           <option value="">Tertarik produk apa?</option>
-          <option value="hris">TeknoMedis HRIS (HR + Payroll)</option>
+          <option value="cekrek">Cekrek (Absensi, SDM &amp; Payroll)</option>
           <option value="care">TeknoMedis Care (Telemedicine)</option>
           <option value="all">Bundling semua produk</option>
           <option value="konsultasi">Konsultasi umum</option>
@@ -871,6 +1061,402 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
   </section>
 </div>
 
+<!-- ===== HALAMAN PRODUK CEKREK (teknomedis.com/#cekrek) — gambar = layar asli Cekrek dengan data contoh ===== -->
+<div id="page-cekrek" class="page">
+
+  <section class="ck-hero" id="ck-atas">
+    <div class="container">
+      <button class="ck-kembali" onclick="showPage('home')">← Semua produk TeknoMedis</button>
+      <div class="ck-hero-grid">
+        <div>
+          <img class="ck-logo" src="/assets/cekrek/cekrek-logo-putih.png" srcset="/assets/cekrek/cekrek-logo-putih.png 1x, /assets/cekrek/cekrek-logo-putih@2x.png 2x" alt="Cekrek by TeknoMedis" width="185" height="46">
+          <div class="ck-eyebrow">Absensi · SDM · Penggajian</div>
+          <h1>Dari absen di HP sampai gaji &amp; PPh 21 — <span>rapi dalam satu aplikasi</span></h1>
+          <p class="ck-lead">Cekrek menyatukan absensi selfie + GPS, jadwal shift, cuti, lembur, dan penggajian lengkap dengan BPJS &amp; PPh 21 TER. Karyawan cukup memakai HP; HR dan direktur mengelola dari browser. Untuk klinik &amp; rumah sakit maupun perusahaan &amp; usaha umum.</p>
+          <div class="ck-btns">
+            <a class="ck-btn ck-btn-utama" data-wa-link data-wa-text="Halo TeknoMedis, saya ingin menjadwalkan demo Cekrek (absensi & payroll)." href="https://wa.me/6288211213393?text=Halo%20TeknoMedis%2C%20saya%20ingin%20menjadwalkan%20demo%20Cekrek%20(absensi%20%26%20payroll)." target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Jadwalkan Demo
+            </a>
+            <button class="ck-btn ck-btn-garis" onclick="ckKeFormulir()">Isi Formulir Konsultasi</button>
+          </div>
+          <div class="ck-store">
+            <a class="ck-play" href="https://play.google.com/store/apps/details?id=com.teknomedis.cekrek" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5Z"/></svg>
+              Unduh di Google Play
+            </a>
+            <span>iPhone: Web App di <a href="https://cekrek.teknomedis.com/karyawan/" target="_blank" rel="noopener">cekrek.teknomedis.com/karyawan</a></span>
+            <span>Login HR/Direktur: <a href="https://cekrek.teknomedis.com" target="_blank" rel="noopener">cekrek.teknomedis.com</a></span>
+          </div>
+          <div class="ck-trust"><span>✓ Gratis selama masa coba</span><span>✓ Bayar per karyawan aktif</span><span>✓ Semua fitur termasuk</span></div>
+        </div>
+        <div class="ck-visual">
+          <div class="ck-browser"><div class="ck-browser-bar"><i></i><i></i><i></i></div><img src="/assets/cekrek/web-dasbor.jpg" alt="Dasbor HR Cekrek dengan Panduan Awal" width="1200" height="750" loading="lazy"></div>
+          <div class="ck-hp"><img src="/assets/cekrek/hp-beranda.jpg" alt="Beranda aplikasi karyawan Cekrek" width="450" height="800" loading="lazy"></div>
+          <div class="ck-caption">Tampilan asli Cekrek · data contoh</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ck-subnav" role="navigation" aria-label="Isi halaman Cekrek">
+    <div class="ck-subnav-inner">
+      <button onclick="ckKe('ck-fitur')">Fitur</button>
+      <button onclick="ckKe('ck-mode')">Faskes &amp; Umum</button>
+      <button onclick="ckKe('ck-grup')">Grup &amp; Cabang</button>
+      <button onclick="ckKe('ck-aman')">Keamanan</button>
+      <button onclick="ckKe('ck-harga')">Harga</button>
+      <button onclick="ckKe('ck-mulai')">Cara Mulai</button>
+      <button onclick="ckKe('ck-faq')">FAQ</button>
+      <button class="ck-sub-cta" onclick="ckKeFormulir()">Minta Demo</button>
+    </div>
+  </div>
+
+  <!-- MASALAH -->
+  <section id="ck-masalah">
+    <div class="container">
+      <div class="ck-fakta">
+        <div><b>18 jenis cuti &amp; izin</b><span>bawaan sistem</span></div>
+        <div><b>PPh 21 TER + BPJS</b><span>dihitung otomatis</span></div>
+        <div><b>Android + iPhone</b><span>Google Play · Web App</span></div>
+        <div><b>Rp 5.000–7.000</b><span>per karyawan aktif / bulan</span></div>
+      </div>
+      <div class="ck-head tengah">
+        <div class="ck-tag">Masalah yang dibereskan</div>
+        <h2 class="ck-judul">Urusan SDM yang paling menyita waktu</h2>
+        <p class="ck-desk">Yang sering terjadi di perusahaan, klinik, dan rumah sakit — dengan karyawan shift, lapangan, maupun kantor.</p>
+      </div>
+      <div class="ck-grid3">
+        <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg></div><h4>Absen titip &amp; antre</h4><p>Mesin sidik jari antre saat ganti shift, karyawan lapangan tak bisa absen, absen titip sulit dibuktikan.</p></div>
+        <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div><h4>Jadwal shift berubah-ubah</h4><p>Tukar jadwal lewat chat, karyawan lupa jadwal, rekap kehadiran di akhir bulan berantakan.</p></div>
+        <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg></div><h4>Lembur jadi perdebatan</h4><p>Klaim lembur tanpa bukti jam, pengali dihitung berbeda-beda, ujungnya protes saat gajian.</p></div>
+        <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></div><h4>Klaim &amp; dinas serba kertas</h4><p>Reimbursement dan uang perjalanan dinas lewat formulir kertas, persetujuannya tertahan di meja.</p></div>
+        <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg></div><h4>PPh 21, BPJS, THR</h4><p>Aturan TER, batas upah BPJS, THR prorata — salah sedikit, karyawan protes atau perusahaan kena denda pajak.</p></div>
+        <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></div><h4>Slip &amp; laporan menumpuk</h4><p>Slip gaji, bukti potong, rekap BPJS, dan laporan K3 dibuat manual setiap bulan.</p></div>
+      </div>
+      <div class="ck-pita">Di Cekrek datanya <b>mengalir</b>: absen dan pengajuan yang disetujui di HP langsung menjadi dasar hitung gaji — tanpa rekap ulang di Excel.</div>
+    </div>
+  </section>
+
+  <!-- TIGA BAGIAN -->
+  <section id="ck-tiga" style="background:var(--bg2)">
+    <div class="container">
+      <div class="ck-head tengah">
+        <div class="ck-tag">Satu aplikasi utuh</div>
+        <h2 class="ck-judul">Tiga bagian yang saling tersambung</h2>
+      </div>
+      <div class="ck-tiga">
+        <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></div><h4>Aplikasi karyawan</h4><p>Absen selfie + GPS, lihat jadwal, ajukan cuti/izin/lembur/klaim, dan terima slip gaji — semua dari HP. Android lewat Google Play, iPhone lewat Web App.</p></div>
+        <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><h4>Web untuk HR &amp; Direktur</h4><p>Kelola karyawan, jadwal, persetujuan, dan laporan dari browser. Direktur menyetujui gaji dan memantau dasbor.</p></div>
+        <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h8M8 14h8M8 18h5"/></svg></div><h4>Mesin gaji &amp; pajak</h4><p>Gaji, lembur, BPJS, PPh 21 TER, THR, bonus, dan pesangon dihitung otomatis dari data gaji, masa kerja, absensi &amp; pengajuan yang sudah disetujui.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FITUR -->
+  <section id="ck-fitur">
+    <div class="container">
+      <div class="ck-head tengah">
+        <div class="ck-tag">Fitur</div>
+        <h2 class="ck-judul">Yang dikerjakan Cekrek setiap hari</h2>
+        <p class="ck-desk">Semua gambar di bawah adalah layar asli Cekrek dengan data contoh.</p>
+      </div>
+
+      <div class="ck-baris">
+        <div class="ck-baris-teks">
+          <h3>Absen tanpa titip, tanpa antre</h3>
+          <p class="ck-sub">Karyawan absen dari HP masing-masing — hanya bisa di area kerja yang sudah ditentukan.</p>
+          <ul class="ck-poin">
+            <li><b>Selfie wajib.</b> Aplikasi Android memeriksa ada wajah di foto — bila pemeriksaan gagal berjalan, absen ditandai untuk dicek HR. Foto hitam pekat (lensa ditutup) ditolak.</li>
+            <li><b>GPS di dalam radius.</b> Titik &amp; radius lokasi diatur per perusahaan/cabang (bawaan 100 m). Karyawan lapangan bisa diberi bebas lokasi — GPS tetap dicatat.</li>
+            <li><b>Satu akun, satu HP.</b> Akun terikat ke HP Android pemiliknya; GPS palsu diblokir di aplikasi.</li>
+            <li><b>Pengingat otomatis</b> 15 menit sebelum shift, saat jam masuk bila belum absen, dan 15 menit sesudah shift untuk absen pulang (aplikasi Android).</li>
+          </ul>
+        </div>
+        <div><div class="ck-gambar"><div class="ck-hp"><img src="/assets/cekrek/hp-absen.jpg" alt="Layar absen masuk Cekrek dengan verifikasi lokasi" width="450" height="800" loading="lazy"></div></div></div>
+      </div>
+
+      <div class="ck-baris balik">
+        <div class="ck-baris-teks">
+          <h3>Jadwal shift &amp; pengajuan dari HP</h3>
+          <p class="ck-sub">Status setiap pengajuan jelas — tidak ada lagi yang “nyangkut” di meja atasan.</p>
+          <ul class="ck-poin">
+            <li><b>Jadwal sebulan diunggah dari templat Excel.</b> Karyawan kantor dibuatkan jadwal Senin–Jumat otomatis tiap awal bulan.</li>
+            <li><b>Tukar shift resmi:</b> diajukan karyawan → diterima rekan → disetujui atasan &amp; HR.</li>
+            <li><b>18 jenis cuti &amp; izin bawaan</b> — tahunan, sakit, melahirkan, menikah, duka, haji/umroh, dinas, dan lainnya. Saldo cuti tahunan bertambah otomatis tiap bulan.</li>
+            <li><b>Persetujuan berjenjang</b> Atasan 1 → Atasan 2 → HR, tercatat nama &amp; waktunya. Pengajuan yang macet bisa diambil alih HR.</li>
+            <li><b>Lembur dengan bukti:</b> lembur di luar jadwal memakai foto + GPS, dan jam yang diklaim dicocokkan dengan absensi.</li>
+          </ul>
+        </div>
+        <div><div class="ck-gambar"><div class="ck-hp"><img src="/assets/cekrek/hp-pengajuan.jpg" alt="Menu pengajuan di aplikasi karyawan Cekrek" width="450" height="800" loading="lazy"></div></div></div>
+      </div>
+
+      <div class="ck-baris">
+        <div class="ck-baris-teks">
+          <h3>Gaji dihitung otomatis — HR tinggal memeriksa</h3>
+          <p class="ck-sub">Dari absensi dan pengajuan yang disetujui langsung menjadi slip gaji.</p>
+          <ul class="ck-poin">
+            <li><b>Semua komponen:</b> gaji pokok, tunjangan, kenaikan gaji terjadwal, cicilan, potongan telat bertingkat &amp; alpha.</li>
+            <li><b>Lembur sesuai PP 35/2021:</b> jam pertama 1,5×, berikutnya 2×; hari libur 2×/3×/4×.</li>
+            <li><b>BPJS &amp; PPh 21 TER:</b> BPJS Kesehatan &amp; Ketenagakerjaan dengan batas upah; PPh 21 metode TER plus rekonsiliasi akhir tahun.</li>
+            <li><b>Persetujuan Direktur.</b> HR mengajukan gaji untuk disetujui Direktur — atau Direktur menyetujui susulan. Begitu ditandai dibayar, data gaji terkunci permanen; koreksi lewat penyesuaian di bulan berikutnya.</li>
+            <li><b>THR, bonus &amp; pesangon</b> punya run, slip, dan daftar transfer sendiri — THR prorata, bonus berpengali, pesangon mengikuti aturan pada hari terakhir bekerja.</li>
+            <li><b>Slip di HP terlindungi:</b> minta sandi ulang dan terkunci lagi saat aplikasi ditinggal; di Android tidak bisa di-screenshot.</li>
+          </ul>
+        </div>
+        <div><div class="ck-gambar dua"><div class="ck-browser"><div class="ck-browser-bar"><i></i><i></i><i></i></div><img src="/assets/cekrek/web-slip.jpg" alt="Rincian slip gaji di web Cekrek" width="1200" height="750" loading="lazy"></div><div class="ck-hp"><img src="/assets/cekrek/hp-slip.jpg" alt="Slip gaji di aplikasi karyawan Cekrek" width="450" height="800" loading="lazy"></div></div></div>
+      </div>
+
+      <div class="ck-baris balik">
+        <div class="ck-baris-teks">
+          <h3>Laporan pajak &amp; BPJS siap unggah</h3>
+          <p class="ck-sub">Berkas siap unduh dari Pusat Unduhan dan menu Pajak.</p>
+          <ul class="ck-poin">
+            <li><b>Bukti potong 1721-A1</b> (PDF per karyawan) dan bukti potong bulanan.</li>
+            <li><b>XML e-Bupot 21 &amp; BPA1 untuk CoreTax</b> — divalidasi terhadap skema resmi DJP.</li>
+            <li><b>Data BPJS</b> untuk SIPP (Ketenagakerjaan) &amp; e-Dabu (Kesehatan).</li>
+            <li><b>Rincian gaji, slip PDF semua karyawan, daftar transfer bank (Excel)</b>, ringkasan biaya per cost center, dan laporan K3 dari rekap cuti sakit (menu Cuti).</li>
+          </ul>
+        </div>
+        <div><div class="ck-gambar"><div class="ck-browser"><div class="ck-browser-bar"><i></i><i></i><i></i></div><img src="/assets/cekrek/web-unduhan.jpg" alt="Pusat Unduhan laporan di web Cekrek" width="1200" height="750" loading="lazy"></div></div></div>
+      </div>
+
+      <div class="ck-baris">
+        <div class="ck-baris-teks">
+          <h3>Direktur melihat kondisi SDM kapan saja</h3>
+          <p class="ck-sub">HR Analytics — tanpa menunggu laporan akhir bulan.</p>
+          <ul class="ck-poin">
+            <li><b>Tenaga kerja:</b> jumlah aktif, status kepegawaian, per unit, dan kontrak yang segera habis.</li>
+            <li><b>Biaya &amp; lembur:</b> estimasi beban gaji, persentase lembur, tren gaji.</li>
+            <li><b>Kehadiran &amp; turnover:</b> statistik kehadiran, turnover, demografi, dan skor KPI kehadiran.</li>
+          </ul>
+        </div>
+        <div><div class="ck-gambar"><div class="ck-browser"><div class="ck-browser-bar"><i></i><i></i><i></i></div><img src="/assets/cekrek/web-analitik.jpg" alt="HR Analytics di web Cekrek" width="1200" height="507" loading="lazy"></div></div></div>
+      </div>
+
+      <div class="ck-baris balik">
+        <div class="ck-baris-teks">
+          <h3>Mulai tanpa meraba-raba</h3>
+          <p class="ck-sub">Panduan Awal menuntun HR langkah demi langkah sampai karyawan mulai absen.</p>
+          <ul class="ck-poin">
+            <li><b>Panduan Awal</b> — cutoff gaji, metode PPh 21, lokasi absen, struktur organisasi, shift, aturan gaji, sampai absen pertama. Langkah tercentang sendiri begitu datanya terisi.</li>
+            <li><b>Impor karyawan dari Excel</b> memakai templat — tidak perlu mengetik satu per satu.</li>
+            <li><b>Karyawan tinggal unduh</b> “Cekrek by TeknoMedis” di Google Play; pengguna iPhone memakai Web App.</li>
+          </ul>
+        </div>
+        <div><div class="ck-gambar"><div class="ck-browser"><div class="ck-browser-bar"><i></i><i></i><i></i></div><img src="/assets/cekrek/web-dasbor.jpg" alt="Panduan Awal di dasbor HR Cekrek" width="1200" height="750" loading="lazy"></div></div></div>
+      </div>
+
+      <div class="ck-head" style="margin:40px 0 12px"><h3 style="font-size:18px;font-weight:800;color:var(--ck-tinta)">Juga ada</h3></div>
+      <div class="ck-lain">
+        <div><b>Perjalanan dinas</b>Surat tugas bernomor otomatis, PDF bertanda tangan pejabat, uang dinas dibayar lewat run tersendiri.</div>
+        <div><b>Reimbursement</b>Karyawan mengunggah bukti klaim dari HP; disetujui berjenjang lalu dibayarkan.</div>
+        <div><b>Pelaporan karyawan</b>Insiden kerja, kekerasan, atau pelecehan langsung ke HR — tak terlihat oleh atasan; laporan kekerasan/pelecehan bisa anonim.</div>
+        <div><b>Info HR &amp; Inbox</b>Pengumuman perusahaan dan kabar persetujuan sampai ke HP karyawan.</div>
+        <div><b>Kenaikan gaji terjadwal</b>Kenaikan dicatat dengan tanggal berlaku dan ikut terhitung di slip.</div>
+        <div><b>Cicilan karyawan</b>Potongan cicilan berjalan otomatis setiap periode gaji.</div>
+        <div><b>Laporan Ketenagakerjaan</b>Rekap SDM per pendidikan, masa kerja, status, dan jenis kelamin (Excel).</div>
+        <div><b>Data untuk aktuaria</b>Data karyawan siap diserahkan ke konsultan aktuaria (Excel).</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODE -->
+  <section id="ck-mode" style="background:var(--bg2)">
+    <div class="container">
+      <div class="ck-head tengah">
+        <div class="ck-tag">Dua mode, satu aplikasi</div>
+        <h2 class="ck-judul">Untuk faskes maupun usaha umum</h2>
+        <p class="ck-desk">Mode dipilih saat akun dibuat dan berlaku untuk seluruh grup. Istilah dan fitur khususnya menyesuaikan — harganya sama.</p>
+      </div>
+      <div class="ck-mode">
+        <div class="ck-mode-kartu umum">
+          <span class="ck-label">Mode Umum</span>
+          <h3>Perusahaan &amp; Usaha Umum</h3>
+          <p>Ritel, F&amp;B, pabrik, kantor, logistik, jasa — karyawan shift maupun non-shift.</p>
+          <ul class="ck-poin">
+            <li>Semua fitur inti: absensi, jadwal shift, cuti, lembur, perjalanan dinas, klaim, gaji &amp; pajak.</li>
+            <li>Istilah perusahaan: Bagian, Sertifikat &amp; Lisensi karyawan.</li>
+            <li>Laporan K3 dari rekap cuti sakit, untuk P2K3.</li>
+          </ul>
+        </div>
+        <div class="ck-mode-kartu faskes">
+          <span class="ck-label">Mode Faskes</span>
+          <h3>Klinik &amp; Rumah Sakit</h3>
+          <p>Semua fitur inti, ditambah kebutuhan khas fasilitas kesehatan.</p>
+          <ul class="ck-poin">
+            <li><b>STR, SIP &amp; SIK</b> tersimpan per tenaga kesehatan — dasbor menghitung STR/SIP yang habis dalam 90 hari atau sudah kedaluwarsa. Nakes bisa memperbarui sendiri dari HP.</li>
+            <li><b>Jasa medis</b> dibayar lewat run tersendiri; PPh 21-nya digabung sebulan dengan gaji dan tercatat di bukti potong A1.</li>
+            <li><b>Laporan K3RS</b> untuk Dinas Kesehatan dari rekap cuti sakit.</li>
+            <li>Istilah klinik &amp; rumah sakit: Profesi, Departemen/Unit.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="ck-gambar" style="margin-top:26px;max-width:820px;margin-left:auto;margin-right:auto"><div class="ck-browser"><div class="ck-browser-bar"><i></i><i></i><i></i></div><img src="/assets/cekrek/web-faskes-str.jpg" alt="Data STR, SIP dan SIK tenaga kesehatan di Cekrek Mode Faskes" width="1200" height="750" loading="lazy"></div></div>
+      <div class="ck-ket">Mode Faskes: STR, SIP &amp; SIK tersimpan per tenaga kesehatan (data contoh).</div>
+    </div>
+  </section>
+
+  <!-- GRUP -->
+  <section id="ck-grup">
+    <div class="container">
+      <div class="ck-baris" style="border-top:none;padding-top:0">
+        <div class="ck-baris-teks">
+          <div class="ck-tag">Untuk grup</div>
+          <h3>Punya banyak cabang atau beberapa PT?</h3>
+          <p class="ck-sub">Setiap cabang tetap punya HR sendiri — pusat memegang kendali dan gambaran besarnya.</p>
+          <ul class="ck-poin">
+            <li><b>Satu Super Admin, semua cabang terlihat</b> — termasuk cabang dengan PT berbeda.</li>
+            <li><b>Penggajian konsolidasi:</b> gaji, PPh 21, cicilan, dan beban variabel semua cabang di portal Super Admin.</li>
+            <li><b>Bandingkan antar cabang:</b> kehadiran, telat &amp; alpha, lembur, biaya SDM, serta izin/sertifikat &amp; kontrak yang segera habis.</li>
+            <li><b>Standar sama di semua cabang:</b> jabatan, komponen gaji &amp; basis perhitungannya, shift, dan jenis cuti dikirim dari pusat. Data cabang tidak dihapus — item yang sama diselaraskan dengan pusat, sedangkan jenis cuti, profesi, atau pendidikan yang tak ada di pusat dinonaktifkan.</li>
+            <li><b>Mutasi antar cabang</b> bisa dijadwalkan; pindah ke PT lain, bukti potong A1 bersambung.</li>
+            <li><b>Tarif dari total grup:</b> begitu total karyawan se-grup lewat 50, semua cabang memakai tarif Rp 5.000.</li>
+          </ul>
+        </div>
+        <div><div class="ck-gambar"><div class="ck-browser"><div class="ck-browser-bar"><i></i><i></i><i></i></div><img src="/assets/cekrek/web-grup.jpg" alt="Penggajian konsolidasi grup di Cekrek" width="1200" height="750" loading="lazy"></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEAMANAN -->
+  <section id="ck-aman" style="background:var(--bg2)">
+    <div class="container">
+      <div class="ck-head tengah">
+        <div class="ck-tag">Keamanan data</div>
+        <h2 class="ck-judul">Data karyawan aman &amp; tercatat</h2>
+        <p class="ck-desk">Dirancang untuk data pribadi, sejalan dengan semangat UU Pelindungan Data Pribadi. Kami menjelaskan apa yang dilakukan sistem — bukan menjanjikan sertifikasi.</p>
+      </div>
+      <div class="ck-grid3">
+        <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><h4>Data pribadi terenkripsi</h4><p>NIK, NPWP, alamat, rekening, dan nomor BPJS (plus STR/SIP/SIK di Mode Faskes) disimpan terenkripsi di database. Koneksi memakai HTTPS.</p></div>
+        <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h4>Akses sesuai peran</h4><p>HR, Direktur, atasan, dan karyawan hanya melihat yang menjadi haknya.</p></div>
+        <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l4 2"/></svg></div><h4>Audit log</h4><p>Siapa mengubah apa dan kapan — termasuk perubahan gaji.</p></div>
+        <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68M6.61 6.61A13.53 13.53 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61M2 2l20 20"/></svg></div><h4>Slip gaji terkunci</h4><p>Di HP, slip meminta sandi ulang dan terkunci lagi saat aplikasi ditinggal. Foto selfie absen dihapus otomatis setelah 90 hari.</p></div>
+        <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg></div><h4>Cadangan berlapis</h4><p>Cadangan database terenkripsi tiap 6 jam, plus salinan yang disimpan di luar server utama.</p></div>
+        <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6M15.5 7.5l3 3L22 7l-3-3"/></svg></div><h4>Login terlindungi</h4><p>Batas percobaan login, reset sandi lewat tautan sekali pakai (berlaku 1 jam), dan sesi dicabut saat peran berubah.</p></div>
+      </div>
+      <p class="ck-ket" style="margin-top:16px">Kami tidak menjual data pribadi. Rincian: <a href="https://cekrek.teknomedis.com/privacy" target="_blank" rel="noopener">Kebijakan Privasi Cekrek</a>.</p>
+    </div>
+  </section>
+
+  <!-- HARGA -->
+  <section id="ck-harga">
+    <div class="container">
+      <div class="ck-head tengah">
+        <div class="ck-tag">Harga</div>
+        <h2 class="ck-judul">Bayar per karyawan aktif — semua fitur termasuk</h2>
+        <p class="ck-desk">Tidak ada paket “dasar” yang dipotong-potong. Harga sama untuk Mode Faskes maupun Umum.</p>
+      </div>
+      <div class="ck-harga">
+        <div class="ck-harga-kartu">
+          <div class="ck-harga-nama">s.d. 50 karyawan</div>
+          <div class="ck-harga-angka">Rp 7.000</div>
+          <div class="ck-harga-satuan">per karyawan aktif / bulan</div>
+          <ul class="ck-poin kecil"><li>Ditagih tiap periode gaji sesuai jumlah karyawan aktif</li><li>Semua fitur termasuk</li></ul>
+        </div>
+        <div class="ck-harga-kartu sorot">
+          <div class="ck-label-sorot">TARIF TURUN OTOMATIS</div>
+          <div class="ck-harga-nama">51 karyawan ke atas</div>
+          <div class="ck-harga-angka">Rp 5.000</div>
+          <div class="ck-harga-satuan">per karyawan aktif / bulan</div>
+          <ul class="ck-poin kecil"><li>Berlaku untuk <b>semua</b> karyawan begitu lewat 50 orang</li><li>Grup: dihitung dari total karyawan se-grup</li></ul>
+        </div>
+        <div class="ck-harga-kartu">
+          <div class="ck-harga-nama">Kontrak 1 tahun</div>
+          <div class="ck-harga-angka">Rp 5.000</div>
+          <div class="ck-harga-satuan">per karyawan / bulan, berapa pun jumlahnya</div>
+          <ul class="ck-poin kecil"><li>Kuota karyawan × 12 bulan dibayar di muka</li><li>Karyawan di atas kuota ditagih per periode</li><li>Tarif tetap selama kontrak berjalan</li></ul>
+        </div>
+      </div>
+      <div class="ck-dua">
+        <div class="ck-panel">
+          <h4>Contoh perhitungan</h4>
+          <table class="ck-tabel">
+            <tr><td>25 karyawan, bulanan<span class="rumus">25 × Rp 7.000</span></td><td class="angka">Rp 175.000 / bulan</td></tr>
+            <tr><td>150 karyawan, bulanan<span class="rumus">150 × Rp 5.000</span></td><td class="angka">Rp 750.000 / bulan</td></tr>
+            <tr><td>25 karyawan, kontrak 1 tahun<span class="rumus">25 × Rp 5.000 × 12, dibayar di muka</span></td><td class="angka">Rp 1.500.000 / tahun</td></tr>
+            <tr><td>Grup 3 cabang × 30 karyawan<span class="rumus">90 karyawan se-grup × Rp 5.000</span></td><td class="angka">Rp 450.000 / bulan</td></tr>
+          </table>
+        </div>
+        <div class="ck-panel">
+          <h4>Ketentuan tagihan</h4>
+          <ul class="ck-poin kecil">
+            <li><b>Masa coba gratis:</b> minimal 7 hari sejak akun dibuat, lalu berlanjut sampai tanggal tutup (cutoff) gaji periode itu. Contoh dengan cutoff tanggal 25: akun dibuat 9 Des → gratis s.d. 25 Des; dibuat 20 Des → gratis s.d. 25 Jan.</li>
+            <li><b>Karyawan aktif</b> = aktif minimal 1 hari dalam periode tagihan.</li>
+            <li>Tagihan terbit sehari sesudah tanggal tutup periode dan <b>jatuh tempo 14 hari</b>. Invoice PDF dikirim bersama email tagihan dan bisa diunduh dari menu Langganan (Subscription).</li>
+            <li>Bayar lewat <b>payment gateway Xendit</b> atau <b>transfer BCA</b> (berita transfer = nomor invoice). Biaya layanan gateway, bila ada, ditampilkan sebelum membayar.</li>
+            <li>Perusahaan pemotong PPh 23 dapat meminta invoice dengan PPh 23 — hubungi kami.</li>
+          </ul>
+          <p class="ck-ket" style="text-align:left;margin-top:12px">Ketentuan lengkap: <a href="https://cekrek.teknomedis.com/syarat" target="_blank" rel="noopener">Syarat &amp; Ketentuan Cekrek</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARA MULAI -->
+  <section id="ck-mulai" style="background:var(--bg2)">
+    <div class="container">
+      <div class="ck-head tengah">
+        <div class="ck-tag">Cara mulai</div>
+        <h2 class="ck-judul">Empat langkah sampai karyawan absen</h2>
+        <p class="ck-desk">Akun Cekrek dibuatkan oleh tim TeknoMedis — belum ada pendaftaran mandiri di web, dan tidak lewat Hub.</p>
+      </div>
+      <div class="ck-langkah">
+        <div><h4>Konsultasi &amp; demo</h4><p>Ceritakan jumlah karyawan, pola shift, dan cara absen &amp; gaji saat ini; tim kami menunjukkan cara Cekrek menanganinya.</p></div>
+        <div><h4>Akun dibuatkan tim kami</h4><p>Pilih Mode Faskes atau Umum. HR mendapat akses login ke cekrek.teknomedis.com, dan masa coba gratis dimulai.</p></div>
+        <div><h4>Isi data dengan Panduan Awal</h4><p>Setelan gaji, lokasi absen, struktur organisasi, dan shift; karyawan diimpor dari templat Excel.</p></div>
+        <div><h4>Karyawan mulai absen</h4><p>Karyawan memasang Cekrek dari Google Play (iPhone: Web App), lalu absen, melihat jadwal, dan mengajukan cuti atau lembur dari HP.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ CEKREK -->
+  <section id="ck-faq">
+    <div class="container">
+      <div class="ck-head tengah">
+        <div class="ck-tag">Tanya jawab</div>
+        <h2 class="ck-judul">Pertanyaan tentang Cekrek</h2>
+      </div>
+      <div class="ck-faq">
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Apakah Cekrek hanya untuk klinik?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Tidak. Cekrek punya dua mode: <strong>Mode Umum</strong> untuk perusahaan &amp; usaha (ritel, F&amp;B, pabrik, kantor, logistik, jasa) dan <strong>Mode Faskes</strong> untuk klinik &amp; rumah sakit (STR/SIP/SIK, jasa medis, K3RS). Mode dipilih saat akun dibuat; harganya sama.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Apakah absen membutuhkan internet?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Ya. Absensi dari aplikasi membutuhkan koneksi internet, GPS, dan kamera yang berfungsi di HP karyawan — tidak ada absen offline. Kalau di lokasi kerja sinyal sering hilang, sampaikan saat konsultasi supaya bisa kita bahas bersama.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Bisakah karyawan yang memakai iPhone ikut absen?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Bisa, lewat Web App: buka <strong>cekrek.teknomedis.com/karyawan</strong> di Safari, lalu absen dari sana. Beberapa fitur hanya ada di aplikasi Android: notifikasi pengingat, cek wajah di foto selfie, dan blokir GPS palsu.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Apakah ada pengenalan wajah?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Cek wajah di aplikasi Android memastikan <strong>ada wajah</strong> di foto selfie (foto lensa tertutup ditolak) — bukan pengenalan identitas. Pengamannya digabung: foto selfie, GPS di dalam radius lokasi, akun yang terikat ke satu HP, dan blokir GPS palsu.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Berapa lama sampai Cekrek bisa dipakai?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Akun dibuatkan tim kami setelah konsultasi. Sesudah itu Panduan Awal menuntun HR mengisi setelan gaji, lokasi absen, struktur, dan shift; karyawan diimpor dari templat Excel. Lamanya tergantung kesiapan data Anda.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Apakah hitungan gaji, BPJS, dan pajaknya pasti benar?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Cekrek menghitung otomatis dari data dan setelan yang diisi perusahaan — komponen gaji, status karyawan, PTKP, jadwal, dan absensi. Hasilnya tetap diperiksa perusahaan sebelum gaji dibayar atau pajak dilaporkan. Bila ada hitungan yang tidak sesuai aturan, laporkan kepada kami; kami periksa dan perbaiki.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Bagaimana cara membayar tagihan?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Tagihan terbit sehari sesudah tanggal tutup periode gaji dan jatuh tempo 14 hari kemudian. HR membayar dari menu <strong>Langganan (Subscription)</strong> di Cekrek lewat payment gateway Xendit, atau transfer ke rekening BCA yang tercantum di tagihan. Invoice PDF dikirim bersama email tagihan.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Apa yang terjadi kalau tagihan terlambat dibayar?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Bila ada dua tagihan atau lebih yang lewat jatuh tempo, pembuatan gaji dibatasi sampai tunggakan dilunasi. Bila belum dilunasi 10 hari sesudah jatuh tempo tagihan kedua — atau tagihan kontrak 1 tahun belum dibayar 10 hari sesudah jatuh temponya — akses dikunci: hanya menu Langganan dan Pusat Unduhan yang bisa dibuka, dan karyawan tidak bisa masuk aplikasi. Kunci terbuka otomatis begitu pembayaran tercatat; data tetap tersimpan.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Bagaimana kalau kami ingin berhenti berlangganan?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a"><strong>Perusahaan mandiri:</strong> HR dapat mengajukan berhenti dari menu <strong>Langganan (Subscription)</strong> di Cekrek, atau menghubungi kami. <strong>Grup:</strong> hubungi kami — berhenti berlaku untuk seluruh entitas grup. Berhenti berlaku sesudah tanggal tutup periode yang sedang berjalan — atau sesudah kontrak 1 tahun berakhir, bila ada — dan sebelum itu masih bisa dibatalkan. Tagihan periode terakhir tetap dibayar; sesudahnya tidak ada tagihan baru.<br><br>Sesudah berhenti berlaku, menu Langganan dan Pusat Unduhan tetap bisa dibuka untuk mengunduh data, sedangkan karyawan tidak bisa masuk aplikasi. Akun ditutup penuh 90 hari kemudian. Data tidak dihapus karena berhenti berlangganan, dan Anda bisa berlangganan lagi setelah seluruh tagihan dilunasi.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Siapa pemilik data? Bisakah datanya diunduh?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Data karyawan milik perusahaan Anda. Data karyawan, absensi, dan penggajian bisa diunduh dari <strong>Pusat Unduhan</strong> (Excel/PDF/ZIP). Kami tidak menjual data pribadi — rinciannya di <a href="https://cekrek.teknomedis.com/privacy" target="_blank" rel="noopener" style="color:var(--ck-tua);font-weight:600">Kebijakan Privasi Cekrek</a>.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="ck-cta" id="ck-kontak">
+    <div class="container">
+      <h2>Siap mencoba Cekrek?</h2>
+      <p>Jadwalkan demo bersama tim kami, lalu coba gratis selama masa coba.</p>
+      <div class="ck-btns">
+        <a class="ck-btn ck-btn-utama" data-wa-link data-wa-text="Halo TeknoMedis, saya ingin menjadwalkan demo Cekrek (absensi & payroll)." href="https://wa.me/6288211213393?text=Halo%20TeknoMedis%2C%20saya%20ingin%20menjadwalkan%20demo%20Cekrek%20(absensi%20%26%20payroll)." target="_blank" rel="noopener">WhatsApp Kami</a>
+        <button class="ck-btn ck-btn-garis" onclick="ckKeFormulir()">Isi Formulir Konsultasi</button>
+        <a class="ck-btn ck-btn-garis" href="https://play.google.com/store/apps/details?id=com.teknomedis.cekrek" target="_blank" rel="noopener">Google Play</a>
+      </div>
+      <div class="ck-kecil">Sudah berlangganan? Login HR/Direktur: <a href="https://cekrek.teknomedis.com" target="_blank" rel="noopener">cekrek.teknomedis.com</a></div>
+    </div>
+  </section>
+</div>
+
 <!-- ===== SYARAT & KETENTUAN ===== -->
 <div id="page-syarat" class="page">
   <div class="legal-page">
@@ -879,7 +1465,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <button class="back-btn" onclick="showPage('home')" style="margin-bottom:20px">← Kembali ke Beranda</button>
         <div class="legal-tag">Legal</div>
         <h1 class="legal-h1">Syarat &amp; Ketentuan</h1>
-        <p class="legal-meta">Berlaku sejak 1 Januari 2026 &nbsp;·&nbsp; PT Tekno Medis Solusi Digital</p>
+        <p class="legal-meta">Berlaku sejak 1 Januari 2026 &nbsp;·&nbsp; Diperbarui 9 Desember 2026 &nbsp;·&nbsp; PT Tekno Medis Solusi Digital</p>
       </div>
     </div>
     <div class="legal-body">
@@ -889,7 +1475,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       <p>Dalam dokumen ini, istilah-istilah berikut memiliki arti sebagaimana didefinisikan:</p>
       <ul>
         <li><strong>"TeknoMedis"</strong> merujuk pada PT Tekno Medis Solusi Digital, penyedia layanan perangkat lunak manajemen fasilitas kesehatan.</li>
-        <li><strong>"Layanan"</strong> merujuk pada seluruh produk perangkat lunak yang disediakan TeknoMedis, termasuk namun tidak terbatas pada TeknoMedis Care dan HRIS Klinik.</li>
+        <li><strong>"Layanan"</strong> merujuk pada seluruh produk perangkat lunak yang disediakan TeknoMedis, termasuk namun tidak terbatas pada TeknoMedis Care dan Cekrek.</li>
         <li><strong>"Pengguna"</strong> adalah rumah sakit, klinik, atau entitas fasilitas kesehatan yang mendaftarkan diri dan menggunakan Layanan.</li>
         <li><strong>"Akun"</strong> adalah akses unik yang diberikan kepada Pengguna setelah pendaftaran dan pembayaran berhasil diproses.</li>
         <li><strong>"Data Pengguna"</strong> adalah seluruh informasi yang dimasukkan, diunggah, atau diproses oleh Pengguna melalui Layanan.</li>
@@ -899,6 +1485,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       <h2>2. Penerimaan Syarat</h2>
       <p>Penggunaan Layanan TeknoMedis menandakan persetujuan Pengguna terhadap Syarat &amp; Ketentuan ini. Jika Pengguna tidak menyetujui, harap hentikan penggunaan Layanan dan hubungi kami untuk proses penghentian akun.</p>
       <p>Syarat ini berlaku untuk seluruh penggunaan Layanan, termasuk uji coba, akses demo, dan langganan berbayar.</p>
+      <p><strong>Khusus Cekrek:</strong> penggunaan Cekrek juga diatur oleh <a href="https://cekrek.teknomedis.com/syarat" target="_blank" rel="noopener">Syarat &amp; Ketentuan Cekrek</a> dan <a href="https://cekrek.teknomedis.com/privacy" target="_blank" rel="noopener">Kebijakan Privasi Cekrek</a>. Bila ada perbedaan, untuk Cekrek yang berlaku adalah ketentuan Cekrek — antara lain soal pendaftaran (akun dibuatkan tim TeknoMedis, tidak melalui Hub TeknoMedis), pengguna (fasilitas kesehatan maupun perusahaan &amp; usaha umum), tagihan, keterlambatan pembayaran, dan berhenti berlangganan.</p>
 
       <h2>3. Akun &amp; Akses Layanan</h2>
       <h3>3.1 Pendaftaran</h3>
@@ -911,7 +1498,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       <h2>4. Paket Layanan &amp; Pembayaran</h2>
       <h3>4.1 Jenis Layanan</h3>
       <ul>
-        <li><strong>Produk SaaS (Berlangganan):</strong> Dibayar per bulan atau per tahun. Akses berlanjut selama langganan aktif. Contoh: TeknoMedis Care, HRIS Klinik.</li>
+        <li><strong>Produk SaaS (Berlangganan):</strong> Dibayar per bulan atau per tahun. Akses berlanjut selama langganan aktif. Contoh: TeknoMedis Care, Cekrek.</li>
         <li><strong>Produk On-Premise (Berlangganan):</strong> Diinstal di infrastruktur Pengguna sendiri, dengan pembayaran berlangganan sesuai paket yang dipilih (bulanan, tahunan, atau paket lain yang tersedia).</li>
       </ul>
       <h3>4.2 Pembayaran</h3>
@@ -982,14 +1569,16 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <button class="back-btn" onclick="showPage('home')" style="margin-bottom:20px">← Kembali ke Beranda</button>
         <div class="legal-tag">Legal</div>
         <h1 class="legal-h1">Kebijakan Pengembalian Dana</h1>
-        <p class="legal-meta">Berlaku sejak 1 Januari 2026 &nbsp;·&nbsp; PT Tekno Medis Solusi Digital</p>
+        <p class="legal-meta">Berlaku sejak 1 Januari 2026 &nbsp;·&nbsp; Diperbarui 9 Desember 2026 &nbsp;·&nbsp; PT Tekno Medis Solusi Digital</p>
       </div>
     </div>
     <div class="legal-body">
       <div class="legal-box info">Kami ingin Anda puas dengan Layanan TeknoMedis. Jika ada kendala, tim kami siap membantu sebelum Anda mempertimbangkan pengembalian dana.</div>
 
+      <div class="legal-box info"><strong>Cekrek</strong> memakai masa coba gratis di awal, dan langganan bulanannya ditagih sesudah periode berjalan. Ketentuan tagihan (termasuk kontrak 1 tahun), keterlambatan pembayaran, dan berhenti berlangganan Cekrek diatur dalam <a href="https://cekrek.teknomedis.com/syarat" target="_blank" rel="noopener">Syarat &amp; Ketentuan Cekrek</a>. Pertanyaan soal tagihan Cekrek dapat disampaikan ke kontak di bawah.</div>
+
       <h2>1. Produk SaaS — Berlangganan</h2>
-      <p>Untuk produk berbasis langganan (TeknoMedis Care, HRIS Klinik), berlaku ketentuan berikut:</p>
+      <p>Untuk produk berbasis langganan (TeknoMedis Care), berlaku ketentuan berikut:</p>
       <h3>1.1 Garansi 7 Hari</h3>
       <p>Pengguna baru yang melakukan pembayaran pertama kali berhak mengajukan pengembalian dana penuh dalam <strong>7 hari kalender</strong> sejak tanggal aktivasi, dengan syarat:</p>
       <ul>
@@ -1057,27 +1646,29 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <button class="back-btn" onclick="showPage('home')" style="margin-bottom:20px">← Kembali ke Beranda</button>
         <div class="legal-tag">Bantuan</div>
         <h1 class="legal-h1">Pertanyaan yang Sering Diajukan</h1>
-        <p class="legal-meta">FAQ &nbsp;·&nbsp; Diperbarui Mei 2026</p>
+        <p class="legal-meta">FAQ &nbsp;·&nbsp; Diperbarui Desember 2026</p>
       </div>
     </div>
     <div class="legal-body">
       <p style="margin-bottom:24px;color:#64748b">Tidak menemukan jawaban yang Anda cari? Hubungi kami via <a href="https://wa.me/6288211213393" target="_blank" style="color:var(--primary);font-weight:600">WhatsApp</a> — kami siap membantu.</p>
 
+      <div class="legal-box info" style="margin-top:0;margin-bottom:24px">Pertanyaan khusus <strong>Cekrek</strong> (absensi, SDM &amp; penggajian) — masa coba, harga, iPhone, tagihan, berhenti berlangganan — dijawab di <a href="#cekrek" onclick="showProductPage('cekrek');setTimeout(()=>ckKe('ck-faq'),250);return false;">halaman Cekrek</a>.</div>
+
       <div class="faq-cat">🏥 Umum</div>
 
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)">Apa itu TeknoMedis?<span class="faq-chevron">▼</span></button>
-        <div class="faq-a">TeknoMedis adalah platform software manajemen fasilitas kesehatan yang dikembangkan oleh PT Tekno Medis Solusi Digital. Saat ini kami menyediakan dua produk: <strong>TeknoMedis Care</strong> untuk layanan pasien (aplikasi pasien &amp; dokter, booking, pengingat WhatsApp, chatbot AI) dan <strong>HRIS Klinik</strong> untuk pengelolaan SDM (absensi GPS, cuti, reimbursement, payroll).</div>
+        <div class="faq-a">TeknoMedis adalah platform software yang dikembangkan oleh PT Tekno Medis Solusi Digital untuk fasilitas kesehatan — dan lewat Cekrek, juga untuk perusahaan &amp; usaha umum. Saat ini kami menyediakan tiga produk: <strong>TeknoMedis Care</strong> untuk layanan pasien (aplikasi pasien &amp; dokter, booking, pengingat WhatsApp, chatbot AI), <strong>TeknoMedis ChatBot</strong> untuk customer service AI di WhatsApp, dan <strong>Cekrek</strong> untuk absensi, SDM &amp; penggajian (absensi selfie + GPS, jadwal shift, cuti, lembur, payroll dengan BPJS &amp; PPh 21).</div>
       </div>
 
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)">Klinik kami perlu beli server atau punya staf IT?<span class="faq-chevron">▼</span></button>
-        <div class="faq-a">Tidak. Kedua produk kami berbasis cloud — dibuka lewat browser biasa, plus aplikasi Android untuk pasien, dokter, dan karyawan. Tidak ada server yang harus dibeli, tidak ada instalasi di komputer klinik, dan tidak perlu staf IT khusus.<br><br>Yang Anda siapkan cuma koneksi internet dan email klinik. Pemeliharaan server, backup, dan pembaruan aplikasi jadi urusan kami.</div>
+        <div class="faq-a">Tidak. Semua produk kami berbasis cloud — dibuka lewat browser biasa, plus aplikasi Android untuk pasien, dokter, dan karyawan. Tidak ada server yang harus dibeli, tidak ada instalasi di komputer klinik, dan tidak perlu staf IT khusus.<br><br>Yang Anda siapkan cuma koneksi internet dan email klinik. Pemeliharaan server, backup, dan pembaruan aplikasi jadi urusan kami.</div>
       </div>
 
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)">Apakah tersedia demo atau uji coba gratis?<span class="faq-chevron">▼</span></button>
-        <div class="faq-a">Ya, dan kami sebutkan bedanya supaya jelas:<br><br><strong>HRIS Klinik</strong> — tersedia pendaftaran gratis untuk klinik baru, bisa dicoba dulu sebelum berlangganan.<br><strong>TeknoMedis Care</strong> — langsung berlangganan, tanpa masa uji coba. Sebagai gantinya kami sediakan <strong>sesi demo langsung</strong> bersama tim, memakai contoh alur klinik Anda sendiri.<br><br>Hubungi kami via WhatsApp untuk menjadwalkan demo.</div>
+        <div class="faq-a">Ya, dan kami sebutkan bedanya supaya jelas:<br><br><strong>Cekrek</strong> — ada masa coba gratis: minimal 7 hari sejak akun dibuat, lalu berlanjut sampai tanggal tutup periode gaji. Akun dibuatkan tim kami setelah konsultasi atau demo.<br><strong>TeknoMedis Care</strong> — langsung berlangganan, tanpa masa uji coba. Sebagai gantinya kami sediakan <strong>sesi demo langsung</strong> bersama tim, memakai contoh alur klinik Anda sendiri.<br><br>Hubungi kami via WhatsApp untuk menjadwalkan demo.</div>
       </div>
 
       <div class="faq-item">
@@ -1094,7 +1685,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)">Bagaimana cara membeli produk TeknoMedis?<span class="faq-chevron">▼</span></button>
-        <div class="faq-a">Berlangganan dilakukan melalui <strong>Hub TeknoMedis</strong> di hub.teknomedis.com:<br><br>1. Kunjungi hub.teknomedis.com dan daftarkan akun fasilitas Anda.<br>2. Pilih produk dan paket berlangganan yang sesuai kebutuhan.<br>3. Lakukan pembayaran melalui metode yang tersedia.<br>4. Akses aktif otomatis dalam beberapa menit — link login dikirim ke email Anda.</div>
+        <div class="faq-a">Berlangganan dilakukan melalui <strong>Hub TeknoMedis</strong> di hub.teknomedis.com:<br><br>1. Kunjungi hub.teknomedis.com dan daftarkan akun fasilitas Anda.<br>2. Pilih produk dan paket berlangganan yang sesuai kebutuhan.<br>3. Lakukan pembayaran melalui metode yang tersedia.<br>4. Akses aktif otomatis dalam beberapa menit — link login dikirim ke email Anda.<br><br><strong>Khusus Cekrek:</strong> tidak melalui Hub. Hubungi kami untuk konsultasi &amp; demo; akun dibuatkan tim TeknoMedis, dan tagihan dibayar dari menu Langganan (Subscription) di dalam Cekrek.</div>
       </div>
 
       <div class="faq-item">
@@ -1109,7 +1700,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)">Bagaimana cara mendapatkan faktur resmi untuk keperluan akuntansi?<span class="faq-chevron">▼</span></button>
-        <div class="faq-a">Faktur digital tersedia secara otomatis di dashboard Hub TeknoMedis setiap kali pembayaran berhasil. Anda dapat mengunduhnya dalam format PDF. Jika memerlukan faktur fisik, kwitansi berlogo perusahaan, atau dokumen untuk keperluan audit, silakan hubungi tim kami via WhatsApp atau email.</div>
+        <div class="faq-a">Faktur digital tersedia secara otomatis di dashboard Hub TeknoMedis setiap kali pembayaran berhasil. Anda dapat mengunduhnya dalam format PDF. Jika memerlukan faktur fisik, kwitansi berlogo perusahaan, atau dokumen untuk keperluan audit, silakan hubungi tim kami via WhatsApp atau email.<br><br>Untuk <strong>Cekrek</strong>, invoice PDF dikirim bersama email tagihan dan bisa diunduh dari menu Langganan (Subscription) di Cekrek.</div>
       </div>
 
       <div class="faq-cat">⚙️ Teknis &amp; Persiapan</div>
@@ -1143,7 +1734,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)">Apa yang terjadi jika langganan kedaluwarsa?<span class="faq-chevron">▼</span></button>
-        <div class="faq-a">Jika langganan tidak diperpanjang setelah masa aktif berakhir, akses ke Layanan akan dinonaktifkan sementara. Data Anda <strong>tidak akan dihapus</strong> selama 30 hari setelah kedaluwarsa — Anda masih bisa memperpanjang dan langsung mengakses kembali tanpa kehilangan data. Setelah 30 hari tanpa perpanjangan, data mungkin dihapus permanen sesuai kebijakan retensi kami.</div>
+        <div class="faq-a">Jika langganan tidak diperpanjang setelah masa aktif berakhir, akses ke Layanan akan dinonaktifkan sementara. Data Anda <strong>tidak akan dihapus</strong> selama 30 hari setelah kedaluwarsa — Anda masih bisa memperpanjang dan langsung mengakses kembali tanpa kehilangan data. Setelah 30 hari tanpa perpanjangan, data mungkin dihapus permanen sesuai kebijakan retensi kami.<br><br><strong>Cekrek</strong> memakai ketentuan sendiri untuk keterlambatan pembayaran dan berhenti berlangganan — lihat <a href="#cekrek" onclick="showProductPage('cekrek');setTimeout(()=>ckKe('ck-faq'),250);return false;">FAQ di halaman Cekrek</a>.</div>
       </div>
 
       <div class="faq-item">
@@ -1181,6 +1772,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       </div>
       <div class="footer-links">
         <button onclick="showPage('home');smoothTo('produk')">Produk &amp; Harga</button>
+        <button onclick="showProductPage('cekrek')">Cekrek</button>
         <button onclick="showPage('home');smoothTo('fitur')">Fitur</button>
         <button onclick="showPage('home');smoothTo('cara-pakai')">Cara Mulai</button>
         <button onclick="showPage('home');smoothTo('playstore')">Play Store</button>
@@ -1315,38 +1907,6 @@ const PRODUCTS = {
     priceNote: 'Langganan bulanan + saldo AI',
     color: '#0891b2',
   },
-  hris: {
-    icon: '<img src="/assets/hris-icon.png" alt="HRIS" style="width:72%;height:72%;object-fit:contain">',
-    iconBg: '#fff',
-    status: 'Tersedia · SaaS',
-    statusClass: 'status-saas',
-    name: 'HRIS TeknoMedis',
-    tagline: 'Manajemen SDM Klinik Berbasis Cloud',
-    desc: 'Platform HRIS cloud untuk manajemen SDM klinik — absensi GPS, payroll PPh21 TER otomatis, cuti berjenjang, jasa medis dokter, dan approval direktur dengan paket per karyawan aktif.',
-    features: [
-      'Absensi selfie + GPS geofencing',
-      'Payroll PPh21 TER + BPJS otomatis',
-      'Cuti berjenjang + upload dokumen',
-      'Jasa medis dokter per tindakan',
-      'Approval supervisor + HR + direktur',
-      'Reimbursement + upload struk',
-      'Tukar shift 2-langkah (rekan → HR)',
-      'Multi-role: HR / Manager / Direktur',
-      'Cloud SaaS — akses dari mana saja',
-      'Harga transparan per karyawan aktif',
-    ],
-    specs: [
-      {label:'Tipe', val:'SaaS Cloud'},
-      {label:'Database', val:'Server TeknoMedis'},
-      {label:'Platform', val:'Web + aplikasi mobile'},
-      {label:'Billing', val:'Per karyawan aktif'},
-      {label:'Internet', val:'Diperlukan'},
-      {label:'Mobile App', val:'Disiapkan di Play Store'},
-    ],
-    appTarget: 'playstore',
-    priceNote: 'Harga per karyawan aktif',
-    color: '#6366f1',
-  },
 };
 
 // SPA routing
@@ -1354,6 +1914,29 @@ function showPage(page) {
   document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
   document.getElementById('page-' + page).classList.add('active');
   window.scrollTo({top:0,behavior:'smooth'});
+  _ckAlamat(page === 'cekrek');
+}
+
+// Halaman Cekrek punya alamat sendiri: teknomedis.com/#cekrek (juga ?produk=cekrek) — bisa dibagikan & dibuka langsung.
+function _ckAlamat(buka) {
+  try {
+    const u = new URL(location.href);
+    const adaProduk = u.searchParams.get('produk') === 'cekrek';
+    if (!buka && u.hash !== '#cekrek' && !adaProduk) return;
+    if (adaProduk) u.searchParams.delete('produk');
+    u.hash = buka ? 'cekrek' : '';
+    history.replaceState(null, '', u.pathname + u.search + u.hash);
+  } catch (e) {}
+}
+function ckKe(id) {
+  const el = document.getElementById(id);
+  if (el) el.scrollIntoView({behavior:'smooth', block:'start'});
+}
+function ckKeFormulir() {
+  showPage('home');
+  const sel = document.getElementById('lf_product');
+  if (sel) sel.value = 'cekrek';
+  setTimeout(() => smoothTo('kontak'), 150);
 }
 
 function toggleFaq(btn) {
@@ -1364,6 +1947,8 @@ function toggleFaq(btn) {
 }
 
 function showProductPage(code) {
+  // Cekrek = halaman statis sendiri (#page-cekrek). HRIS tak lagi dijual di situs ini → diarahkan ke Cekrek (9 Des 2026).
+  if (code === 'cekrek' || code === 'hris') { showPage('cekrek'); return; }
   const p = PRODUCTS[code];
   if (!p) return;
 
@@ -1456,14 +2041,6 @@ async function loadProductPricing(code) {
     return;
   }
 
-  // HRIS tetap pakai HRIS API (existing pattern)
-  if (code === 'hris') {
-    grid.innerHTML = '';
-    grid.id = 'hris-plans-grid';  // re-use existing loader
-    loadHrisPlans();
-    return;
-  }
-
   try {
     // Production: nginx route /api/catalog ke license-server.
     // Local dev tanpa nginx: fallback ke /api/license-catalog proxy landing.
@@ -1483,7 +2060,6 @@ async function loadProductPricing(code) {
 
     // Label kontekstual per produk
     const unitLabel = (
-      code === 'hris' ? 'karyawan' :
       code === 'care' ? 'staf klinik' :
       'pengguna'
     );
@@ -1551,75 +2127,12 @@ window.addEventListener('scroll', () => {
   document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 20);
 });
 
-// Load HRIS plans from HRIS API directly
-async function loadHrisPlans() {
-  const grid = document.getElementById('hris-plans-grid');
-  if (!grid) return;
-  try {
-    const res = await fetch('https://hris.teknomedis.com/api/signup/plans');
-    const data = await res.json();
-    // /api/signup/plans returns { plans: { starter: {...}, basic: {...}, ... } }
-    // 4 Des 2026: tenant baru = paket OTOMATIS (otomatis + dari/sampai; ≤50 Rp 7.000 / 51+ Rp 5.000) — HRIS hanya
-    // mengirim paket ini bila aktif (tanpa dobel Growth/Pro) + opsi kontrak_1_tahun. Tanpa itu → kartu lama.
-    const plansObj = data.plans || {};
-    const kontrak = data.kontrak_1_tahun || null;
-    const plans = Object.entries(plansObj).map(([code, p]) => ({
-      code,
-      name: p.name,
-      price: p.price_per_employee || p.price_monthly,
-      employee_limit: p.employee_limit,
-      features: p.features || [],
-      otomatis: !!p.otomatis,
-      dari: p.dari,
-      sampai: p.sampai,
-    })).sort((a, b) => (a.otomatis && b.otomatis) ? ((a.dari||0) - (b.dari||0)) : ((a.price||0) - (b.price||0)));
-    if (!plans.length) throw new Error('Empty plans');
-    // "POPULER" = plan kedua termurah kalau ada 3+, kalau cuma 2 pilih yg kedua
-    const popularIdx = plans.length >= 3 ? 1 : (plans.length - 1);
-    const fmtRp = n => Math.round(n).toLocaleString('id-ID');
-    grid.innerHTML = plans.map((p, i) => {
-      const popular = i === popularIdx && plans.length > 2;
-      const unlimited = !p.employee_limit || p.employee_limit >= 999;
-      const rentang = p.sampai ? `${p.dari}–${p.sampai} karyawan` : `${p.dari} karyawan ke atas`;
-      const kontrakLi = (p.otomatis && kontrak && kontrak.tarif && p.price > kontrak.tarif)
-        ? `<li>Kontrak 1 tahun: Rp ${fmtRp(kontrak.tarif)}/karyawan (bayar di muka)</li>` : '';
-      const hubUrl = withAffiliateRef(`https://hub.teknomedis.com?product=hris&plan=${encodeURIComponent(p.code || '')}`);
-      return `
-        <div class="price-card${popular ? ' popular' : ''}">
-          ${popular ? '<div class="popular-badge">POPULER</div>' : ''}
-          <div class="price-name">${p.name}</div>
-          <div class="price-desc">${p.otomatis ? rentang : (unlimited ? 'Unlimited karyawan' : 'Maks ' + p.employee_limit + ' karyawan')}</div>
-          <div class="price-amount">${fmtRp(p.price)}</div>
-          <div class="price-period">/pegawai/bln</div>
-          <ul class="price-features">
-            <li>Absensi selfie + GPS geofencing</li>
-            <li>Payroll PPh21 TER otomatis</li>
-            <li>Cuti berjenjang + approval direktur</li>
-            <li>Reimbursement + tukar shift</li>
-            <li>${p.otomatis ? 'Tarif otomatis ikut jumlah karyawan aktif' : (unlimited ? 'Unlimited karyawan + Priority Support' : 'Max ' + p.employee_limit + ' karyawan aktif')}</li>
-            <li>Billing per karyawan aktif</li>${kontrakLi}
-          </ul>
-          <a href="${hubUrl}" target="_blank" class="btn-price ${popular ? 'btn-price-primary' : 'btn-price-outline'}">Beli via Hub</a>
-        </div>
-      `;
-    }).join('');
-  } catch (e) {
-    // Fallback message — biar gak nampilin angka stale kalau API down.
-    // Harga otentik selalu di Hub / dashboard subscription, bukan landing.
-    grid.innerHTML = `
-      <div style="grid-column:1/-1;text-align:center;padding:30px;color:var(--text3);background:var(--panel);border-radius:12px">
-        <div style="font-size:24px;margin-bottom:8px">📋</div>
-        <div style="font-weight:600;margin-bottom:4px">Daftar paket sedang dimuat...</div>
-        <div style="font-size:13px">Untuk detail harga + paket terbaru, silakan cek langsung di
-          <a href="https://hub.teknomedis.com" target="_blank" style="color:var(--accent2);text-decoration:none;font-weight:600">Hub TeknoMedis</a>,
-          atau hubungi <a href="https://wa.me/6288211213393" data-wa-link target="_blank" style="color:var(--accent2);text-decoration:none;font-weight:600">tim sales</a>.
-        </div>
-      </div>
-    `;
-  }
-}
-
-loadHrisPlans();
+// teknomedis.com/#cekrek atau ?produk=cekrek → langsung buka halaman Cekrek
+(function ckBukaDariAlamat() {
+  const q = new URLSearchParams(location.search).get('produk');
+  if (location.hash === '#cekrek' || q === 'cekrek') showPage('cekrek');
+})();
+window.addEventListener('hashchange', () => { if (location.hash === '#cekrek') showPage('cekrek'); });
 // Hub now web-based (hub.teknomedis.com) — no auto-fill download link needed
 
 // === LEAD CAPTURE FORM ===
@@ -1798,7 +2311,11 @@ async function loadAffiliateDashboard(e) {
     if (wa) {
       const msg = encodeURIComponent(d.wa_default_message || '');
       const href = `https://wa.me/${wa}` + (msg ? `?text=${msg}` : '');
-      document.querySelectorAll('[data-wa-link]').forEach(el => { el.href = href; });
+      document.querySelectorAll('[data-wa-link]').forEach(el => {
+        // data-wa-text = pesan khusus tombol (mis. jadwal demo Cekrek); tanpa itu = pesan bawaan dari panel.
+        const t = el.dataset.waText;
+        el.href = t ? `https://wa.me/${wa}?text=${encodeURIComponent(t)}` : href;
+      });
     }
     document.querySelectorAll('[data-wa-display]').forEach(el => {
       el.textContent = d.wa_display || d.wa_number || '';

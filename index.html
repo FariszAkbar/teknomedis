@@ -1756,6 +1756,17 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <div class="ck-harga-kartu"><div class="ck-harga-nama">6 bulan</div><div class="ck-harga-angka">Rp 67.500</div><div class="ck-harga-satuan">per bulan · Rp 405.000 untuk 6 bulan</div><div class="cb-hemat">Hemat 10%</div><a class="ck-btn ck-btn-terang" href="https://hub.teknomedis.com?product=chatbot" target="_blank" rel="noopener">Daftar via Hub</a></div>
         <div class="ck-harga-kartu sorot"><div class="ck-label-sorot">PALING HEMAT</div><div class="ck-harga-nama">12 bulan</div><div class="ck-harga-angka">Rp 63.750</div><div class="ck-harga-satuan">per bulan · Rp 765.000 untuk 12 bulan</div><div class="cb-hemat">Hemat 15%</div><a class="ck-btn ck-btn-utama" href="https://hub.teknomedis.com?product=chatbot" target="_blank" rel="noopener">Daftar via Hub</a></div>
       </div>
+      <!-- Paket hemat & tarif Instagram/Facebook: hanya tampil bila sudah dijual (diisi dari API ChatBot). -->
+      <div id="cb-paket" hidden style="margin-top:34px">
+        <div class="ck-head tengah" style="margin-bottom:18px"><h3 class="ck-judul" style="font-size:24px">Paket hemat</h3>
+          <p class="ck-desk">Beberapa kebutuhan sekaligus dengan potongan harga — dibayar sekali.</p></div>
+        <div class="ck-harga" id="cb-paket-grid"></div>
+      </div>
+      <div id="cb-sosial-harga" hidden class="ck-panel" style="margin-top:22px">
+        <h4>Instagram &amp; Facebook</h4>
+        <p class="ck-ket" style="text-align:left;margin:0">DM Instagram dan pesan Messenger masuk ke Chat Pasien dan dijawab bot yang sama. Lisensi per kanal, terpisah dari langganan:</p>
+        <ul class="ck-poin kecil" id="cb-sosial-daftar" style="margin-top:8px"></ul>
+      </div>
       <div class="ck-dua">
         <div class="ck-panel">
           <h4>Saldo AI — bayar sesuai pemakaian</h4>
@@ -2555,6 +2566,39 @@ function cbMuatHarga() {
         </div>`;
       }).join('');
       grid.classList.toggle('cb-empat', subs.length >= 4);
+      // Tarif Instagram / Facebook (owner 12 Des 2026): hanya muncul di API bila sudah dijual (> 0).
+      const sos = [];
+      if (d.ig_price > 0) sos.push(`<li><b>Instagram:</b> ${rp(d.ig_price)} per akun per bulan${d.max_ig_accounts ? ` (sampai ${d.max_ig_accounts} akun)` : ''}.</li>`);
+      if (d.fb_price > 0) sos.push(`<li><b>Facebook Messenger:</b> ${rp(d.fb_price)} per Halaman per bulan${d.max_fb_pages ? ` (sampai ${d.max_fb_pages} Halaman)` : ''}.</li>`);
+      const sosBox = document.getElementById('cb-sosial-harga');
+      if (sosBox && sos.length) {
+        document.getElementById('cb-sosial-daftar').innerHTML = sos.join('') + '<li>Balasan bot memotong Saldo AI seperti di WhatsApp; Meta tidak memungut biaya pesan Instagram/Messenger.</li>';
+        sosBox.hidden = false;
+      }
+      // Paket hemat (bundling dari Panel): angka dihitung server ChatBot, di sini hanya ditampilkan.
+      const paket = (d.paket || []).filter((p) => p.total_rp > 0);
+      const pBox = document.getElementById('cb-paket');
+      const pGrid = document.getElementById('cb-paket-grid');
+      if (pBox && pGrid && paket.length) {
+        const esc = (t) => String(t || '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+        const tgl = (iso) => new Date(iso + 'T12:00:00+07:00').toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
+        pGrid.innerHTML = paket.map((p) => {
+          const k = p.komponen || {};
+          const isi = [k.langganan && `Langganan ${p.months} bulan`, k.meta && `${k.meta} lisensi nomor resmi`,
+            k.ig && `${k.ig} akun Instagram`, k.fb && `${k.fb} Halaman Facebook`, k.saldo_ai && `Saldo AI ${rp(k.saldo_ai)}`].filter(Boolean);
+          return `<div class="ck-harga-kartu sorot">
+            ${p.diskon_rp > 0 ? `<div class="ck-label-sorot">HEMAT ${rp(p.diskon_rp)}</div>` : ''}
+            <div class="ck-harga-nama">${esc(p.nama)}</div>
+            ${p.diskon_rp > 0 ? `<div style="font-size:13px;color:var(--text2);text-decoration:line-through;margin-top:8px">${rp(p.normal_rp)}</div>` : ''}
+            <div class="ck-harga-angka">${rp(p.total_rp)}</div>
+            <div class="ck-harga-satuan">${p.months} bulan${p.selesai ? ` · promo sampai ${tgl(p.selesai)}` : ''}</div>
+            ${p.deskripsi ? `<p class="ck-ket" style="text-align:left;margin:0 0 10px">${esc(p.deskripsi)}</p>` : ''}
+            <ul class="ck-poin kecil" style="margin-bottom:16px">${isi.map((x) => `<li>${x}</li>`).join('')}</ul>
+            <a class="ck-btn ck-btn-utama" href="${hub}" target="_blank" rel="noopener">Daftar via Hub</a>
+          </div>`;
+        }).join('');
+        pBox.hidden = false;
+      }
     })
     .catch(() => { _cbHarga = null; });
   return _cbHarga;

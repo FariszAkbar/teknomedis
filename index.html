@@ -107,7 +107,7 @@ nav.scrolled{box-shadow:0 2px 20px rgba(0,0,0,0.06)}
 .integrasi-desc{font-size:13.5px;color:var(--text2);line-height:1.6;margin-top:8px}
 
 /* PRODUCT CARDS */
-.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.product-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
 .product-card{background:#fff;border-radius:16px;padding:28px;border:1.5px solid var(--border);transition:all .25s;cursor:pointer;position:relative;overflow:hidden;display:flex;flex-direction:column;gap:12px}
 .product-card:hover{border-color:var(--primary);box-shadow:0 6px 28px rgba(8,145,178,0.1);transform:translateY(-3px)}
 .product-card.coming{opacity:.7;cursor:default}
@@ -552,6 +552,162 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
    sehingga di HP seluruh beranda tampil mengecil. min-width:0 membuat kolom grid boleh menyempit. */
 .affiliate-grid>div{min-width:0}
 .affiliate-grid input,.affiliate-grid textarea{min-width:0;max-width:100%}
+/* ===== SiJaspel (15 Des 2026): #page-sijaspel + sorotan beranda memakai kerangka ck-* Cekrek, warna hijau-emas SiJaspel ===== */
+.sj-tema{--ck:#3ccf98;--ck-tua:#0B6B53;--ck-tinta:#0f2a22;--ck-krem:#e8f5ef;--ck-abu:#55655e;--sj-emas:#B8860B;--sj-emas-muda:#f3c969}
+#page-sijaspel{background:#fff}
+#page-sijaspel section{scroll-margin-top:130px}
+.sj-tema .ck-btn-utama:hover{background:#6ee7b7;box-shadow:0 8px 22px rgba(60,207,152,.35)}
+.sj-tema .ck-hero{background:radial-gradient(900px 420px at 88% 8%,rgba(226,181,63,.20),transparent 60%),linear-gradient(160deg,#071d17 0%,#0a3d31 55%,#0b6b53 100%)}
+.sj-tema .ck-eyebrow{color:#a7f3d0;background:rgba(60,207,152,.13);border-color:rgba(60,207,152,.35)}
+.sj-tema .ck-hero h1 span{color:var(--sj-emas-muda)}
+.sj-tema .ck-store a{color:#a7f3d0}
+.sj-tema .ck-fakta div{border-color:#bfe3d3}
+.sj-tema .ck-pita{border-color:#bfe3d3;color:#0b4a3a}
+.sj-tema .ck-poin li::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230B6B53' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+.sj-tema .ck-cta{background:radial-gradient(700px 300px at 50% 0%,rgba(226,181,63,.18),transparent 65%),linear-gradient(160deg,#071d17,#0a3d31)}
+.sj-tema .ck-cta .ck-kecil a{color:#a7f3d0}
+#page-sijaspel .faq-q:hover,#page-sijaspel .faq-item.open .faq-q{color:var(--ck-tua)}
+#page-sijaspel .ck-subnav button:hover{background:var(--ck-krem);color:var(--ck-tua)}
+.sj-tema .ck-subnav a.cb-sub-cta:hover{background:#6ee7b7}
+.sj-logo img{background:#fff}
+.nav-links button.nav-sj{color:#0B6B53}
+.nav-links button.nav-sj:hover{color:#0B6B53;background:#e8f5ef}
+.nav-sj-baru{font-size:9.5px;font-weight:800;letter-spacing:.4px;text-transform:uppercase;background:#3ccf98;color:#0f2a22;padding:2px 6px;border-radius:6px;margin-left:6px;line-height:1.3}
+.pc-icon.pc-icon-sj{background:transparent}
+.pc-icon.pc-icon-sj img{width:100%;height:100%;object-fit:contain}
+.ck-teaser.sj-tema{background:radial-gradient(700px 320px at 90% 0%,rgba(226,181,63,.22),transparent 60%),linear-gradient(150deg,#071d17 0%,#0a3d31 60%,#0b6b53 100%)}
+.ck-teaser.sj-tema .ck-baru{color:var(--sj-emas-muda);background:rgba(226,181,63,.14);border-color:rgba(226,181,63,.4)}
+.ck-teaser.sj-tema .cb-logo{margin-bottom:14px}
+
+/* kebocoran */
+.sj-celah-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.sj-celah{background:#fff;border:1px solid var(--border);border-radius:14px;padding:20px 20px 0;display:flex;flex-direction:column;overflow:hidden}
+.sj-celah-ikon{width:38px;height:38px;border-radius:10px;background:#fdecea;color:#b42318;display:flex;align-items:center;justify-content:center}
+.sj-celah-ikon svg{width:20px;height:20px}
+.sj-celah h4{font-size:15px;font-weight:700;color:var(--ck-tinta);margin:12px 0 6px}
+.sj-celah p{font-size:13.5px;color:var(--text2);line-height:1.65;flex:1}
+.sj-tutup{margin:16px -20px 0;padding:12px 20px 14px;background:var(--ck-krem);border-top:1px solid #cfe9dd;font-size:13px;line-height:1.55;color:#0b4a3a}
+.sj-tutup b{color:var(--ck-tua)}
+
+/* simulasi */
+.sj-sim{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:stretch;max-width:1000px;margin:0 auto}
+.sj-sim-form{background:#fff;border:1px solid var(--border);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.sj-seg{display:grid;grid-template-columns:1fr 1fr;background:var(--bg3);border-radius:10px;padding:4px;gap:4px}
+.sj-seg button{border:none;background:none;font-family:inherit;font-size:13.5px;font-weight:700;color:var(--text2);padding:9px 10px;border-radius:8px;cursor:pointer}
+.sj-seg button.aktif{background:#fff;color:var(--ck-tua);box-shadow:0 1px 3px rgba(15,23,42,.12)}
+.sj-isian{display:flex;flex-direction:column;gap:6px;min-width:0}
+.sj-isian > span{font-size:12.5px;font-weight:700;color:var(--ck-tinta)}
+.sj-rp{display:flex;align-items:center;border:1.5px solid var(--border);border-radius:10px;background:#fff;overflow:hidden;transition:border-color .15s}
+.sj-rp:focus-within{border-color:var(--ck-tua)}
+.sj-rp i{font-style:normal;font-size:13px;font-weight:600;color:var(--text3);padding:0 0 0 12px;white-space:nowrap}
+.sj-rp.kanan i{padding:0 12px 0 0}
+.sj-rp input{flex:1;min-width:0;border:none;outline:none;font-family:inherit;font-size:16px;font-weight:700;color:var(--ck-tinta);padding:10px 12px;background:transparent;font-variant-numeric:tabular-nums}
+.sj-dua{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#sj_bpjs{display:flex;flex-direction:column;gap:12px}
+#page-sijaspel [hidden]{display:none!important}
+/* SiJaspel — bagian Sesuai Kebutuhan (custom) */
+.sj-custom{background:radial-gradient(700px 360px at 90% 0%,rgba(226,181,63,.16),transparent 60%),linear-gradient(160deg,#071d17 0%,#0a3d31 60%,#0b6b53 100%);color:#fff}
+.sj-custom .ck-tag{background:rgba(60,207,152,.16);color:#86efc4}
+.sj-custom .ck-judul{color:#fff}
+.sj-custom .ck-desk{color:rgba(255,255,255,.75)}
+.sj-cust-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.sj-cust{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:26px}
+.sj-cust.emas{background:rgba(243,201,105,.07);border-color:rgba(243,201,105,.42)}
+.sj-cust-kepala{display:flex;gap:14px;align-items:center;margin-bottom:18px}
+.sj-cust-ikon{flex:none;width:44px;height:44px;border-radius:12px;background:rgba(60,207,152,.16);color:#3ccf98;display:flex;align-items:center;justify-content:center}
+.sj-cust.emas .sj-cust-ikon{background:rgba(243,201,105,.16);color:#f3c969}
+.sj-cust-ikon svg{width:22px;height:22px}
+.sj-cust h3{margin:0;font-size:19px;font-weight:800;color:#fff;line-height:1.3}
+.sj-cust h3 small{display:block;margin-top:3px;font-size:13px;font-weight:600;color:rgba(255,255,255,.6)}
+.sj-cust ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:11px}
+.sj-cust li{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;line-height:1.55;color:rgba(255,255,255,.88)}
+.sj-cust li svg{flex:none;width:18px;height:18px;margin-top:2px;color:#3ccf98}
+.sj-cust.emas li svg{color:#f3c969}
+.sj-cust-pita{margin-top:20px;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:20px 24px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12)}
+.sj-cust-pita p{margin:0;font-size:15px;line-height:1.6;color:rgba(255,255,255,.85)}
+.sj-cust-pita p b{color:#fff}
+.sj-cust-pita .ck-btn{flex:none}
+@media(max-width:960px){.sj-cust-grid{grid-template-columns:minmax(0,1fr)}.sj-cust-pita{flex-direction:column;align-items:stretch}}
+/* Menu atas: 4 produk — bar dilebarkan, item tambahan disembunyikan di layar sedang (15 Des 2026) */
+.nav-inner{max-width:1320px}
+@media(max-width:1400px){.nav-links .nav-opsional{display:none}}
+@media(max-width:1060px){.nav-links .nav-opsional2{display:none}}
+.sj-cek{display:flex;align-items:center;gap:9px;font-size:13.5px;color:var(--text);cursor:pointer;padding:10px 12px;border:1.5px dashed #e7c66d;border-radius:10px;background:#fffaf0}
+.sj-cek input{width:17px;height:17px;accent-color:var(--sj-emas)}
+.sj-sim-ket{font-size:12px;color:var(--text3);line-height:1.55;margin-top:auto}
+.sj-sim-hasil{background:linear-gradient(165deg,#071d17,#0a3d31 70%,#0b553f);color:#fff;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px;box-shadow:0 18px 44px rgba(10,61,49,.25)}
+.sj-baris-hasil{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:baseline;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}
+.sj-baris-hasil .lbl{grid-column:1/-1;font-size:12px;color:rgba(255,255,255,.6);font-weight:600}
+.sj-baris-hasil .rumus{font-family:'Courier New',monospace;font-size:13px;color:rgba(255,255,255,.85);word-break:break-word}
+.sj-baris-hasil b{font-size:20px;font-variant-numeric:tabular-nums}
+.sj-baris-hasil.coret .rumus,.sj-baris-hasil.coret b{color:rgba(255,255,255,.45);text-decoration:line-through;text-decoration-color:#f87171}
+.sj-baris-hasil.utama{background:rgba(60,207,152,.12);border-color:rgba(60,207,152,.4)}
+.sj-baris-hasil.utama b{color:#a7f3d0}
+.sj-vonis{display:flex;flex-direction:column;align-items:flex-start;padding:14px 16px;border-radius:12px;background:rgba(60,207,152,.16);border:1px solid rgba(60,207,152,.45)}
+.sj-vonis span{font-size:12.5px;font-weight:700;color:#a7f3d0;text-transform:uppercase;letter-spacing:.5px}
+.sj-vonis b{font-size:30px;line-height:1.15;font-variant-numeric:tabular-nums;color:#fff;margin-top:2px}
+.sj-vonis small{font-size:12px;color:rgba(255,255,255,.6)}
+.sj-vonis.tahan{background:rgba(226,181,63,.14);border-color:rgba(226,181,63,.5)}
+.sj-vonis.tahan span{color:var(--sj-emas-muda)}
+.sj-vonis.netral{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14)}
+.sj-vonis.netral span{color:rgba(255,255,255,.75)}
+.sj-bulan{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;padding:2px 4px}
+.sj-bulan span{font-size:13px;color:rgba(255,255,255,.7)}
+.sj-bulan b{font-size:22px;color:var(--sj-emas-muda);font-variant-numeric:tabular-nums}
+.sj-hasil-ket{font-size:13px;line-height:1.6;color:rgba(255,255,255,.7)}
+.sj-hasil-cta{margin-top:auto;align-self:flex-start}
+
+/* alur */
+.sj-alur-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:start}
+.sj-k{background:#fff;border:1px solid var(--border);border-radius:14px;padding:16px 18px 18px;box-shadow:0 10px 30px rgba(15,23,42,.06);position:relative}
+.sj-k p{font-size:13px;color:var(--text2);line-height:1.6;margin-top:12px}
+.sj-kk{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--ck-tinta);margin-bottom:10px}
+.sj-kk .no{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--ck-krem);color:var(--ck-tua);font-size:11px;font-weight:800}
+.sj-kk .lencana{margin-left:auto;font-size:11px;font-weight:700;color:#1e7a46;background:#e7f4ec;padding:2px 8px;border-radius:99px}
+.sj-kb{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:baseline;font-size:12px;padding:6px 0;border-top:1px solid var(--bg3);color:var(--text2)}
+.sj-kb .mono,.sj-kb2 .mono{font-family:'Courier New',monospace;font-size:11.5px;color:var(--text)}
+.sj-kb b,.sj-kb2 b{color:var(--ck-tinta);font-variant-numeric:tabular-nums}
+.sj-kb2{display:grid;grid-template-columns:1fr auto;gap:2px 8px;align-items:baseline;font-size:12px;padding:7px 0;border-top:1px solid var(--bg3);color:var(--text2)}
+.sj-kb2 > span:first-child{grid-column:1/-1;font-size:11.5px}
+.sj-kb2.coret .mono,.sj-kb2.coret b{color:var(--text3);text-decoration:line-through;text-decoration-color:#dc2626}
+.sj-hemat{margin-top:6px;padding:7px 10px;border-radius:8px;background:#e7f4ec;color:#1e7a46;font-size:12px;font-weight:700}
+.sj-aman-chip{display:flex;align-items:center;gap:7px;margin-top:8px;padding:7px 10px;border-radius:8px;background:var(--bg2);border:1px solid var(--bg3);font-size:12px;color:var(--text2)}
+.sj-aman-chip svg{width:14px;height:14px;color:var(--ck-tua);flex-shrink:0}
+.sj-jasa{display:flex;flex-direction:column}
+.sj-jasa span{font-size:11.5px;color:var(--text3)}
+.sj-jasa b{font-size:24px;color:var(--ck-tinta);letter-spacing:-.3px;font-variant-numeric:tabular-nums}
+.sj-bar{display:flex;gap:2px;height:9px;margin:10px 0 8px}
+.sj-bar i{display:block;border-radius:2px}
+.sj-bar .m,.sj-leg .m{background:#0A8063}
+.sj-bar .k,.sj-leg .k{background:#3A7BC8}
+.sj-bar .b,.sj-leg .b{background:#B8860B}
+.sj-bar .m{flex:52.7}.sj-bar .k{flex:26.2}.sj-bar .b{flex:21.1}
+.sj-leg{display:flex;gap:14px;font-size:11.5px;color:var(--text2)}
+.sj-leg span{display:flex;align-items:center;gap:5px}
+.sj-leg i{width:8px;height:8px;border-radius:2px;display:block}
+
+/* keamanan */
+.sj-tolak{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 auto 10px;max-width:760px}
+.sj-tolak span{font-family:'Courier New',monospace;font-size:13px;font-weight:700;color:#b42318;background:#fdecea;border:1px solid #f5c2bc;padding:5px 11px;border-radius:8px;text-decoration:line-through}
+.sj-tolak-ket{text-align:center;font-size:14px;color:var(--text2);margin-bottom:28px}
+.sj-tolak-ket b{color:var(--ck-tinta)}
+
+/* peran */
+.sj-peran{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.sj-peran div{background:#fff;border:1px solid var(--border);border-top:4px solid var(--ck-tua);border-radius:12px;padding:16px;font-size:13px;color:var(--text2);line-height:1.6}
+.sj-peran b{display:block;color:var(--ck-tinta);font-size:14px;margin-bottom:6px}
+
+@media(max-width:960px){
+  .sj-celah-grid{grid-template-columns:repeat(2,1fr)}
+  .sj-sim{grid-template-columns:minmax(0,1fr)}
+  .sj-alur-grid{grid-template-columns:1fr;max-width:460px;margin:0 auto}
+  .sj-peran{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+  .sj-celah-grid,.sj-peran{grid-template-columns:1fr}
+  .sj-dua{grid-template-columns:1fr}
+  .sj-vonis b{font-size:26px}
+}
 </style>
 </head>
 <body>
@@ -566,8 +722,9 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       <button onclick="showPage('home');smoothTo('produk')">Produk &amp; Harga</button>
       <button onclick="showProductPage('cekrek')" class="nav-ck">Cekrek<span class="nav-ck-baru">Baru</span></button>
       <button onclick="showProductPage('chatbot')" class="nav-cb">ChatBot</button>
-      <button onclick="showPage('home');smoothTo('fitur')">Fitur</button>
-      <button onclick="showPage('home');smoothTo('cara-pakai')">Cara Mulai</button>
+      <button onclick="showProductPage('sijaspel')" class="nav-sj">SiJaspel<span class="nav-sj-baru">Baru</span></button>
+      <button onclick="showPage('home');smoothTo('fitur')" class="nav-opsional2">Fitur</button>
+      <button onclick="showPage('home');smoothTo('cara-pakai')" class="nav-opsional2">Cara Mulai</button>
       <button onclick="showPage('home');smoothTo('playstore')" class="nav-opsional">Play Store</button>
       <button onclick="showPage('home');smoothTo('affiliate')">Affiliate</button>
       <button onclick="showPage('home');smoothTo('kontak')" class="nav-cta">Hubungi Kami</button>
@@ -585,10 +742,10 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       <div>
         <div class="hero-badge">
           <svg width="12" height="12" viewBox="0 0 16 16" fill="#10b981"><path d="M8 0L10.5 5.5L16 6.5L12 10.5L13 16L8 13.5L3 16L4 10.5L0 6.5L5.5 5.5Z"/></svg>
-          Telemedicine · Chatbot AI WhatsApp · Absensi &amp; Payroll
+          Telemedicine · Chatbot AI · Absensi &amp; Payroll · Jasa Pelayanan
         </div>
         <h1>Kelola RS/Klinik <span>Tanpa Ribet</span></h1>
-        <p>Software untuk TeknoMedis Care, TeknoMedis ChatBot, Cekrek, dan digitalisasi proses rumah sakit &amp; klinik — <strong style="color:#22d3ee">telemedicine, customer service AI di WhatsApp, sampai absensi &amp; penggajian karyawan</strong> dalam satu ekosistem. Cekrek juga melayani perusahaan &amp; usaha umum.</p>
+        <p>Software untuk TeknoMedis Care, TeknoMedis ChatBot, Cekrek, SiJaspel, dan digitalisasi proses rumah sakit &amp; klinik — <strong style="color:#22d3ee">telemedicine, customer service AI di WhatsApp, absensi &amp; penggajian karyawan, sampai perhitungan jasa pelayanan</strong> dalam satu ekosistem. Cekrek juga melayani perusahaan &amp; usaha umum.</p>
         <div class="hero-btns">
           <button class="btn btn-white" onclick="smoothTo('produk')">Lihat Produk</button>
           <button class="btn btn-ghost" onclick="smoothTo('playstore')">Aplikasi Mobile</button>
@@ -620,7 +777,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
             <span class="t-dim"> Klinik:&nbsp;</span><span class="t-white">RS MEDIKA</span><br>
             <span class="t-dim">──────────────────────────────</span><br>
             <br>
-            <span class="t-green">✓ Ready.</span><span class="t-dim"> Care · ChatBot · Cekrek · 0 errors</span>
+            <span class="t-green">✓ Ready.</span><span class="t-dim"> Care · ChatBot · Cekrek · SiJaspel</span>
           </div>
         </div>
       </div>
@@ -631,7 +788,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 <!-- STATS -->
 <div class="stats-row">
   <div class="stats-inner">
-    <div class="stat-card"><div class="stat-num">3</div><div class="stat-label">Produk Software</div></div>
+    <div class="stat-card"><div class="stat-num">4</div><div class="stat-label">Produk Software</div></div>
     <div class="stat-card"><div class="stat-num">Cloud</div><div class="stat-label">Tanpa server sendiri</div></div>
     <div class="stat-card"><div class="stat-num">Web + HP</div><div class="stat-label">Browser &amp; aplikasi Android</div></div>
     <div class="stat-card" style="border:2px solid #10b981"><div class="stat-num" style="color:#10b981">HTTPS</div><div class="stat-label">Koneksi terenkripsi</div></div>
@@ -712,12 +869,55 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         </div>
       </div>
 
+      <!-- SiJaspel (15 Des 2026) — halaman produk: #page-sijaspel (teknomedis.com/#sijaspel) -->
+      <div class="product-card" onclick="showProductPage('sijaspel')">
+        <div class="pc-top">
+          <div class="pc-icon pc-icon-sj"><img src="/assets/sijaspel/logo-192.png" alt="SiJaspel" width="192" height="192"></div>
+          <span class="product-status status-new">Baru · SaaS</span>
+        </div>
+        <div class="pc-name">SiJaspel</div>
+        <div class="pc-desc">Sistem Informasi Jasa Pelayanan — jasa dihitung dari data SIMRS dan nilai klaim INA-CBG per SEP. Klaim yang belum cair ditahan otomatis, setiap tenaga melihat rinciannya sendiri.</div>
+        <div class="pc-features">
+          <span class="pc-feature-tag">Cegah kebocoran jasa</span>
+          <span class="pc-feature-tag">Klaim INA-CBG per SEP</span>
+          <span class="pc-feature-tag">Portal tenaga</span>
+          <span class="pc-feature-tag">Sesuai kebutuhan RS/klinik</span>
+          <span class="pc-feature-tag">Tanpa nama pasien</span>
+        </div>
+        <div class="pc-footer">
+          <span class="pc-cta" style="color:#0B6B53">Lihat Detail →</span>
+          <span style="font-size:12px;color:var(--text3)">Penawaran per rumah sakit</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SOROTAN SIJASPEL (beranda, 15 Des 2026) — detail di #page-sijaspel. Gambar = layar asli SiJaspel, RS & data fiktif. -->
+<section id="sijaspel-sorot" style="background:var(--bg2);padding:8px 0 40px">
+  <div class="container">
+    <div class="ck-teaser sj-tema">
+      <div>
+        <div class="cb-logo sj-logo"><img src="/assets/sijaspel/logo-192.png" alt="" width="48" height="48"><div><b>SiJaspel</b><span>by TeknoMedis · Sistem Informasi Jasa Pelayanan</span></div></div>
+        <span class="ck-baru">Produk baru</span>
+        <h3>Klaim BPJS belum cair, jasa medis sudah telanjur dibayar?</h3>
+        <p>SiJaspel menghitung jasa pelayanan dari data SIMRS dan nilai klaim INA-CBG per SEP. Klaim yang lebih kecil dari tarif ikut menyesuaikan, SEP yang klaimnya pending atau ditolak ditahan otomatis, dan setiap tenaga bisa memeriksa rincian jasanya sendiri — tanpa nama pasien dan No RM. Aturannya mengikuti kebijakan rumah sakit atau klinik Anda.</p>
+        <div class="ck-btns">
+          <button class="ck-btn ck-btn-utama" onclick="showProductPage('sijaspel')">Lihat SiJaspel →</button>
+          <button class="ck-btn ck-btn-garis" onclick="showProductPage('sijaspel');setTimeout(()=>ckKe('sj-hitung'),450)">Hitung kebocoran</button>
+        </div>
+      </div>
+      <div class="ck-teaser-visual">
+        <div class="ck-browser"><div class="ck-browser-bar"><i></i><i></i><i></i></div><img src="/assets/sijaspel/web-ringkasan.jpg" alt="Ringkasan SiJaspel: pool jasa per departemen dan jasa yang ditahan (data contoh)" width="1200" height="750" loading="lazy"></div>
+        <div class="ck-hp"><img src="/assets/sijaspel/hp-portal.jpg" alt="Portal tenaga SiJaspel di HP (data contoh)" width="540" height="960" loading="lazy"></div>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- SOROTAN CEKREK (beranda, 9 Des 2026) — detail di #page-cekrek. Gambar = layar asli Cekrek, data contoh. -->
-<section id="cekrek-sorot" style="background:var(--bg2);padding:8px 0 40px">
+<section id="cekrek-sorot" style="background:var(--bg2);padding:0 0 40px">
   <div class="container">
     <div class="ck-teaser">
       <div>
@@ -1087,6 +1287,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
           <option value="">Tertarik produk apa?</option>
           <option value="cekrek">Cekrek (Absensi, SDM &amp; Payroll)</option>
           <option value="chatbot">TeknoMedis ChatBot (CS AI WhatsApp)</option>
+          <option value="sijaspel">SiJaspel (Jasa Pelayanan Rumah Sakit)</option>
           <option value="care">TeknoMedis Care (Telemedicine)</option>
           <option value="all">Bundling semua produk</option>
           <option value="konsultasi">Konsultasi umum</option>
@@ -1855,6 +2056,411 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 </div>
 
 
+<!-- ===== SiJaspel (15 Des 2026): #page-sijaspel — kerangka ck-* Cekrek, warna hijau-emas SiJaspel.
+     Gambar = layar asli SiJaspel dengan RS fiktif "RS Demo Medika". Semua klaim fitur sudah dicek ke kode
+     (faktor klaim maks 1,00 per SEP; SEP tanpa klaim ditahan; nama belum dikenali ditahan; id_layanan = koreksi, bukan tambah).
+     Belum ada di Hub & harga belum ditetapkan → CTA = Minta Demo (WhatsApp) / formulir. -->
+<div id="page-sijaspel" class="page sj-tema">
+
+  <section class="ck-hero" id="sj-atas">
+    <div class="container">
+      <button class="ck-kembali" onclick="showPage('home')">← Semua produk TeknoMedis</button>
+      <div class="ck-hero-grid">
+        <div>
+          <div class="cb-logo sj-logo"><img src="/assets/sijaspel/logo-192.png" alt="" width="48" height="48"><div><b>SiJaspel</b><span>by TeknoMedis · Sistem Informasi Jasa Pelayanan</span></div></div>
+          <div class="ck-eyebrow">Rumah Sakit · Klinik Utama · Bagian Keuangan</div>
+          <h1>Jangan bayar jasa medis <span>dari klaim yang belum cair</span></h1>
+          <p class="ck-lead">Kalau jasa pasien BPJS dibagi dari tarif rumah sakit, padahal klaim INA-CBG yang dibayar lebih kecil, masih pending, atau ditolak — selisihnya keluar dari kas rumah sakit. SiJaspel menghitung jasa dari nilai klaim per SEP, menahan yang belum cair, dan membuka rinciannya untuk setiap tenaga.</p>
+          <div class="ck-btns">
+            <a class="ck-btn ck-btn-utama" data-wa-link data-wa-text="Halo TeknoMedis, saya ingin melihat demo SiJaspel (Sistem Informasi Jasa Pelayanan) untuk rumah sakit kami." href="https://wa.me/6288211213393?text=Halo%20TeknoMedis%2C%20saya%20ingin%20melihat%20demo%20SiJaspel%20(Sistem%20Informasi%20Jasa%20Pelayanan)%20untuk%20rumah%20sakit%20kami." target="_blank" rel="noopener">Minta Demo
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <button class="ck-btn ck-btn-garis" onclick="ckKe('sj-hitung')">Hitung Kebocoran Anda</button>
+          </div>
+          <div class="ck-store">
+            <span>Sudah memakai SiJaspel? <a href="https://sijaspel.teknomedis.com" target="_blank" rel="noopener">Masuk SiJaspel</a></span>
+          </div>
+          <div class="ck-trust"><span>✓ Tanpa nama pasien &amp; No RM</span><span>✓ Tanpa server di rumah sakit</span><span>✓ Disesuaikan dengan kebutuhan RS/klinik</span></div>
+        </div>
+        <div class="ck-visual">
+          <div class="ck-browser"><div class="ck-browser-bar"><i></i><i></i><i></i></div><img src="/assets/sijaspel/web-ringkasan.jpg" alt="Ringkasan SiJaspel: pool jasa per departemen, jasa ditahan, dan status periode" width="1200" height="750" loading="lazy"></div>
+          <div class="ck-hp"><img src="/assets/sijaspel/hp-portal.jpg" alt="Portal tenaga SiJaspel di HP: Jasa saya bulan ini" width="540" height="960" loading="lazy"></div>
+          <div class="ck-caption">Tampilan asli SiJaspel · rumah sakit contoh, data fiktif</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ck-subnav" role="navigation" aria-label="Isi halaman SiJaspel">
+    <div class="ck-subnav-inner">
+      <button onclick="ckKe('sj-bocor')">Kebocoran</button>
+      <button onclick="ckKe('sj-hitung')">Coba Hitung</button>
+      <button onclick="ckKe('sj-alur')">Cara Kerja</button>
+      <button onclick="ckKe('sj-fitur')">Fitur</button>
+      <button onclick="ckKe('sj-custom')">Sesuai Kebutuhan</button>
+      <button onclick="ckKe('sj-aman')">Keamanan Data</button>
+      <button onclick="ckKe('sj-peran')">Untuk Siapa</button>
+      <button onclick="ckKe('sj-mulai')">Cara Mulai</button>
+      <button onclick="ckKe('sj-faq')">FAQ</button>
+      <a class="cb-sub-cta" data-wa-link data-wa-text="Halo TeknoMedis, saya ingin melihat demo SiJaspel (Sistem Informasi Jasa Pelayanan) untuk rumah sakit kami." href="https://wa.me/6288211213393?text=Halo%20TeknoMedis%2C%20saya%20ingin%20melihat%20demo%20SiJaspel%20(Sistem%20Informasi%20Jasa%20Pelayanan)%20untuk%20rumah%20sakit%20kami." target="_blank" rel="noopener">Minta Demo</a>
+    </div>
+  </div>
+
+  <!-- KEBOCORAN -->
+  <section id="sj-bocor">
+    <div class="container">
+      <div class="ck-fakta">
+        <div><b>Per SEP</b><span>jasa BPJS mengikuti nilai klaim INA-CBG</span></div>
+        <div><b>Otomatis ditahan</b><span>SEP yang klaimnya belum ada</span></div>
+        <div><b>0 nama pasien</b><span>dan 0 No RM yang kami terima</span></div>
+        <div><b>Setiap tenaga</b><span>bisa memeriksa rincian jasanya sendiri</span></div>
+      </div>
+      <div class="ck-head tengah">
+        <div class="ck-tag">Kebocoran yang sering tidak terlihat</div>
+        <h2 class="ck-judul">Ke mana larinya uang jasa pelayanan?</h2>
+        <p class="ck-desk">Enam celah yang membuat rumah sakit membayar jasa lebih besar dari uang yang benar-benar masuk — dan cara SiJaspel menutup masing-masing.</p>
+      </div>
+      <div class="sj-celah-grid">
+        <div class="sj-celah">
+          <div class="sj-celah-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 17 13.5 8.5l-5 5L2 7"/><path d="M16 17h6v-6"/></svg></div>
+          <h4>Klaim lebih kecil dari tarif</h4>
+          <p>Tarif rumah sakit Rp 3 juta, klaim INA-CBG yang cair Rp 2,4 juta — tetapi jasa tetap dibagi dari Rp 3 juta.</p>
+          <div class="sj-tutup"><b>SiJaspel:</b> jasa dikali faktor klaim per SEP (nilai klaim ÷ tarif RS), paling tinggi 1,00.</div>
+        </div>
+        <div class="sj-celah">
+          <div class="sj-celah-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h4>Klaim pending atau dispute</h4>
+          <p>Berkas klaim belum disetujui, tetapi jasa dokter dan perawatnya sudah ikut dibayar bulan ini.</p>
+          <div class="sj-tutup"><b>SiJaspel:</b> SEP yang belum punya nilai klaim ditahan otomatis, lalu dihitung begitu klaimnya diunggah.</div>
+        </div>
+        <div class="sj-celah">
+          <div class="sj-celah-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg></div>
+          <h4>Klaim ditolak</h4>
+          <p>Klaim dinyatakan tidak layak bayar, padahal jasa atas pelayanan itu sudah telanjur keluar.</p>
+          <div class="sj-tutup"><b>SiJaspel:</b> selama nilai klaimnya tidak ada di file E-Klaim, jasanya tidak ikut dibagi.</div>
+        </div>
+        <div class="sj-celah">
+          <div class="sj-celah-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg></div>
+          <h4>Tindakan terhitung dua kali</h4>
+          <p>Data dari SIMRS terkirim ulang atau direkap dua kali — jasanya ikut dibayar dua kali.</p>
+          <div class="sj-tutup"><b>SiJaspel:</b> setiap baris layanan punya ID; kiriman ulang memperbarui baris yang sama, bukan menambah.</div>
+        </div>
+        <div class="sj-celah">
+          <div class="sj-celah-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M17 8h5M19.5 5.5v5"/></svg></div>
+          <h4>Jasa salah orang</h4>
+          <p>"dr. Rina H, SpPD" dan "dr. Rina Hapsari" dianggap dua orang berbeda; jasanya nyasar atau dobel.</p>
+          <div class="sj-tutup"><b>SiJaspel:</b> nama dari SIMRS yang belum dikenali ditahan sampai dipetakan ke tenaga yang benar.</div>
+        </div>
+        <div class="sj-celah">
+          <div class="sj-celah-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="m9 15 2 2 4-4"/></svg></div>
+          <h4>Angka berubah tanpa jejak</h4>
+          <p>Rekap di Excel bisa diubah siapa saja, kapan saja — saat ada selisih, tidak ada yang bisa menelusuri.</p>
+          <div class="sj-tutup"><b>SiJaspel:</b> aturan berversi, periode bisa dikunci, dan setiap pembukaan angka seorang tenaga tercatat.</div>
+        </div>
+      </div>
+      <div class="ck-pita">Jasa yang ditahan <b>tidak hilang</b> — tercatat per tenaga dan ikut dihitung begitu klaimnya diunggah. Yang dicegah hanya satu: <b>membayar dari uang yang belum masuk.</b></div>
+    </div>
+  </section>
+
+  <!-- SIMULASI -->
+  <section id="sj-hitung" style="background:var(--bg2)">
+    <div class="container">
+      <div class="ck-head tengah">
+        <div class="ck-tag">Coba hitung sendiri</div>
+        <h2 class="ck-judul">Berapa yang bocor di rumah sakit Anda?</h2>
+        <p class="ck-desk">Masukkan satu contoh tindakan pasien BPJS. Rumusnya sama dengan yang dipakai SiJaspel — hasilnya langsung terlihat.</p>
+      </div>
+      <div class="sj-sim">
+        <form class="sj-sim-form" onsubmit="return false" oninput="sjHitung()">
+          <div class="sj-seg" role="group" aria-label="Penjamin">
+            <button type="button" class="aktif" data-penjamin="bpjs" onclick="sjPenjamin(this)">Pasien BPJS</button>
+            <button type="button" data-penjamin="umum" onclick="sjPenjamin(this)">Umum / asuransi</button>
+          </div>
+          <label class="sj-isian"><span>Biaya tindakan</span><div class="sj-rp"><i>Rp</i><input id="sj_biaya" inputmode="numeric" value="600.000" data-angka></div></label>
+          <div class="sj-dua">
+            <label class="sj-isian"><span>Porsi jasa dari biaya</span><div class="sj-rp kanan"><input id="sj_porsi" inputmode="decimal" value="40"><i>%</i></div></label>
+            <label class="sj-isian"><span>Bagian tenaga ini</span><div class="sj-rp kanan"><input id="sj_bagian" inputmode="decimal" value="70"><i>%</i></div></label>
+          </div>
+          <div id="sj_bpjs">
+            <div class="sj-dua">
+              <label class="sj-isian"><span>Total tarif RS pada SEP</span><div class="sj-rp"><i>Rp</i><input id="sj_tarif" inputmode="numeric" value="3.000.000" data-angka></div></label>
+              <label class="sj-isian"><span>Nilai klaim INA-CBG</span><div class="sj-rp"><i>Rp</i><input id="sj_klaim" inputmode="numeric" value="2.414.071" data-angka></div></label>
+            </div>
+            <label class="sj-cek"><input type="checkbox" id="sj_belum"> Klaim belum cair (pending, dispute, atau ditolak)</label>
+          </div>
+          <label class="sj-isian"><span>Tindakan serupa per bulan</span><div class="sj-rp kanan"><input id="sj_n" inputmode="numeric" value="500" data-angka><i>tindakan</i></div></label>
+          <p class="sj-sim-ket">Angka contoh. Porsi, bagian per kategori, dan batas faktor diatur sendiri oleh rumah sakit di SiJaspel.</p>
+        </form>
+        <div class="sj-sim-hasil" aria-live="polite">
+          <div class="sj-baris-hasil coret" id="sj_r_tarif">
+            <span class="lbl">Kalau dibagi dari tarif RS</span>
+            <span class="rumus" id="sj_rumus_tarif">600.000 × 40% × 70%</span>
+            <b id="sj_jasa_tarif">168.000</b>
+          </div>
+          <div class="sj-baris-hasil utama">
+            <span class="lbl">Dihitung SiJaspel</span>
+            <span class="rumus" id="sj_rumus_sj">600.000 × 40% × 0,8047 × 70%</span>
+            <b id="sj_jasa_sj">135.188</b>
+          </div>
+          <div class="sj-vonis" id="sj_vonis">
+            <span id="sj_vonis_judul">Kelebihan bayar tercegah</span>
+            <b id="sj_vonis_angka">Rp 32.812</b>
+            <small id="sj_vonis_ket">per tindakan</small>
+          </div>
+          <div class="sj-bulan" id="sj_bulan">
+            <span id="sj_bulan_judul">Dalam sebulan (500 tindakan serupa)</span>
+            <b id="sj_bulan_angka">Rp 16.406.000</b>
+          </div>
+          <p class="sj-hasil-ket" id="sj_hasil_ket">Klaim INA-CBG lebih kecil dari tarif rumah sakit, jadi jasa ikut menyesuaikan dengan faktor klaim 0,8047.</p>
+          <a class="ck-btn ck-btn-utama sj-hasil-cta" data-wa-link data-wa-text="Halo TeknoMedis, saya sudah mencoba hitungan kebocoran jasa di situs. Saya ingin melihat demo SiJaspel." href="https://wa.me/6288211213393?text=Halo%20TeknoMedis%2C%20saya%20sudah%20mencoba%20hitungan%20kebocoran%20jasa%20di%20situs.%20Saya%20ingin%20melihat%20demo%20SiJaspel." target="_blank" rel="noopener">Lihat dengan data RS Anda</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARA KERJA -->
+  <section id="sj-alur" class="sj-alur">
+    <div class="container">
+      <div class="ck-head tengah">
+        <div class="ck-tag">Cara kerja</div>
+        <h2 class="ck-judul">Dari tindakan di SIMRS sampai rupiah di rekening</h2>
+        <p class="ck-desk">Setiap angka punya jejak. Tiga tahap, berjalan setiap hari tanpa rekap manual.</p>
+      </div>
+      <div class="sj-alur-grid">
+        <div class="sj-k">
+          <div class="sj-kk"><span class="no">1</span>Data layanan dari SIMRS<span class="lencana">Diterima</span></div>
+          <div class="sj-kb"><span class="mono">RJ2611-000004</span><span>Konsultasi spesialis</span><b>200.000</b></div>
+          <div class="sj-kb"><span class="mono">RI2611-000040</span><span>Visite spesialis</span><b>600.000</b></div>
+          <div class="sj-kb"><span class="mono">RI2611-000412</span><span>Laparoskopi</span><b>7.500.000</b></div>
+          <div class="sj-aman-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg>Nama pasien &amp; No RM ditolak</div>
+          <p>SIMRS mengirim layanan lewat API bertanda tangan digital — No registrasi, SEP, departemen, tindakan, biaya, dan tenaga.</p>
+        </div>
+        <div class="sj-k">
+          <div class="sj-kk"><span class="no">2</span>Dicocokkan &amp; dihitung</div>
+          <div class="sj-kb2 coret"><span>Tarif RS</span><span class="mono">600.000 × 40% × 70%</span><b>168.000</b></div>
+          <div class="sj-kb2"><span>Klaim INA-CBG</span><span class="mono">600.000 × 40% × 0,8047 × 70%</span><b>135.188</b></div>
+          <div class="sj-hemat">Kelebihan bayar Rp 32.812 tercegah</div>
+          <p>Keuangan mengunggah file E-Klaim; SiJaspel mencocokkan per SEP dan menghitung sesuai aturan rumah sakit.</p>
+        </div>
+        <div class="sj-k">
+          <div class="sj-kk"><span class="no">3</span>Dibuka oleh tenaga</div>
+          <div class="sj-jasa"><span>Jasa saya · November 2026</span><b>Rp 24.452.957</b></div>
+          <div class="sj-bar"><i class="m"></i><i class="k"></i><i class="b"></i></div>
+          <div class="sj-leg"><span><i class="m"></i>BPJS</span><span><i class="k"></i>Umum</span><span><i class="b"></i>Kebersamaan</span></div>
+          <p>Setiap tenaga melihat rincian per tindakan lengkap dengan rumusnya, dan bisa mengajukan keberatan sebelum periode dikunci.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FITUR -->
+  <section id="sj-fitur" style="background:var(--bg2)">
+    <div class="container">
+      <div class="ck-head tengah">
+        <div class="ck-tag">Fitur</div>
+        <h2 class="ck-judul">Yang dikerjakan SiJaspel setiap periode</h2>
+        <p class="ck-desk">Gambar layar di bawah adalah tampilan asli SiJaspel dengan rumah sakit contoh dan data fiktif.</p>
+      </div>
+
+      <div class="ck-baris">
+        <div class="ck-baris-teks">
+          <h3>Klaim BPJS dicocokkan per SEP</h3>
+          <p class="ck-sub">Unggah file ekspor E-Klaim, sisanya dikerjakan sistem — termasuk menahan jasa yang belum aman dibayar.</p>
+          <ul class="ck-poin">
+            <li><b>File dibaca di komputer Anda.</b> Yang dikirim ke server hanya No SEP, nilai klaim, dan nama DPJP untuk cek silang.</li>
+            <li><b>Tab Cocok, Belum ada klaim, Klaim tanpa data SIMRS, DPJP berbeda</b> — selisih langsung terlihat.</li>
+            <li><b>Faktor klaim per SEP</b> = nilai klaim ÷ total tarif RS, dengan batas atas yang Anda tentukan.</li>
+            <li><b>Jasa SEP yang belum ada klaimnya ditahan</b> dan tampil sebagai angka tersendiri di Ringkasan.</li>
+          </ul>
+        </div>
+        <div><div class="ck-gambar"><div class="ck-browser"><div class="ck-browser-bar"><i></i><i></i><i></i></div><img src="/assets/sijaspel/web-klaim.jpg" alt="Halaman Klaim BPJS: SEP cocok, belum ada klaim, dan DPJP berbeda" width="1400" height="875" loading="lazy"></div></div></div>
+      </div>
+
+      <div class="ck-baris balik">
+        <div class="ck-baris-teks">
+          <h3>Model perhitungan mengikuti aturan rumah sakit</h3>
+          <p class="ck-sub">Bukan rumus pabrikan. Setiap rumah sakit punya kebijakan jasa sendiri — SiJaspel menyesuaikan.</p>
+          <ul class="ck-poin">
+            <li><b>Empat cara hitung:</b> komponen tarif, faktor klaim INA-CBG, persen dari klaim, dan nominal tetap.</li>
+            <li><b>Aturan per penjamin, jenis rawat, departemen, atau nama tindakan</b> — diperiksa berurutan.</li>
+            <li><b>Porsi medis, keperawatan, dan kebersamaan</b> serta <b>bobot peran</b> (DPJP, operator, anestesi, asisten, perawat).</li>
+            <li><b>Dana kebersamaan dengan indeks poin</b> untuk seluruh tenaga, termasuk non-medis.</li>
+            <li><b>Setiap simpan menjadi versi baru</b>; versi yang dipakai tercatat di setiap periode.</li>
+          </ul>
+        </div>
+        <div><div class="ck-gambar"><div class="ck-browser"><div class="ck-browser-bar"><i></i><i></i><i></i></div><img src="/assets/sijaspel/web-aturan.jpg" alt="Model Perhitungan: aturan BPJS faktor klaim INA-CBG dan bobot per peran" width="1200" height="750" loading="lazy"></div></div></div>
+      </div>
+
+      <div class="ck-baris">
+        <div class="ck-baris-teks">
+          <h3>Rincian per tenaga, sampai rumus setiap baris</h3>
+          <p class="ck-sub">Tidak ada lagi "kenapa jasa saya segini?" yang dijawab dengan "sudah dari sananya".</p>
+          <ul class="ck-poin">
+            <li><b>Setiap tindakan tampil dengan rumusnya</b>, misalnya 600.000 × 40% × 0,8047 × 70% = 135.188.</li>
+            <li><b>Status Dihitung atau Ditahan</b> per baris, lengkap dengan alasannya.</li>
+            <li><b>Keberatan per baris</b> bernomor, ditanggapi bagian keuangan sebelum periode dikunci.</li>
+            <li><b>"Yang membuka angka ini"</b> — tenaga bisa melihat siapa saja yang membuka rincian jasanya.</li>
+            <li><b>Portal di HP</b> untuk dokter, perawat, dan tenaga lain — tanpa instal aplikasi.</li>
+          </ul>
+        </div>
+        <div><div class="ck-gambar dua"><div class="ck-browser"><div class="ck-browser-bar"><i></i><i></i><i></i></div><img src="/assets/sijaspel/web-rincian.jpg" alt="Rincian jasa seorang dokter: total, catatan, log akses, dan rumus per tindakan" width="1200" height="750" loading="lazy"></div><div class="ck-hp"><img src="/assets/sijaspel/hp-portal.jpg" alt="Portal tenaga di HP" width="540" height="960" loading="lazy"></div></div></div>
+      </div>
+
+      <div class="ck-baris balik">
+        <div class="ck-baris-teks">
+          <h3>Ringkasan untuk direksi &amp; keuangan</h3>
+          <p class="ck-sub">Satu layar untuk melihat ke mana uang jasa pergi bulan ini — dan berapa yang masih ditahan.</p>
+          <ul class="ck-poin">
+            <li><b>Pool jasa per departemen</b>: medis, keperawatan, kebersamaan, dan yang ditahan.</li>
+            <li><b>Status periode</b>: data masuk, klaim diunggah, dihitung, masa keberatan, dikunci.</li>
+            <li><b>Kunci periode</b> — angka dibekukan dan final di portal tenaga.</li>
+            <li><b>Unduh daftar bayar</b> per tenaga untuk transfer dan rekap PPh 21.</li>
+          </ul>
+        </div>
+        <div><div class="ck-gambar"><div class="ck-browser"><div class="ck-browser-bar"><i></i><i></i><i></i></div><img src="/assets/sijaspel/web-ringkasan.jpg" alt="Ringkasan: pool jasa per departemen dan status periode" width="1200" height="750" loading="lazy"></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SESUAI KEBUTUHAN (custom, 15 Des 2026: permintaan owner) -->
+  <section id="sj-custom" class="sj-custom">
+    <div class="container">
+      <div class="ck-head tengah">
+        <div class="ck-tag">Sesuai kebutuhan</div>
+        <h2 class="ck-judul">Kebijakan jasa Anda yang berlaku, bukan kebijakan kami</h2>
+        <p class="ck-desk">Setiap rumah sakit dan klinik membagi jasa dengan caranya sendiri. SiJaspel mengikuti cara itu — sebagian cukup diatur di layar, sisanya kami sesuaikan untuk Anda.</p>
+      </div>
+      <div class="sj-cust-grid">
+        <div class="sj-cust">
+          <div class="sj-cust-kepala"><span class="sj-cust-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></span><h3>Diatur sendiri di layar<small>Tanpa menunggu vendor, tanpa koding</small></h3></div>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Aturan per penjamin, jenis rawat, departemen, atau nama tindakan</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Empat cara hitung: komponen tarif, faktor klaim, persen dari klaim, atau nominal tetap</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Porsi medis, keperawatan, dan kebersamaan, plus bobot setiap peran</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Batas faktor klaim dan indeks poin kebersamaan</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Tarif PPh 21 per kategori tenaga, bisa berbeda untuk orang tertentu</span></li>
+          </ul>
+        </div>
+        <div class="sj-cust emas">
+          <div class="sj-cust-kepala"><span class="sj-cust-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></span><h3>Disesuaikan oleh tim kami<small>Untuk kebutuhan di luar pilihan bawaan</small></h3></div>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Model pembagian jasa khusus yang dipakai rumah sakit atau klinik Anda</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Penyambungan ke SIMRS apa pun — buatan vendor maupun buatan sendiri</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Format daftar bayar dan laporan mengikuti format bagian keuangan Anda</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Kategori tenaga, peran, dan unit mengikuti struktur organisasi Anda</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="sj-cust-pita">
+        <p><b>Ceritakan cara Anda membagi jasa hari ini</b> — dari file Excel, SK direksi, atau kebiasaan yang sudah berjalan. Saat demo, kami tunjukkan bentuknya di SiJaspel.</p>
+        <a class="ck-btn ck-btn-utama" data-wa-link data-wa-text="Halo TeknoMedis, saya ingin mendiskusikan kebutuhan jasa pelayanan rumah sakit/klinik kami di SiJaspel." href="https://wa.me/6288211213393?text=Halo%20TeknoMedis,%20saya%20ingin%20mendiskusikan%20kebutuhan%20jasa%20pelayanan%20rumah%20sakit/klinik%20kami%20di%20SiJaspel." target="_blank" rel="noopener">Diskusikan Kebutuhan Anda</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEAMANAN DATA -->
+  <section id="sj-aman" class="sj-aman">
+    <div class="container">
+      <div class="ck-head tengah">
+        <div class="ck-tag">Keamanan data</div>
+        <h2 class="ck-judul">Kami tidak pernah menerima nama pasien. Bahkan No RM pun tidak.</h2>
+        <p class="ck-desk">Untuk menghitung jasa, yang dibutuhkan hanya tindakan, biaya, dan siapa yang mengerjakan. Identitas pasien tetap di rumah sakit.</p>
+      </div>
+      <div class="sj-tolak">
+        <span>nama_pasien</span><span>no_rm</span><span>nik</span><span>no_kartu</span><span>tanggal_lahir</span><span>alamat</span><span>no_hp</span><span>diagnosis</span>
+      </div>
+      <p class="sj-tolak-ket">Kiriman SIMRS yang memuat salah satu kolom di atas <b>ditolak seluruhnya dan isinya tidak disimpan</b>.</p>
+      <div class="ck-grid3">
+        <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg></div><h4>E-Klaim dibaca di browser</h4><p>File ekspor E-Klaim diolah di komputer petugas. Yang terkirim hanya No SEP, nilai klaim, dan nama DPJP.</p></div>
+        <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 9.2-9.2M17 6l3 3"/></svg></div><h4>Setiap kiriman ditandatangani</h4><p>Tanda tangan HMAC-SHA256 dengan kunci rahasia per rumah sakit, batas waktu 5 menit, dan bisa dibatasi alamat IP.</p></div>
+        <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><h4>Data tiap rumah sakit terpisah</h4><p>Pemisahan dijaga di tingkat database, bukan hanya di tampilan. Satu rumah sakit tidak bisa membaca data rumah sakit lain.</p></div>
+        <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7"/></svg></div><h4>Hak akses per peran</h4><p>Tenaga hanya melihat jasanya sendiri, kepala unit hanya unitnya, dan admin RS tidak melihat angka per orang.</p></div>
+        <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12C3.5 9.5 7 5 12 5s8.5 4.5 9.5 7c-1 2.5-4.5 7-9.5 7s-8.5-4.5-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg></div><h4>Jejak yang bisa diperiksa</h4><p>Versi aturan, keberatan bernomor, dan log siapa yang membuka angka seorang tenaga — terlihat oleh tenaga itu sendiri.</p></div>
+        <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div><h4>Koneksi terenkripsi</h4><p>Seluruh akses lewat HTTPS. Kata sandi disimpan dalam bentuk hash, dan sesi masuk berakhir otomatis.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UNTUK SIAPA -->
+  <section id="sj-peran" style="background:var(--bg2)">
+    <div class="container">
+      <div class="ck-head tengah">
+        <div class="ck-tag">Untuk siapa</div>
+        <h2 class="ck-judul">Satu sistem, setiap orang melihat yang perlu dilihat</h2>
+      </div>
+      <div class="sj-peran">
+        <div><b>Bagian Keuangan</b>Mengatur model jasa, mengunggah E-Klaim, menghitung, menanggapi keberatan, mengunci periode, dan mengunduh daftar bayar.</div>
+        <div><b>Direksi</b>Melihat pool jasa, jasa yang ditahan, dan hasil per tenaga — tanpa bisa mengubah angka.</div>
+        <div><b>Kepala Unit</b>Memantau jasa tenaga di unitnya sendiri dan keberatan yang masuk.</div>
+        <div><b>Dokter, Perawat &amp; Tenaga Lain</b>Membuka rincian jasanya dari HP, memeriksa rumus, dan mengajukan keberatan.</div>
+        <div><b>Admin RS &amp; Tim IT</b>Mengelola akun dan kunci API SIMRS — tanpa melihat angka jasa per orang.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARA MULAI -->
+  <section id="sj-mulai">
+    <div class="container">
+      <div class="ck-head tengah">
+        <div class="ck-tag">Cara mulai</div>
+        <h2 class="ck-judul">Empat langkah sampai jasa terhitung otomatis</h2>
+        <p class="ck-desk">Tanpa server di rumah sakit. Tim kami menemani dari demo sampai periode pertama dikunci.</p>
+      </div>
+      <div class="ck-langkah">
+        <div><h4>Demo &amp; bedah aturan jasa</h4><p>Kami pelajari kebijakan jasa pelayanan rumah sakit Anda, lalu menyiapkannya di SiJaspel.</p></div>
+        <div><h4>SIMRS tersambung</h4><p>Tim IT membuat kunci API dan mengirim data layanan. Contoh kode PHP, Python, dan Java tersedia.</p></div>
+        <div><h4>Unggah E-Klaim</h4><p>Bagian keuangan mengunggah file ekspor E-Klaim; SEP langsung dicocokkan.</p></div>
+        <div><h4>Hitung, periksa, kunci</h4><p>Tenaga memeriksa dan mengajukan keberatan, keuangan mengunci periode dan mengunduh daftar bayar.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="sj-faq" style="background:var(--bg2)">
+    <div class="container">
+      <div class="ck-head tengah">
+        <div class="ck-tag">Tanya jawab</div>
+        <h2 class="ck-judul">Pertanyaan tentang SiJaspel</h2>
+      </div>
+      <div class="ck-faq">
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Apakah data pasien dikirim ke SiJaspel?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Tidak. SiJaspel tidak menerima nama pasien, No RM, NIK, nomor kartu, tanggal lahir, alamat, nomor HP, maupun diagnosis. Kiriman yang memuat salah satunya ditolak seluruhnya. Yang diterima: No registrasi, No SEP (bila ada), departemen, layanan, tindakan, biaya, dan nama tenaga.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Bagaimana dengan klaim yang pending, dispute, atau ditolak?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Jasa untuk SEP yang belum punya nilai klaim di file E-Klaim <strong>ditahan otomatis</strong> dan tampil terpisah di Ringkasan maupun di portal tenaga. Begitu klaimnya diunggah dan periode dihitung ulang, jasanya ikut terhitung sesuai nilai klaim.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Model jasa kami berbeda dengan rumah sakit lain. Bisa?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Bisa. Aturan disusun per penjamin, jenis rawat, departemen, atau nama tindakan, dengan empat cara hitung (komponen tarif, faktor klaim, persen dari klaim, nominal tetap), porsi medis/keperawatan/kebersamaan, bobot per peran, dan indeks poin kebersamaan. Setiap perubahan disimpan sebagai versi baru. Bila ada kebutuhan di luar pilihan itu, tim kami menyesuaikannya untuk Anda.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Bisa dipakai klinik, bukan hanya rumah sakit?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Bisa. SiJaspel dipakai rumah sakit maupun klinik, besar atau kecil. Aturan jasa, peran, kategori tenaga, dan unit disesuaikan dengan struktur faskes Anda.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">SIMRS kami buatan vendor atau buatan sendiri. Bisa tersambung?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Bisa, selama SIMRS dapat mengirim data JSON lewat HTTPS. Kunci API dibuat di menu Integrasi API, lengkap dengan contoh kode PHP, Python, dan Java. Pengiriman boleh harian atau lebih sering, maksimal 5.000 baris per kiriman; kiriman ulang dengan ID yang sama dianggap koreksi, bukan data baru.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Apakah dokter bisa melihat jasa dokter lain?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Tidak. Setiap tenaga hanya melihat jasanya sendiri, kepala unit hanya unitnya, dan admin RS tidak melihat angka per orang. Tenaga juga bisa melihat siapa saja yang membuka rincian jasanya.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Tenaga non-medis ikut dihitung?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Ya. Dana kebersamaan dibagi ke seluruh tenaga — medis maupun non-medis — memakai indeks poin (misalnya risiko, jabatan, kehadiran, masa kerja, pendidikan) yang diatur rumah sakit.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Bagaimana dengan PPh 21?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Tarif PPh 21 diatur bagian keuangan per kategori dan bisa ditimpa per tenaga. Jasa bruto, PPh 21, dan jasa diterima tampil di rincian tenaga dan di daftar bayar yang bisa diunduh.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Perlu server atau instalasi di rumah sakit?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Tidak. SiJaspel berjalan di cloud dan dibuka dari browser — komputer maupun HP. Rumah sakit cukup menyambungkan SIMRS lewat API.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Berapa biayanya?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Disesuaikan dengan ukuran rumah sakit dan kebutuhan model perhitungannya. <a data-wa-link data-wa-text="Halo TeknoMedis, saya ingin penawaran dan demo SiJaspel untuk rumah sakit kami." href="https://wa.me/6288211213393?text=Halo%20TeknoMedis%2C%20saya%20ingin%20penawaran%20dan%20demo%20SiJaspel%20untuk%20rumah%20sakit%20kami." target="_blank" rel="noopener" style="color:var(--ck-tua);font-weight:600">Hubungi tim kami lewat WhatsApp</a> untuk penawaran dan demo.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="ck-cta" id="sj-kontak">
+    <div class="container">
+      <h2>Tutup kebocoran jasa pelayanan mulai periode berikutnya</h2>
+      <p>Lihat SiJaspel bekerja dengan rumah sakit contoh, lalu kita hitung bersama berapa yang bisa diselamatkan di rumah sakit Anda.</p>
+      <div class="ck-btns">
+        <a class="ck-btn ck-btn-utama" data-wa-link data-wa-text="Halo TeknoMedis, saya ingin melihat demo SiJaspel (Sistem Informasi Jasa Pelayanan) untuk rumah sakit kami." href="https://wa.me/6288211213393?text=Halo%20TeknoMedis%2C%20saya%20ingin%20melihat%20demo%20SiJaspel%20(Sistem%20Informasi%20Jasa%20Pelayanan)%20untuk%20rumah%20sakit%20kami." target="_blank" rel="noopener">Minta Demo via WhatsApp</a>
+        <button class="ck-btn ck-btn-garis" onclick="ckKeFormulir('sijaspel')">Isi Formulir Konsultasi</button>
+      </div>
+      <div class="ck-kecil">Sudah memakai SiJaspel? Masuk: <a href="https://sijaspel.teknomedis.com" target="_blank" rel="noopener">sijaspel.teknomedis.com</a></div>
+    </div>
+  </section>
+</div>
+
+
 <!-- ===== SYARAT & KETENTUAN ===== -->
 <div id="page-syarat" class="page">
   <div class="legal-page">
@@ -2173,6 +2779,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <button onclick="showPage('home');smoothTo('produk')">Produk &amp; Harga</button>
         <button onclick="showProductPage('cekrek')">Cekrek</button>
         <button onclick="showProductPage('chatbot')">ChatBot</button>
+        <button onclick="showProductPage('sijaspel')">SiJaspel</button>
         <button onclick="showPage('home');smoothTo('fitur')">Fitur</button>
         <button onclick="showPage('home');smoothTo('cara-pakai')">Cara Mulai</button>
         <button onclick="showPage('home');smoothTo('playstore')">Play Store</button>
@@ -2318,9 +2925,9 @@ function showPage(page) {
   if (page === 'chatbot') cbMuatHarga();
 }
 
-// Halaman produk yang punya alamat sendiri: teknomedis.com/#cekrek, /#chatbot (juga ?produk=cekrek / ?produk=chatbot)
+// Halaman produk yang punya alamat sendiri: teknomedis.com/#cekrek, /#chatbot, /#sijaspel (juga ?produk=…)
 // — bisa dibagikan & dibuka langsung.
-const HALAMAN_BERALAMAT = ['cekrek', 'chatbot'];
+const HALAMAN_BERALAMAT = ['cekrek', 'chatbot', 'sijaspel'];
 function _ckAlamat(page) {
   try {
     const u = new URL(location.href);
@@ -2356,6 +2963,8 @@ function showProductPage(code) {
   if (code === 'cekrek' || code === 'hris') { showPage('cekrek'); return; }
   // ChatBot = halaman statis sendiri (#page-chatbot, 12 Des 2026).
   if (code === 'chatbot') { showPage('chatbot'); return; }
+  // SiJaspel = halaman statis sendiri (#page-sijaspel, 15 Des 2026).
+  if (code === 'sijaspel' || code === 'jaspel') { showPage('sijaspel'); return; }
   const p = PRODUCTS[code];
   if (!p) return;
 
@@ -2609,12 +3218,77 @@ function smoothTo(id) {
   if (el) el.scrollIntoView({behavior:'smooth'});
 }
 
+// ===== SiJaspel: hitung kebocoran (rumus sama dengan mesin SiJaspel:
+// biaya × porsi jasa × faktor klaim (nilai klaim ÷ total tarif RS, maks 1,00) × bagian tenaga; SEP tanpa klaim = ditahan) =====
+let sjJenis = 'bpjs';
+const _sjRp = (n) => Math.round(n + 1e-9).toLocaleString('id-ID');
+const _sjPct = (n) => n.toLocaleString('id-ID', {maximumFractionDigits: 2}) + '%';
+function _sjBulat(id) { return parseInt((document.getElementById(id).value || '').replace(/\D/g, ''), 10) || 0; }
+function _sjDesimal(id) { const n = parseFloat((document.getElementById(id).value || '').replace(',', '.')); return isFinite(n) ? Math.max(0, n) : 0; }
+function _sjTeks(id, t) { const el = document.getElementById(id); if (el) el.textContent = t; }
+function sjPenjamin(btn) {
+  sjJenis = btn.dataset.penjamin;
+  document.querySelectorAll('.sj-seg button').forEach(b => b.classList.toggle('aktif', b === btn));
+  document.getElementById('sj_bpjs').hidden = sjJenis !== 'bpjs';
+  sjHitung();
+}
+function sjHitung() {
+  if (!document.getElementById('sj_biaya')) return;
+  const B = _sjBulat('sj_biaya'), P = _sjDesimal('sj_porsi'), M = _sjDesimal('sj_bagian'), N = _sjBulat('sj_n');
+  const dariTarif = B * P / 100 * M / 100;
+  const rumusTarif = `${_sjRp(B)} × ${_sjPct(P)} × ${_sjPct(M)}`;
+  const baris = document.getElementById('sj_r_tarif'), vonis = document.getElementById('sj_vonis'), bulan = document.getElementById('sj_bulan');
+  baris.hidden = false; baris.classList.add('coret'); vonis.className = 'sj-vonis'; bulan.hidden = N <= 0;
+  _sjTeks('sj_rumus_tarif', rumusTarif); _sjTeks('sj_jasa_tarif', _sjRp(dariTarif));
+  const perBulan = (n) => { _sjTeks('sj_bulan_judul', `Dalam sebulan (${N.toLocaleString('id-ID')} tindakan serupa)`); _sjTeks('sj_bulan_angka', 'Rp ' + _sjRp(n * N)); };
+  if (sjJenis === 'umum') {
+    baris.hidden = true; bulan.hidden = true; vonis.classList.add('netral');
+    _sjTeks('sj_rumus_sj', rumusTarif); _sjTeks('sj_jasa_sj', _sjRp(dariTarif));
+    _sjTeks('sj_vonis_judul', 'Jasa per tindakan'); _sjTeks('sj_vonis_angka', 'Rp ' + _sjRp(dariTarif)); _sjTeks('sj_vonis_ket', 'dari biaya layanan (komponen tarif)');
+    _sjTeks('sj_hasil_ket', 'Pasien umum dan asuransi membayar sesuai tarif rumah sakit, jadi jasa dihitung dari biaya layanan. Faktor klaim hanya dipakai untuk pasien BPJS.');
+    return;
+  }
+  if (document.getElementById('sj_belum').checked) {
+    vonis.classList.add('tahan');
+    _sjTeks('sj_rumus_sj', 'Menunggu klaim BPJS'); _sjTeks('sj_jasa_sj', 'Ditahan');
+    _sjTeks('sj_vonis_judul', 'Ditahan sampai klaim cair'); _sjTeks('sj_vonis_angka', 'Rp ' + _sjRp(dariTarif)); _sjTeks('sj_vonis_ket', 'per tindakan — tidak keluar dari kas sebelum klaimnya ada');
+    perBulan(Math.round(dariTarif + 1e-9));
+    _sjTeks('sj_hasil_ket', 'Tanpa SiJaspel, jasa ini sudah telanjur dibayar walaupun klaimnya pending, dispute, atau ditolak. SiJaspel menahannya dan menghitung ulang begitu nilai klaimnya diunggah.');
+    return;
+  }
+  const T = _sjBulat('sj_tarif'), K = _sjBulat('sj_klaim');
+  const f = T > 0 ? Math.min(K / T, 1) : 0;
+  const fTeks = f.toFixed(4).replace('.', ',');
+  const jasaSj = Math.round(B * P / 100 * f * M / 100 + 1e-9);
+  const selisih = Math.max(0, Math.round(dariTarif + 1e-9) - jasaSj);
+  _sjTeks('sj_rumus_sj', `${_sjRp(B)} × ${_sjPct(P)} × ${fTeks} × ${_sjPct(M)}`); _sjTeks('sj_jasa_sj', _sjRp(jasaSj));
+  if (T > 0 && K >= T) {
+    baris.classList.remove('coret'); vonis.classList.add('netral'); bulan.hidden = true;
+    _sjTeks('sj_vonis_judul', 'Klaim sama atau di atas tarif'); _sjTeks('sj_vonis_angka', 'Rp 0'); _sjTeks('sj_vonis_ket', 'tidak ada kelebihan bayar');
+    _sjTeks('sj_hasil_ket', 'Faktor klaim dibatasi 1,00 — jasa tidak ikut membengkak walaupun nilai klaim di atas tarif rumah sakit.');
+    return;
+  }
+  _sjTeks('sj_vonis_judul', 'Kelebihan bayar tercegah'); _sjTeks('sj_vonis_angka', 'Rp ' + _sjRp(selisih)); _sjTeks('sj_vonis_ket', 'per tindakan');
+  perBulan(selisih);
+  _sjTeks('sj_hasil_ket', T > 0
+    ? `Klaim INA-CBG lebih kecil dari tarif rumah sakit, jadi jasa ikut menyesuaikan dengan faktor klaim ${fTeks}.`
+    : 'Isi total tarif rumah sakit pada SEP untuk menghitung faktor klaim.');
+}
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('#sj-hitung [data-angka]').forEach(el => el.addEventListener('blur', () => {
+    const n = parseInt(el.value.replace(/\D/g, ''), 10);
+    el.value = n ? n.toLocaleString('id-ID') : '';
+    sjHitung();
+  }));
+  sjHitung();
+});
+
 // Navbar scroll
 window.addEventListener('scroll', () => {
   document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 20);
 });
 
-// teknomedis.com/#cekrek, /#chatbot atau ?produk=… → langsung buka halaman produknya
+// teknomedis.com/#cekrek, /#chatbot, /#sijaspel atau ?produk=… → langsung buka halaman produknya
 (function ckBukaDariAlamat() {
   const q = new URLSearchParams(location.search).get('produk');
   const h = location.hash.slice(1);

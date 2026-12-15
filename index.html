@@ -2278,9 +2278,9 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
           <h3>Klaim BPJS dicocokkan per SEP</h3>
           <p class="ck-sub">Unggah file ekspor E-Klaim, sisanya dikerjakan sistem — termasuk menahan jasa yang belum aman dibayar.</p>
           <ul class="ck-poin">
-            <li><b>File dibaca di komputer Anda.</b> Yang dikirim ke server hanya No SEP, nilai klaim, serta nama DPJP dan jenis rawat (inap/jalan) untuk cek silang.</li>
+            <li><b>File dibaca di komputer Anda.</b> Yang dikirim ke server hanya No SEP, nilai klaim INA-CBG, tarif iDRG bila ada, serta nama DPJP dan jenis rawat (inap/jalan) untuk cek silang.</li>
             <li><b>Tab Cocok, Belum ada klaim, Klaim tanpa data SIMRS, DPJP berbeda, Rawat berbeda</b> — selisih langsung terlihat.</li>
-            <li><b>Faktor klaim per SEP</b> = nilai klaim ÷ total tarif RS, dengan batas atas yang Anda tentukan.</li>
+            <li><b>Faktor klaim per SEP</b> = nilai klaim ÷ total tarif RS, dengan batas atas yang Anda tentukan. Dasarnya bisa klaim INA-CBG atau tarif iDRG.</li>
             <li><b>Jasa SEP yang belum ada klaimnya ditahan</b> dan tampil sebagai angka tersendiri di Ringkasan.</li>
           </ul>
         </div>
@@ -2382,7 +2382,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       </div>
       <p class="sj-tolak-ket">Kiriman SIMRS yang memuat salah satu kolom di atas <b>ditolak seluruhnya dan isinya tidak disimpan</b>.</p>
       <div class="ck-grid3">
-        <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg></div><h4>E-Klaim dibaca di browser</h4><p>File ekspor E-Klaim diolah di komputer petugas. Yang terkirim hanya No SEP, nilai klaim, nama DPJP, dan jenis rawat.</p></div>
+        <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg></div><h4>E-Klaim dibaca di browser</h4><p>File ekspor E-Klaim diolah di komputer petugas. Yang terkirim hanya No SEP, nilai klaim INA-CBG, tarif iDRG, nama DPJP, dan jenis rawat.</p></div>
         <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 9.2-9.2M17 6l3 3"/></svg></div><h4>Setiap kiriman ditandatangani</h4><p>Tanda tangan HMAC-SHA256 dengan kunci rahasia per rumah sakit, batas waktu 5 menit, dan bisa dibatasi alamat IP.</p></div>
         <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><h4>Data tiap rumah sakit terpisah</h4><p>Pemisahan dijaga di tingkat database, bukan hanya di tampilan. Satu rumah sakit tidak bisa membaca data rumah sakit lain.</p></div>
         <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7"/></svg></div><h4>Hak akses per peran</h4><p>Tenaga hanya melihat jasanya sendiri, kepala unit hanya unitnya, dan admin RS tidak melihat angka per orang.</p></div>

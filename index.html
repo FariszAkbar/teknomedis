@@ -670,6 +670,11 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 .sj-kb2{display:grid;grid-template-columns:1fr auto;gap:2px 8px;align-items:baseline;font-size:12px;padding:7px 0;border-top:1px solid var(--bg3);color:var(--text2)}
 .sj-kb2 > span:first-child{grid-column:1/-1;font-size:11.5px}
 .sj-kb2.coret .mono,.sj-kb2.coret b{color:var(--text3);text-decoration:line-through;text-decoration-color:#dc2626}
+.sj-slip{margin-top:12px;border-top:1px dashed var(--border);padding-top:8px;display:flex;flex-direction:column;gap:4px;font-size:12.5px;color:var(--text2)}
+.sj-slip div{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.sj-slip b{font-variant-numeric:tabular-nums;color:#b91c1c;font-weight:700}
+.sj-slip .tot{font-weight:700;color:var(--ck-tinta)}
+.sj-slip .tot b{color:var(--ck-tua);font-size:15px}
 .sj-hemat{margin-top:6px;padding:7px 10px;border-radius:8px;background:#e7f4ec;color:#1e7a46;font-size:12px;font-weight:700}
 .sj-aman-chip{display:flex;align-items:center;gap:7px;margin-top:8px;padding:7px 10px;border-radius:8px;background:var(--bg2);border:1px solid var(--bg3);font-size:12px;color:var(--text2)}
 .sj-aman-chip svg{width:14px;height:14px;color:var(--ck-tua);flex-shrink:0}
@@ -876,11 +881,11 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
           <span class="product-status status-new">Baru · SaaS</span>
         </div>
         <div class="pc-name">SiJaspel</div>
-        <div class="pc-desc">Sistem Informasi Jasa Pelayanan — jasa dihitung dari data SIMRS dan nilai klaim INA-CBG per SEP. Klaim yang belum cair ditahan otomatis, setiap tenaga melihat rinciannya sendiri.</div>
+        <div class="pc-desc">Sistem Informasi Jasa Pelayanan — jasa dihitung dari data SIMRS dan nilai klaim INA-CBG per SEP. Klaim yang belum cair ditahan otomatis, PPh 21 terpotong otomatis, dan setiap tenaga melihat rinciannya sendiri.</div>
         <div class="pc-features">
           <span class="pc-feature-tag">Cegah kebocoran jasa</span>
           <span class="pc-feature-tag">Klaim INA-CBG per SEP</span>
-          <span class="pc-feature-tag">Portal tenaga</span>
+          <span class="pc-feature-tag">PPh 21 otomatis</span>
           <span class="pc-feature-tag">Sesuai kebutuhan RS/klinik</span>
           <span class="pc-feature-tag">Tanpa nama pasien</span>
         </div>
@@ -902,7 +907,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <div class="cb-logo sj-logo"><img src="/assets/sijaspel/logo-192.png" alt="" width="48" height="48"><div><b>SiJaspel</b><span>by TeknoMedis · Sistem Informasi Jasa Pelayanan</span></div></div>
         <span class="ck-baru">Produk baru</span>
         <h3>Klaim BPJS belum cair, jasa medis sudah telanjur dibayar?</h3>
-        <p>SiJaspel menghitung jasa pelayanan dari data SIMRS dan nilai klaim INA-CBG per SEP. Klaim yang lebih kecil dari tarif ikut menyesuaikan, SEP yang klaimnya pending atau ditolak ditahan otomatis, dan setiap tenaga bisa memeriksa rincian jasanya sendiri — tanpa nama pasien dan No RM. Aturannya mengikuti kebijakan rumah sakit atau klinik Anda.</p>
+        <p>SiJaspel menghitung jasa pelayanan dari data SIMRS dan nilai klaim INA-CBG per SEP. Klaim yang lebih kecil dari tarif ikut menyesuaikan, SEP yang klaimnya pending atau ditolak ditahan otomatis, PPh 21 terpotong otomatis, dan setiap tenaga bisa memeriksa rincian jasanya sendiri — tanpa nama pasien dan No RM. Aturannya mengikuti kebijakan rumah sakit atau klinik Anda.</p>
         <div class="ck-btns">
           <button class="ck-btn ck-btn-utama" onclick="showProductPage('sijaspel')">Lihat SiJaspel →</button>
           <button class="ck-btn ck-btn-garis" onclick="showProductPage('sijaspel');setTimeout(()=>ckKe('sj-hitung'),450)">Hitung kebocoran</button>
@@ -2079,7 +2084,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
           <div class="ck-store">
             <span>Sudah memakai SiJaspel? <a href="https://sijaspel.teknomedis.com" target="_blank" rel="noopener">Masuk SiJaspel</a></span>
           </div>
-          <div class="ck-trust"><span>✓ Tanpa nama pasien &amp; No RM</span><span>✓ Tanpa server di rumah sakit</span><span>✓ Disesuaikan dengan kebutuhan RS/klinik</span></div>
+          <div class="ck-trust"><span>✓ Tanpa nama pasien &amp; No RM</span><span>✓ Tanpa server di rumah sakit</span><span>✓ PPh 21 terpotong otomatis</span><span>✓ Disesuaikan dengan kebutuhan RS/klinik</span></div>
         </div>
         <div class="ck-visual">
           <div class="ck-browser"><div class="ck-browser-bar"><i></i><i></i><i></i></div><img src="/assets/sijaspel/web-ringkasan.jpg" alt="Ringkasan SiJaspel: pool jasa per departemen, jasa ditahan, dan status periode" width="1200" height="750" loading="lazy"></div>
@@ -2246,7 +2251,8 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
           <div class="sj-jasa"><span>Jasa saya · November 2026</span><b>Rp 24.452.957</b></div>
           <div class="sj-bar"><i class="m"></i><i class="k"></i><i class="b"></i></div>
           <div class="sj-leg"><span><i class="m"></i>BPJS</span><span><i class="k"></i>Umum</span><span><i class="b"></i>Kebersamaan</span></div>
-          <p>Setiap tenaga melihat rincian per tindakan lengkap dengan rumusnya, dan bisa mengajukan keberatan sebelum periode dikunci.</p>
+          <div class="sj-slip"><div><span>PPh 21 · tarif 2,5%</span><b>− 611.324</b></div><div class="tot"><span>Diterima</span><b>Rp 23.841.633</b></div></div>
+          <p>Setiap tenaga melihat rincian per tindakan lengkap dengan rumusnya dan potongan PPh 21-nya, lalu bisa mengajukan keberatan sebelum periode dikunci.</p>
         </div>
       </div>
     </div>
@@ -2313,7 +2319,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
             <li><b>Pool jasa per departemen</b>: medis, keperawatan, kebersamaan, dan yang ditahan.</li>
             <li><b>Status periode</b>: data masuk, klaim diunggah, dihitung, masa keberatan, dikunci.</li>
             <li><b>Kunci periode</b> — angka dibekukan dan final di portal tenaga.</li>
-            <li><b>Unduh daftar bayar</b> per tenaga untuk transfer dan rekap PPh 21.</li>
+            <li><b>PPh 21 dipotong otomatis</b> per tenaga — tarif per kategori atau per orang. <b>Daftar bayar</b> berisi bruto, PPh 21, dan jasa diterima, siap untuk transfer dan rekap pajak.</li>
           </ul>
         </div>
         <div><div class="ck-gambar"><div class="ck-browser"><div class="ck-browser-bar"><i></i><i></i><i></i></div><img src="/assets/sijaspel/web-ringkasan.jpg" alt="Ringkasan: pool jasa per departemen dan status periode" width="1200" height="750" loading="lazy"></div></div></div>
@@ -2437,7 +2443,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Tenaga non-medis ikut dihitung?<span class="faq-chevron">▼</span></button>
           <div class="faq-a">Ya. Dana kebersamaan dibagi ke seluruh tenaga — medis maupun non-medis — memakai indeks poin (misalnya risiko, jabatan, kehadiran, masa kerja, pendidikan) yang diatur rumah sakit.</div></div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Bagaimana dengan PPh 21?<span class="faq-chevron">▼</span></button>
-          <div class="faq-a">Tarif PPh 21 diatur bagian keuangan per kategori dan bisa ditimpa per tenaga. Jasa bruto, PPh 21, dan jasa diterima tampil di rincian tenaga dan di daftar bayar yang bisa diunduh.</div></div>
+          <div class="faq-a">PPh 21 dipotong otomatis setiap kali periode dihitung: jasa bruto × tarif. Tarif diatur bagian keuangan per kategori (medis, keperawatan, tenaga kesehatan lain, non-medis) dan bisa dibedakan untuk tenaga tertentu. Jasa bruto, PPh 21, dan jasa diterima tampil di rincian setiap tenaga dan di daftar bayar yang bisa diunduh — tidak perlu lagi menghitung potongan satu per satu di Excel.</div></div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Perlu server atau instalasi di rumah sakit?<span class="faq-chevron">▼</span></button>
           <div class="faq-a">Tidak. SiJaspel berjalan di cloud dan dibuka dari browser — komputer maupun HP. Rumah sakit cukup menyambungkan SIMRS lewat API.</div></div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Berapa biayanya?<span class="faq-chevron">▼</span></button>
@@ -2663,7 +2669,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)">Apa itu TeknoMedis?<span class="faq-chevron">▼</span></button>
-        <div class="faq-a">TeknoMedis adalah platform software yang dikembangkan oleh PT Tekno Medis Solusi Digital untuk fasilitas kesehatan — dan lewat Cekrek, juga untuk perusahaan &amp; usaha umum. Saat ini kami menyediakan tiga produk: <strong>TeknoMedis Care</strong> untuk layanan pasien (aplikasi pasien &amp; dokter, booking, pengingat WhatsApp, chatbot AI), <strong>TeknoMedis ChatBot</strong> untuk customer service AI di WhatsApp, dan <strong>Cekrek</strong> untuk absensi, SDM &amp; penggajian (absensi selfie + GPS, jadwal shift, cuti, lembur, payroll dengan BPJS &amp; PPh 21).</div>
+        <div class="faq-a">TeknoMedis adalah platform software yang dikembangkan oleh PT Tekno Medis Solusi Digital untuk fasilitas kesehatan — dan lewat Cekrek, juga untuk perusahaan &amp; usaha umum. Saat ini kami menyediakan empat produk: <strong>TeknoMedis Care</strong> untuk layanan pasien (aplikasi pasien &amp; dokter, booking, pengingat WhatsApp, chatbot AI), <strong>TeknoMedis ChatBot</strong> untuk customer service AI di WhatsApp, <strong>Cekrek</strong> untuk absensi, SDM &amp; penggajian (absensi selfie + GPS, jadwal shift, cuti, lembur, payroll dengan BPJS &amp; PPh 21), dan <strong>SiJaspel</strong> untuk perhitungan jasa pelayanan rumah sakit &amp; klinik (jasa dari nilai klaim INA-CBG, klaim belum cair ditahan, PPh 21 terpotong otomatis).</div>
       </div>
 
       <div class="faq-item">

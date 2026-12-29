@@ -1408,7 +1408,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <div><b>18 jenis cuti &amp; izin</b><span>bawaan sistem</span></div>
         <div><b>PPh 21 TER + BPJS</b><span>dihitung otomatis</span></div>
         <div><b>Android + iPhone</b><span>Google Play · Web App</span></div>
-        <div><b>Rp 5.000–7.000</b><span>per karyawan aktif / bulan</span></div>
+        <div><b>Rp 5.000–7.000</b><span>per karyawan aktif / periode gaji</span></div>
       </div>
       <div class="ck-head tengah">
         <div class="ck-tag">Masalah yang dibereskan</div>
@@ -1640,31 +1640,31 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <div class="ck-harga-kartu">
           <div class="ck-harga-nama">s.d. 50 karyawan</div>
           <div class="ck-harga-angka">Rp 7.000</div>
-          <div class="ck-harga-satuan">per karyawan aktif / bulan</div>
+          <div class="ck-harga-satuan">per karyawan aktif / periode gaji</div>
           <ul class="ck-poin kecil"><li>Ditagih tiap periode gaji sesuai jumlah karyawan aktif</li><li>Semua fitur termasuk</li></ul>
         </div>
         <div class="ck-harga-kartu sorot">
           <div class="ck-label-sorot">TARIF TURUN OTOMATIS</div>
           <div class="ck-harga-nama">51 karyawan ke atas</div>
           <div class="ck-harga-angka">Rp 5.000</div>
-          <div class="ck-harga-satuan">per karyawan aktif / bulan</div>
+          <div class="ck-harga-satuan">per karyawan aktif / periode gaji</div>
           <ul class="ck-poin kecil"><li>Berlaku untuk <b>semua</b> karyawan begitu lewat 50 orang</li><li>Grup: dihitung dari total karyawan se-grup</li></ul>
         </div>
         <div class="ck-harga-kartu">
           <div class="ck-harga-nama">Kontrak 1 tahun</div>
           <div class="ck-harga-angka">Rp 5.000</div>
-          <div class="ck-harga-satuan">per karyawan / bulan, berapa pun jumlahnya</div>
-          <ul class="ck-poin kecil"><li>Kuota karyawan × 12 bulan dibayar di muka</li><li>Karyawan di atas kuota ditagih per periode</li><li>Tarif tetap selama kontrak berjalan</li></ul>
+          <div class="ck-harga-satuan">per karyawan / periode gaji, berapa pun jumlahnya</div>
+          <ul class="ck-poin kecil"><li>Kuota karyawan × 12 periode gaji, dibayar di muka</li><li>Karyawan di atas kuota ditagih per periode</li><li>Tarif tetap selama kontrak berjalan</li></ul>
         </div>
       </div>
       <div class="ck-dua">
         <div class="ck-panel">
           <h4>Contoh perhitungan</h4>
           <table class="ck-tabel">
-            <tr><td>25 karyawan, bulanan<span class="rumus">25 × Rp 7.000</span></td><td class="angka">Rp 175.000 / bulan</td></tr>
-            <tr><td>150 karyawan, bulanan<span class="rumus">150 × Rp 5.000</span></td><td class="angka">Rp 750.000 / bulan</td></tr>
-            <tr><td>25 karyawan, kontrak 1 tahun<span class="rumus">25 × Rp 5.000 × 12, dibayar di muka</span></td><td class="angka">Rp 1.500.000 / tahun</td></tr>
-            <tr><td>Grup 3 cabang × 30 karyawan<span class="rumus">90 karyawan se-grup × Rp 5.000</span></td><td class="angka">Rp 450.000 / bulan</td></tr>
+            <tr><td>25 karyawan, tanpa kontrak<span class="rumus">25 × Rp 7.000</span></td><td class="angka">Rp 175.000<span class="rumus">per periode gaji</span></td></tr>
+            <tr><td>150 karyawan, tanpa kontrak<span class="rumus">150 × Rp 5.000</span></td><td class="angka">Rp 750.000<span class="rumus">per periode gaji</span></td></tr>
+            <tr><td>25 karyawan, kontrak 1 tahun<span class="rumus">25 × Rp 5.000 × 12, dibayar di muka</span></td><td class="angka">Rp 1.500.000<span class="rumus">per tahun</span></td></tr>
+            <tr><td>Grup 3 cabang × 30 karyawan<span class="rumus">90 karyawan se-grup × Rp 5.000</span></td><td class="angka">Rp 450.000<span class="rumus">per periode gaji</span></td></tr>
           </table>
         </div>
         <div class="ck-panel">
@@ -1724,7 +1724,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Apa yang terjadi kalau tagihan terlambat dibayar?<span class="faq-chevron">▼</span></button>
           <div class="faq-a">Bila ada dua tagihan atau lebih yang lewat jatuh tempo, pembuatan gaji dibatasi sampai tunggakan dilunasi. Bila belum dilunasi 10 hari sesudah jatuh tempo tagihan kedua — atau tagihan kontrak 1 tahun belum dibayar 10 hari sesudah jatuh temponya — akses dikunci: hanya menu Langganan dan Pusat Unduhan yang bisa dibuka, dan karyawan tidak bisa masuk aplikasi. Kunci terbuka otomatis begitu pembayaran tercatat; data tetap tersimpan.</div></div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Bagaimana kalau kami ingin berhenti berlangganan?<span class="faq-chevron">▼</span></button>
-          <div class="faq-a"><strong>Perusahaan mandiri:</strong> HR dapat mengajukan berhenti dari menu <strong>Langganan (Subscription)</strong> di Cekrek, atau menghubungi kami. <strong>Grup:</strong> hubungi kami — berhenti berlaku untuk seluruh entitas grup. Berhenti berlaku sesudah tanggal tutup periode yang sedang berjalan — atau sesudah kontrak 1 tahun berakhir, bila ada — dan sebelum itu masih bisa dibatalkan. Tagihan periode terakhir tetap dibayar; sesudahnya tidak ada tagihan baru.<br><br>Sesudah berhenti berlaku, menu Langganan dan Pusat Unduhan tetap bisa dibuka untuk mengunduh data, sedangkan karyawan tidak bisa masuk aplikasi. Akun ditutup penuh 90 hari kemudian. Data tidak dihapus karena berhenti berlangganan, dan Anda bisa berlangganan lagi setelah seluruh tagihan dilunasi.</div></div>
+          <div class="faq-a"><strong>Perusahaan mandiri:</strong> HR dapat mengajukan berhenti dari menu <strong>Langganan (Subscription)</strong> di Cekrek, atau menghubungi kami. <strong>Grup:</strong> hubungi kami — berhenti berlaku untuk seluruh entitas grup. Berhenti berlaku sesudah tanggal tutup periode yang sedang berjalan — atau sesudah kontrak 1 tahun berakhir, bila ada — dan sebelum itu masih bisa dibatalkan. Tagihan periode terakhir tetap dibayar; sesudahnya tidak ada tagihan baru.<br><br>Sesudah berhenti berlaku, menu Langganan dan Pusat Unduhan tetap bisa dibuka untuk mengunduh data, sedangkan karyawan tidak bisa masuk aplikasi. Selama 90 hari itu Anda juga masih bisa berlangganan lagi setelah seluruh tagihan dilunasi.<br><br>Pada hari ke-90 akun ditutup dan <strong>seluruh datanya dihapus permanen</strong>, tidak bisa dikembalikan. Unduh dulu data karyawan, dokumen gaji, dan bukti potong yang wajib disimpan perusahaan.</div></div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Siapa pemilik data? Bisakah datanya diunduh?<span class="faq-chevron">▼</span></button>
           <div class="faq-a">Data karyawan milik perusahaan Anda. Data karyawan, absensi, dan penggajian bisa diunduh dari <strong>Pusat Unduhan</strong> (Excel/PDF/ZIP). Kami tidak menjual data pribadi — rinciannya di <a href="https://cekrek.teknomedis.com/privacy" target="_blank" rel="noopener" style="color:var(--ck-tua);font-weight:600">Kebijakan Privasi Cekrek</a>.</div></div>
       </div>

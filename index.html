@@ -1821,7 +1821,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       <div class="ck-fakta">
         <div><b>24 jam</b><span>membalas pasien, termasuk hari libur</span></div>
         <div><b>&lt; 1 menit</b><span>pasien tak menunggu admin senggang</span></div>
-        <div><b>Rp 75</b><span>biaya AI per balasan, umumnya</span></div>
+        <div><b>Rp 75–90</b><span>biaya AI per balasan, umumnya</span></div>
         <div><b>Mulai <span class="cb-isi" data-cb="mulai">Rp 291.667</span></b><span>langganan per bulan (<span class="cb-isi" data-cb="mulai-paket">paket 12 bulan</span>), belum termasuk Saldo AI</span></div>
       </div>
       <div class="ck-head tengah">
@@ -2009,7 +2009,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <div class="ck-panel">
           <h4>Belum termasuk di harga langganan</h4>
           <table class="ck-tabel">
-            <tr><td>Saldo AI: balasan bot<span class="rumus">contoh 1.000 balasan sebulan = ± Rp 75.000</span></td><td class="angka">umumnya Rp 75 / balasan</td></tr>
+            <tr><td>Saldo AI: balasan bot<span class="rumus">contoh 1.000 balasan sebulan = ± Rp 85.000</span></td><td class="angka">umumnya <span style="white-space:nowrap">Rp 75–90</span> / balasan</td></tr>
             <tr><td>Saldo AI: AI Assistant &amp; Uji Bot<span class="rumus">dipotong tiap dipakai</span></td><td class="angka">sesuai pemakaian</td></tr>
             <tr><td>Nomor resmi Meta<span class="rumus">khusus broadcast, ditambah biaya pesan Meta</span></td><td class="angka"><span class="cb-isi" data-cb="lisensi">Rp 100.000</span> / nomor / bulan</td></tr>
             <tr><td>Instagram &amp; Facebook<span class="rumus">segera hadir</span></td><td class="angka">dibayar terpisah</td></tr>
@@ -2066,7 +2066,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Harga langganan sudah termasuk apa saja?<span class="faq-chevron">▼</span></button>
           <div class="faq-a">Sudah termasuk bot AI di WhatsApp, Chat Pasien, broadcast lewat nomor scan QR, data pasien dan pengingat kontrol, AI Assistant, serta Uji Bot. Belum termasuk Saldo AI, nomor resmi Meta untuk broadcast, serta Instagram dan Facebook yang segera hadir. Semuanya dibayar terpisah dari menu Langganan di dalam aplikasi.</div></div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Berapa biaya AI per bulan?<span class="faq-chevron">▼</span></button>
-          <div class="faq-a">Tergantung jumlah chat. Umumnya Rp 75 per balasan, jadi 1.000 balasan sebulan kira-kira Rp 75.000. Sisa saldo dan pemakaian terlihat di aplikasi, dan saldo tidak hangus. Saat saldo hampir habis, petugas dikabari lewat WhatsApp dan pemilik akun lewat email.</div></div>
+          <div class="faq-a">Tergantung jumlah chat. Umumnya Rp 75 sampai Rp 90 per balasan, jadi 1.000 balasan sebulan kira-kira Rp 85.000. Pesan yang hanya berisi salam atau ucapan terima kasih dijawab otomatis tanpa memotong saldo. Sisa saldo dan pemakaian terlihat di aplikasi, dan saldo tidak hangus. Saat saldo hampir habis, petugas dikabari lewat WhatsApp dan pemilik akun lewat email.</div></div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Apakah ada masa coba gratis?<span class="faq-chevron">▼</span></button>
           <div class="faq-a">Pendaftaran gratis, tetapi bot baru membalas pasien setelah langganan aktif. Ingin melihat cara kerjanya lebih dulu? <a data-wa-link data-wa-text="Halo TeknoMedis, saya ingin melihat demo SiChatBot." href="https://wa.me/6288211213393?text=Halo%20TeknoMedis%2C%20saya%20ingin%20melihat%20demo%20SiChatBot." target="_blank" rel="noopener" style="color:var(--ck-tua);font-weight:600">Hubungi tim kami lewat WhatsApp</a>.</div></div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Bisa tersambung dengan SIMRS kami?<span class="faq-chevron">▼</span></button>
@@ -3219,7 +3219,7 @@ async function loadProductPricing(code) {
     }).join('') + (code === 'care' ? `
       <div style="grid-column:1/-1;background:#fffbeb;border:1px solid #fcd34d;border-radius:16px;padding:16px 18px;font-size:14px;line-height:1.6;color:#78350f">
         <b>Belum termasuk di harga langganan, dibayar terpisah:</b><br>
-        • <b>Saldo AI</b> — dipotong tiap AI dipakai, umumnya Rp 75 per balasan bot.<br>
+        • <b>Saldo AI</b> — dipotong tiap AI dipakai, umumnya Rp 75 sampai Rp 90 per balasan bot.<br>
         • <b>Saldo WA</b> — dipotong tiap pesan broadcast lewat nomor scan QR.<br>
         • <b>Nomor resmi Meta</b> (opsional, khusus broadcast) — lisensi per nomor per bulan, ditambah biaya pesan Meta.
       </div>` : '');

@@ -543,6 +543,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
   .ck-mode,.ck-dua{grid-template-columns:1fr}
   .ck-harga{grid-template-columns:1fr;max-width:440px;margin:0 auto}
   .ck-harga.cb-empat{grid-template-columns:repeat(2,1fr);max-width:620px}
+  .sj-harga-dua{max-width:620px}
   .ck-langkah{grid-template-columns:repeat(2,1fr)}
   .ck-lain{grid-template-columns:repeat(2,1fr)}
 }
@@ -579,6 +580,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 .sj-tema .ck-cta{background:radial-gradient(700px 300px at 50% 0%,rgba(226,181,63,.18),transparent 65%),linear-gradient(160deg,#071d17,#0a3d31)}
 .sj-tema .ck-cta .ck-kecil a{color:#a7f3d0}
 #page-sijaspel .faq-q:hover,#page-sijaspel .faq-item.open .faq-q{color:var(--ck-tua)}
+#page-sijaspel .ck-subnav button{padding:7px 9px}
 #page-sijaspel .ck-subnav button:hover{background:var(--ck-krem);color:var(--ck-tua)}
 .sj-tema .ck-subnav a.cb-sub-cta:hover{background:#6ee7b7}
 .sj-logo img{background:#fff}
@@ -617,6 +619,16 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 .sj-dua{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 #sj_bpjs{display:flex;flex-direction:column;gap:12px}
 #page-sijaspel [hidden]{display:none!important}
+/* SiJaspel: Harga */
+.ck-harga.sj-harga{max-width:860px;margin:0 auto}
+@media(min-width:641px){.ck-harga.sj-harga{grid-template-columns:1fr 1fr}}
+.sj-setahun{display:flex;flex-direction:column;gap:2px;margin-bottom:16px;padding:11px 14px;border-radius:10px;background:var(--ck-krem);font-size:12.5px;color:var(--ck-tua)}
+.sj-setahun b{font-size:15px;color:var(--ck-tinta)}
+.sj-harga-dua{max-width:860px;margin:18px auto 0}
+.sj-harga-teks{font-size:13px;line-height:1.65;color:var(--text2);margin-bottom:8px}
+.sj-utuh{white-space:nowrap}
+.ck-btns.sj-harga-tombol{justify-content:center;margin-top:24px}
+.sj-cust-pita p a{font-weight:700;color:#fff;text-decoration:underline;white-space:nowrap}
 /* SiJaspel — bagian Sesuai Kebutuhan (custom) */
 .sj-custom{background:radial-gradient(700px 360px at 90% 0%,rgba(226,181,63,.16),transparent 60%),linear-gradient(160deg,#071d17 0%,#0a3d31 60%,#0b6b53 100%);color:#fff}
 .sj-custom .ck-tag{background:rgba(60,207,152,.16);color:#86efc4}
@@ -903,7 +915,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         </div>
         <div class="pc-footer">
           <span class="pc-cta" style="color:#0B6B53">Lihat Detail →</span>
-          <span style="font-size:12px;color:var(--text3)">Penawaran per rumah sakit</span>
+          <span style="font-size:12px;color:var(--text3)">Mulai <span class="cb-isi" data-sj="klinik_1">Rp 500.000</span>/bulan</span>
         </div>
       </div>
 
@@ -919,10 +931,10 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <div class="cb-logo sj-logo"><img src="/assets/sijaspel/logo-192.png" alt="" width="48" height="48"><div><b>SiJaspel</b><span>by TeknoMedis · Sistem Informasi Jasa Pelayanan</span></div></div>
         <span class="ck-baru">Produk baru</span>
         <h3>Klaim BPJS belum cair, jasa medis sudah telanjur dibayar?</h3>
-        <p>SiJaspel menghitung jasa pelayanan dari data SIMRS dan nilai klaim INA-CBG per SEP. Klaim yang lebih kecil dari tarif ikut menyesuaikan, jasa ditahan selama nilai klaimnya belum masuk, PPh 21 terpotong otomatis, dan setiap tenaga bisa memeriksa rincian jasanya sendiri, tanpa nama pasien dan No RM. <strong>Tidak harus memakai metode kami:</strong> cara pembagian jasa yang sudah berjalan di tempat Anda kami buatkan di SiJaspel.</p>
+        <p>SiJaspel menghitung jasa pelayanan dari data SIMRS dan nilai klaim INA-CBG per SEP. Klaim yang lebih kecil dari tarif ikut menyesuaikan, jasa ditahan selama nilai klaimnya belum masuk, PPh 21 terpotong otomatis, dan setiap tenaga bisa memeriksa rincian jasanya sendiri, tanpa nama pasien dan No RM. <strong>Tidak harus memakai metode kami:</strong> cara pembagian jasa yang sudah berjalan di tempat Anda kami buatkan di SiJaspel. Klinik <span class="cb-isi" data-sj="klinik_1">Rp 500.000</span>, rumah sakit <span class="cb-isi" data-sj="rs_1">Rp 1.000.000</span> per bulan.</p>
         <div class="ck-btns">
           <button class="ck-btn ck-btn-utama" onclick="showProductPage('sijaspel')">Lihat SiJaspel →</button>
-          <button class="ck-btn ck-btn-garis" onclick="showProductPage('sijaspel');setTimeout(()=>ckKe('sj-hitung'),450)">Hitung kebocoran</button>
+          <button class="ck-btn ck-btn-garis" onclick="ckBuka('sijaspel','sj-hitung')">Hitung kebocoran</button>
         </div>
       </div>
       <div class="ck-teaser-visual">
@@ -1164,7 +1176,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
     </div>
 
     <div class="info-box info-ck" style="margin-top:12px">
-      🟠 <strong>Khusus Cekrek:</strong> di Hub Anda bisa melihat harga dan meminta demo. Akunnya dibuatkan tim TeknoMedis sesudah demo, lalu masa coba gratis dimulai. <button type="button" onclick="showProductPage('cekrek');setTimeout(()=>ckKe('ck-mulai'),250)">Lihat cara mulai Cekrek →</button>
+      <strong>Khusus Cekrek dan SiJaspel:</strong> di Hub Anda bisa melihat harga dan meminta demo. Akunnya dibuatkan tim TeknoMedis sesudah demo. Untuk Cekrek, masa coba gratis dimulai sejak akunnya dibuat. <button type="button" onclick="ckBuka('cekrek','ck-mulai')">Cara mulai Cekrek →</button> <button type="button" style="margin-left:10px" onclick="ckBuka('sijaspel','sj-harga')">Harga SiJaspel →</button>
     </div>
 
     <div class="info-box" style="margin-top:12px;display:flex;align-items:center;gap:12px;flex-wrap:wrap">
@@ -2123,12 +2135,13 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
   <div class="ck-subnav" role="navigation" aria-label="Isi halaman SiJaspel">
     <div class="ck-subnav-inner">
       <button onclick="ckKe('sj-bocor')">Kebocoran</button>
-      <button onclick="ckKe('sj-hitung')">Coba Hitung</button>
+      <button onclick="ckKe('sj-hitung')">Hitung</button>
       <button onclick="ckKe('sj-alur')">Cara Kerja</button>
       <button onclick="ckKe('sj-fitur')">Fitur</button>
       <button onclick="ckKe('sj-custom')">Sesuai Kebutuhan</button>
-      <button onclick="ckKe('sj-aman')">Keamanan Data</button>
+      <button onclick="ckKe('sj-aman')">Keamanan</button>
       <button onclick="ckKe('sj-peran')">Untuk Siapa</button>
+      <button onclick="ckKe('sj-harga')">Harga</button>
       <button onclick="ckKe('sj-mulai')">Cara Mulai</button>
       <button onclick="ckKe('sj-faq')">FAQ</button>
       <a class="cb-sub-cta" data-wa-link data-wa-text="Halo TeknoMedis, saya ingin melihat demo SiJaspel (Sistem Informasi Jasa Pelayanan) untuk rumah sakit kami." href="https://wa.me/6288211213393?text=Halo%20TeknoMedis%2C%20saya%20ingin%20melihat%20demo%20SiJaspel%20(Sistem%20Informasi%20Jasa%20Pelayanan)%20untuk%20rumah%20sakit%20kami." target="_blank" rel="noopener">Minta Demo</a>
@@ -2383,7 +2396,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         </div>
       </div>
       <div class="sj-cust-pita">
-        <p><b>Ceritakan cara Anda membagi jasa hari ini</b>, dari file Excel, SK direksi, atau kebiasaan yang sudah berjalan. Kami pelajari dulu, lalu kami buatkan seperti itu di SiJaspel.</p>
+        <p><b>Ceritakan cara Anda membagi jasa hari ini</b>, dari file Excel, SK direksi, atau kebiasaan yang sudah berjalan. Kami pelajari dulu, lalu kami buatkan seperti itu di SiJaspel. Sesudah berjalan, laporan atau format lain bisa diminta lewat <a href="#sijaspel" onclick="ckKe('sj-harga');return false;">add-on gratis</a>.</p>
         <a class="ck-btn ck-btn-utama" data-wa-link data-wa-text="Halo TeknoMedis, saya ingin mendiskusikan kebutuhan jasa pelayanan rumah sakit/klinik kami di SiJaspel." href="https://wa.me/6288211213393?text=Halo%20TeknoMedis,%20saya%20ingin%20mendiskusikan%20kebutuhan%20jasa%20pelayanan%20rumah%20sakit/klinik%20kami%20di%20SiJaspel." target="_blank" rel="noopener">Diskusikan Kebutuhan Anda</a>
       </div>
     </div>
@@ -2429,13 +2442,65 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
     </div>
   </section>
 
+  <!-- HARGA: keputusan owner 29 Des 2026. Klinik Rp500.000, rumah sakit Rp1.000.000 per bulan, setahun dibayar 10 bulan, add-on gratis.
+       Angka berlabel data-sj dimuat dari Panel (SiJaspel, Katalog); yang tertulis di sini cadangannya.
+       Jatah add-on juga tertulis di Syarat 4.4, kartu Hub, halaman daftar SiCaseMix, dan pengetahuan CS SiJaspel: ubah satu, ubah semuanya. -->
+  <section id="sj-harga">
+    <div class="container">
+      <div class="ck-head tengah">
+        <div class="ck-tag">Harga</div>
+        <h2 class="ck-judul">Satu harga, semua menu termasuk</h2>
+        <p class="ck-desk">Harganya per rumah sakit atau klinik, tidak dihitung per dokter atau per tenaga.</p>
+      </div>
+      <div class="ck-harga sj-harga">
+        <div class="ck-harga-kartu">
+          <div class="ck-harga-nama">Klinik</div>
+          <div class="ck-harga-angka"><span class="cb-isi" data-sj="klinik_1">Rp 500.000</span></div>
+          <div class="ck-harga-satuan">per bulan</div>
+          <div class="sj-setahun"><b><span class="cb-isi" data-sj="klinik_12">Rp 5.000.000</span> per tahun</b><span data-sj-hemat="klinik">Hemat <span class="cb-isi" data-sj="klinik_hemat">Rp 1.000.000</span> dibanding bulanan</span></div>
+          <ul class="ck-poin kecil"><li>Semua menu termasuk</li><li>Paket setahun: <b>2 <span class="sj-utuh">add-on</span> gratis</b> per tahun</li></ul>
+        </div>
+        <div class="ck-harga-kartu">
+          <div class="ck-harga-nama">Rumah sakit</div>
+          <div class="ck-harga-angka"><span class="cb-isi" data-sj="rs_1">Rp 1.000.000</span></div>
+          <div class="ck-harga-satuan">per bulan</div>
+          <div class="sj-setahun"><b><span class="cb-isi" data-sj="rs_12">Rp 10.000.000</span> per tahun</b><span data-sj-hemat="rs">Hemat <span class="cb-isi" data-sj="rs_hemat">Rp 2.000.000</span> dibanding bulanan</span></div>
+          <ul class="ck-poin kecil"><li>Semua menu termasuk</li><li>Paket setahun: <b>3 <span class="sj-utuh">add-on</span> gratis</b> per tahun</li></ul>
+        </div>
+      </div>
+      <div class="ck-dua sj-harga-dua">
+        <div class="ck-panel">
+          <h4><span class="sj-utuh">Add-on</span> gratis: kami buatkan yang belum ada</h4>
+          <p class="sj-harga-teks">Perlu laporan, format cetak, kolom, atau saringan yang belum ada di SiJaspel? Tulis kebutuhannya. Satu permintaan dihitung satu <span class="sj-utuh">add-on</span>.</p>
+          <table class="ck-tabel">
+            <tr><td>Rumah sakit, paket setahun</td><td class="angka">3 per tahun</td></tr>
+            <tr><td>Klinik, paket setahun</td><td class="angka">2 per tahun</td></tr>
+            <tr><td>Paket bulanan<span class="rumus">sesudah berlangganan 3 bulan</span></td><td class="angka">1 per tahun</td></tr>
+          </table>
+        </div>
+        <div class="ck-panel">
+          <h4>Yang perlu diketahui</h4>
+          <ul class="ck-poin kecil">
+            <li>Cara pembagian jasa Anda disiapkan di awal dan <b>tidak memotong jatah <span class="sj-utuh">add-on</span></b>. Kalau pekerjaannya besar, biayanya dibicarakan dulu.</li>
+            <li><span class="sj-utuh">Add-on</span> diminta lewat WhatsApp. Kami tinjau dulu, lalu kami kabari bisa atau tidaknya dan perkiraan selesainya. Yang tidak bisa dibuat tidak memotong jatah.</li>
+            <li>Sambungan ke sistem lain dan menu besar yang baru dikerjakan lewat penawaran.</li>
+            <li>Akun dibuatkan tim kami sesudah demo. Demonya gratis.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="ck-btns sj-harga-tombol">
+        <a class="ck-btn ck-btn-utama" data-wa-link data-wa-text="Halo TeknoMedis, saya ingin berlangganan SiJaspel dan melihat demonya dulu." href="https://wa.me/6288211213393?text=Halo%20TeknoMedis%2C%20saya%20ingin%20berlangganan%20SiJaspel%20dan%20melihat%20demonya%20dulu." target="_blank" rel="noopener">Minta Demo</a>
+      </div>
+    </div>
+  </section>
+
   <!-- CARA MULAI -->
-  <section id="sj-mulai">
+  <section id="sj-mulai" style="background:var(--bg2)">
     <div class="container">
       <div class="ck-head tengah">
         <div class="ck-tag">Cara mulai</div>
         <h2 class="ck-judul">Empat langkah sampai jasa terhitung otomatis</h2>
-        <p class="ck-desk">Tanpa server di rumah sakit. Tim kami menemani dari demo sampai periode pertama dikunci.</p>
+        <p class="ck-desk">Tanpa server di rumah sakit. Akun dibuatkan tim kami sesudah demo, lalu kami temani sampai periode pertama dikunci.</p>
       </div>
       <div class="ck-langkah">
         <div><h4>Demo &amp; bedah aturan jasa</h4><p>Kami pelajari cara hitung yang sekarang Anda pakai, lalu menyiapkannya di SiJaspel. Kalau belum ada pilihannya, kami buatkan.</p></div>
@@ -2447,7 +2512,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
   </section>
 
   <!-- FAQ -->
-  <section id="sj-faq" style="background:var(--bg2)">
+  <section id="sj-faq">
     <div class="container">
       <div class="ck-head tengah">
         <div class="ck-tag">Tanya jawab</div>
@@ -2473,7 +2538,9 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Perlu server atau instalasi di rumah sakit?<span class="faq-chevron">▼</span></button>
           <div class="faq-a">Tidak. SiJaspel berjalan di cloud dan dibuka dari browser — komputer maupun HP. Rumah sakit cukup menyambungkan SIMRS lewat API, atau mengunggah file Excel atau CSV.</div></div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Berapa biayanya?<span class="faq-chevron">▼</span></button>
-          <div class="faq-a">Disesuaikan dengan ukuran rumah sakit dan kebutuhan model perhitungannya. <a data-wa-link data-wa-text="Halo TeknoMedis, saya ingin penawaran dan demo SiJaspel untuk rumah sakit kami." href="https://wa.me/6288211213393?text=Halo%20TeknoMedis%2C%20saya%20ingin%20penawaran%20dan%20demo%20SiJaspel%20untuk%20rumah%20sakit%20kami." target="_blank" rel="noopener" style="color:var(--ck-tua);font-weight:600">Hubungi tim kami lewat WhatsApp</a> untuk penawaran dan demo.</div></div>
+          <div class="faq-a">Klinik <span class="cb-isi" data-sj="klinik_1">Rp 500.000</span> per bulan atau <span class="cb-isi" data-sj="klinik_12">Rp 5.000.000</span> per tahun. Rumah sakit <span class="cb-isi" data-sj="rs_1">Rp 1.000.000</span> per bulan atau <span class="cb-isi" data-sj="rs_12">Rp 10.000.000</span> per tahun. Semua menu termasuk, dan harganya tidak dihitung per dokter atau per tenaga.<br><br>Punya beberapa rumah sakit atau klinik dalam satu grup? <a data-wa-link data-wa-text="Halo TeknoMedis, kami grup dengan beberapa rumah sakit/klinik dan ingin memakai SiJaspel." href="https://wa.me/6288211213393?text=Halo%20TeknoMedis%2C%20kami%20grup%20dengan%20beberapa%20rumah%20sakit%2Fklinik%20dan%20ingin%20memakai%20SiJaspel." target="_blank" rel="noopener" style="color:var(--ck-tua);font-weight:600">Bicarakan dengan tim kami</a>.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Apa itu add-on gratis?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Fitur tambahan yang belum ada di SiJaspel dan kami buatkan atas permintaan Anda: satu laporan, format cetak, kolom, atau saringan dihitung satu <span class="sj-utuh">add-on</span>. Dengan paket setahun, rumah sakit mendapat 3 dan klinik 2 <span class="sj-utuh">add-on</span> per tahun. Dengan paket bulanan, 1 <span class="sj-utuh">add-on</span> per tahun sesudah berlangganan 3 bulan. Jatah yang tidak dipakai tidak berpindah ke tahun berikutnya.<br><br>Permintaannya dikirim lewat WhatsApp, tanpa data pasien. Kami tinjau dulu, lalu kami kabari bisa atau tidaknya dan perkiraan selesainya.</div></div>
       </div>
     </div>
   </section>
@@ -2511,11 +2578,11 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       <p>Dalam dokumen ini, istilah-istilah berikut memiliki arti sebagaimana didefinisikan:</p>
       <ul>
         <li><strong>"TeknoMedis"</strong> merujuk pada PT Tekno Medis Solusi Digital, penyedia layanan perangkat lunak manajemen fasilitas kesehatan.</li>
-        <li><strong>"Layanan"</strong> merujuk pada seluruh produk perangkat lunak yang disediakan TeknoMedis, termasuk namun tidak terbatas pada TeknoMedis Care, SiChatBot, Cekrek, dan SiJaspel.</li>
+        <li><strong>"Layanan"</strong> merujuk pada seluruh produk perangkat lunak yang disediakan TeknoMedis, termasuk namun tidak terbatas pada TeknoMedis Care, SiChatBot, Cekrek, SiJaspel, dan SiCaseMix.</li>
         <li><strong>"Pengguna"</strong> adalah rumah sakit, klinik, atau entitas fasilitas kesehatan yang mendaftarkan diri dan menggunakan Layanan.</li>
         <li><strong>"Akun"</strong> adalah akses unik yang diberikan kepada Pengguna setelah pendaftaran dan pembayaran berhasil diproses.</li>
         <li><strong>"Data Pengguna"</strong> adalah seluruh informasi yang dimasukkan, diunggah, atau diproses oleh Pengguna melalui Layanan.</li>
-        <li><strong>"Hub TeknoMedis"</strong> adalah situs hub.teknomedis.com, tempat memilih dan membeli paket TeknoMedis Care dan SiChatBot. Perpanjangan dan penggantian paket dilakukan dari dalam aplikasi masing-masing.</li>
+        <li><strong>"Hub TeknoMedis"</strong> adalah situs hub.teknomedis.com, tempat memilih dan membeli paket TeknoMedis Care dan SiChatBot, mendaftar SiCaseMix, serta meminta demo Cekrek dan SiJaspel. Perpanjangan dan penggantian paket dilakukan dari dalam aplikasi masing-masing.</li>
       </ul>
 
       <h2>2. Penerimaan Syarat</h2>
@@ -2525,7 +2592,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 
       <h2>3. Akun &amp; Akses Layanan</h2>
       <h3>3.1 Pendaftaran</h3>
-      <p>Untuk menggunakan Layanan, Pengguna wajib mendaftar melalui Hub TeknoMedis, atau melalui tim TeknoMedis untuk Layanan yang tidak dijual di Hub (Cekrek dan SiJaspel), dengan data yang akurat, lengkap, dan terkini. Pengguna bertanggung jawab penuh atas keabsahan data pendaftaran yang disampaikan.</p>
+      <p>Untuk menggunakan Layanan, Pengguna wajib mendaftar melalui Hub TeknoMedis, atau melalui tim TeknoMedis untuk Layanan yang akunnya kami buatkan sesudah demo (Cekrek dan SiJaspel), dengan data yang akurat, lengkap, dan terkini. Pengguna bertanggung jawab penuh atas keabsahan data pendaftaran yang disampaikan.</p>
       <h3>3.2 Keamanan Akun</h3>
       <p>Pengguna wajib menjaga kerahasiaan kredensial akun (nama pengguna dan kata sandi). Segala aktivitas yang terjadi melalui akun Pengguna — baik yang diketahui maupun tidak diketahui — menjadi tanggung jawab Pengguna sepenuhnya. Harap segera laporkan akses tidak sah ke tim kami.</p>
       <h3>3.3 Akses Multi-Pengguna</h3>
@@ -2534,15 +2601,25 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       <h2>4. Paket Layanan &amp; Pembayaran</h2>
       <h3>4.1 Jenis Layanan</h3>
       <ul>
-        <li><strong>Produk SaaS (Berlangganan):</strong> Dibayar per bulan atau per tahun. Akses berlanjut selama langganan aktif. Contoh: TeknoMedis Care, SiChatBot, Cekrek.</li>
+        <li><strong>Produk SaaS (Berlangganan):</strong> Dibayar per bulan atau per tahun. Akses berlanjut selama langganan aktif. Contoh: TeknoMedis Care, SiChatBot, Cekrek, SiJaspel, SiCaseMix.</li>
         <li><strong>Produk On-Premise (Berlangganan):</strong> Diinstal di infrastruktur Pengguna sendiri, dengan pembayaran berlangganan sesuai paket yang dipilih (bulanan, tahunan, atau paket lain yang tersedia).</li>
       </ul>
       <h3>4.2 Pembayaran</h3>
       <p>Pembayaran TeknoMedis Care dan SiChatBot dilakukan di Hub TeknoMedis atau di menu langganan dalam aplikasi, melalui pembayaran online (Virtual Account bank, e-wallet, atau minimarket) atau transfer BCA ke rekening PT Tekno Medis Solusi Digital. Layanan aktif setelah pembayaran berhasil dikonfirmasi.</p>
       <p>Langganan TeknoMedis Care dan SiChatBot dibayar di muka dan <strong>tidak diperpanjang otomatis</strong>. Bila diperpanjang atau diganti paketnya sebelum berakhir, masa yang baru ditambahkan sesudah sisa masa yang masih berjalan.</p>
+      <p>Harga SiJaspel dan SiCaseMix dibedakan menurut jenis fasilitas, yaitu klinik atau rumah sakit, dan dibayar di muka per bulan atau per tahun. Tagihan SiJaspel dikirim tim kami sesudah demo. SiCaseMix dibayar di halaman daftarnya, dan perpanjangannya di menu langganan dalam aplikasi.</p>
       <p>TeknoMedis berhak menangguhkan akses apabila pembayaran tidak diterima pada tanggal jatuh tempo.</p>
       <h3>4.3 Perubahan Harga</h3>
       <p>TeknoMedis dapat mengubah harga Layanan dengan pemberitahuan minimal <strong>30 hari</strong> sebelum perubahan berlaku, melalui email terdaftar dan/atau notifikasi di platform. Harga lama tetap berlaku hingga akhir periode berlangganan yang sedang berjalan.</p>
+      <h3>4.4 Add-on Gratis SiJaspel dan SiCaseMix</h3>
+      <p>Pelanggan SiJaspel dan SiCaseMix dapat meminta <strong>add-on</strong>, yaitu fitur tambahan yang belum tersedia, tanpa biaya tambahan. Satu laporan, format cetak, kolom, atau saringan dihitung satu add-on.</p>
+      <ul>
+        <li><strong>Paket 1 tahun:</strong> rumah sakit 3 add-on dan klinik 2 add-on per tahun.</li>
+        <li><strong>Paket 1 bulan:</strong> 1 add-on per tahun, sesudah berlangganan 3 bulan.</li>
+        <li>Permintaan disampaikan lewat WhatsApp resmi TeknoMedis tanpa data pasien, dan kami tinjau dulu. Kami mengabari dapat atau tidaknya dikerjakan beserta perkiraan selesainya. Permintaan yang tidak dapat dikerjakan tidak memotong jatah.</li>
+        <li>Jatah yang tidak dipakai tidak berpindah ke tahun berikutnya.</li>
+        <li>Sambungan ke sistem lain dan menu besar yang baru dikerjakan lewat penawaran terpisah. Penyesuaian cara hitung jasa di SiJaspel pada awal pemakaian tidak memotong jatah.</li>
+      </ul>
 
       <h2>5. Kewajiban Pengguna</h2>
       <h3>5.1 Penggunaan yang Diizinkan</h3>
@@ -2693,8 +2770,8 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
     <div class="legal-body">
       <p style="margin-bottom:24px;color:#64748b">Tidak menemukan jawaban yang Anda cari? Hubungi kami via <a href="https://wa.me/6288211213393" target="_blank" style="color:var(--primary);font-weight:600">WhatsApp</a> — kami siap membantu.</p>
 
-      <div class="legal-box info" style="margin-top:0;margin-bottom:24px">Pertanyaan khusus <strong>Cekrek</strong> (absensi, SDM &amp; penggajian) — masa coba, harga, iPhone, tagihan, berhenti berlangganan — dijawab di <a href="#cekrek" onclick="showProductPage('cekrek');setTimeout(()=>ckKe('ck-faq'),250);return false;">halaman Cekrek</a>.</div>
-      <div class="legal-box info" style="margin-top:0;margin-bottom:24px">Pertanyaan khusus <strong>SiChatBot</strong> (CS AI WhatsApp) — biaya AI, nomor WhatsApp, keselamatan pasien, SIMRS, berhenti berlangganan — dijawab di <a href="#chatbot" onclick="showProductPage('chatbot');setTimeout(()=>ckKe('cb-faq'),250);return false;">halaman SiChatBot</a>.</div>
+      <div class="legal-box info" style="margin-top:0;margin-bottom:24px">Pertanyaan khusus <strong>Cekrek</strong> (absensi, SDM &amp; penggajian) — masa coba, harga, iPhone, tagihan, berhenti berlangganan — dijawab di <a href="#cekrek" onclick="ckBuka('cekrek','ck-faq');return false;">halaman Cekrek</a>.</div>
+      <div class="legal-box info" style="margin-top:0;margin-bottom:24px">Pertanyaan khusus <strong>SiChatBot</strong> (CS AI WhatsApp) — biaya AI, nomor WhatsApp, keselamatan pasien, SIMRS, berhenti berlangganan — dijawab di <a href="#chatbot" onclick="ckBuka('chatbot','cb-faq');return false;">halaman SiChatBot</a>.</div>
 
       <div class="faq-cat">🏥 Umum</div>
 
@@ -2710,7 +2787,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)">Apakah tersedia demo atau uji coba gratis?<span class="faq-chevron">▼</span></button>
-        <div class="faq-a">Ya, dan kami sebutkan bedanya supaya jelas:<br><br><strong>Cekrek</strong> — ada masa coba gratis: minimal 7 hari sejak akun dibuat, lalu berlanjut sampai tanggal tutup periode gaji. Akun dibuatkan tim kami setelah konsultasi atau demo.<br><strong>TeknoMedis Care dan SiChatBot</strong> — langsung berlangganan, tanpa masa uji coba. Sebagai gantinya kami sediakan <strong>sesi demo langsung</strong> bersama tim, memakai contoh alur klinik Anda sendiri.<br><strong>SiJaspel</strong> — demo bersama tim, lalu penawaran sesuai cara hitung jasa Anda.<br><br>Hubungi kami via WhatsApp untuk menjadwalkan demo.</div>
+        <div class="faq-a">Ya, dan kami sebutkan bedanya supaya jelas:<br><br><strong>Cekrek</strong> — ada masa coba gratis: minimal 7 hari sejak akun dibuat, lalu berlanjut sampai tanggal tutup periode gaji. Akun dibuatkan tim kami setelah konsultasi atau demo.<br><strong>TeknoMedis Care dan SiChatBot</strong> — langsung berlangganan, tanpa masa uji coba. Sebagai gantinya kami sediakan <strong>sesi demo langsung</strong> bersama tim, memakai contoh alur klinik Anda sendiri.<br><strong>SiJaspel</strong> — demo gratis bersama tim memakai data contoh. Kalau cocok, akunnya kami buatkan.<br><br>Hubungi kami via WhatsApp untuk menjadwalkan demo.</div>
       </div>
 
       <div class="faq-item">
@@ -2727,12 +2804,12 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)">Bagaimana cara membeli produk TeknoMedis?<span class="faq-chevron">▼</span></button>
-        <div class="faq-a">Berlangganan dilakukan melalui <strong>Hub TeknoMedis</strong> di hub.teknomedis.com:<br><br>1. Buka hub.teknomedis.com, lalu pilih produk dan paketnya.<br>2. Isi nama fasilitas, email, dan nomor HP. Akun Anda dibuat otomatis.<br>3. Bayar dengan metode yang tersedia.<br>4. Akses aktif begitu pembayaran kami terima — User ID dan password dikirim ke email Anda.<br><br>Perpanjang atau naik paket selanjutnya cukup dari dalam aplikasi.<br><br><strong>Khusus Cekrek:</strong> tidak melalui Hub. Hubungi kami untuk konsultasi &amp; demo; akun dibuatkan tim TeknoMedis, dan tagihan dibayar dari menu Langganan (Subscription) di dalam Cekrek.<br><br><strong>Khusus SiJaspel:</strong> juga tidak melalui Hub. Mulainya dari demo dan penawaran bersama tim kami.</div>
+        <div class="faq-a">Berlangganan dilakukan melalui <strong>Hub TeknoMedis</strong> di hub.teknomedis.com:<br><br>1. Buka hub.teknomedis.com, lalu pilih produk dan paketnya.<br>2. Isi nama fasilitas, email, dan nomor HP. Akun Anda dibuat otomatis.<br>3. Bayar dengan metode yang tersedia.<br>4. Akses aktif begitu pembayaran kami terima — User ID dan password dikirim ke email Anda.<br><br>Perpanjang atau naik paket selanjutnya cukup dari dalam aplikasi.<br><br><strong>Khusus Cekrek:</strong> tidak melalui Hub. Hubungi kami untuk konsultasi &amp; demo; akun dibuatkan tim TeknoMedis, dan tagihan dibayar dari menu Langganan (Subscription) di dalam Cekrek.<br><br><strong>Khusus SiJaspel:</strong> mulainya dari demo. Kalau cocok, akun dan tagihannya dibuatkan tim kami. Harganya ada di <a href="#sijaspel" onclick="ckBuka('sijaspel','sj-harga');return false;">halaman SiJaspel</a>.</div>
       </div>
 
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)">Metode pembayaran apa yang diterima?<span class="faq-chevron">▼</span></button>
-        <div class="faq-a">Untuk TeknoMedis Care dan SiChatBot ada dua pilihan:<br>• <strong>Pembayaran online</strong> lewat Xendit: Virtual Account bank, e-wallet, atau minimarket. Lunasnya otomatis. Biaya layanannya, kalau ada, ditampilkan sebelum Anda membayar.<br>• <strong>Transfer BCA</strong> ke rekening PT Tekno Medis Solusi Digital, memakai kode unik 3 angka. Tim kami mengeceknya dulu sebelum akses aktif.<br><br>Tagihan <strong>Cekrek</strong> dibayar lewat transfer BCA dari menu Langganan (Subscription) di dalam Cekrek.<br><br>Bukti pembayaran dikirim ke email Anda setelah pembayaran kami terima.</div>
+        <div class="faq-a">Untuk TeknoMedis Care dan SiChatBot ada dua pilihan:<br>• <strong>Pembayaran online</strong> lewat Xendit: Virtual Account bank, e-wallet, atau minimarket. Lunasnya otomatis. Biaya layanannya, kalau ada, ditampilkan sebelum Anda membayar.<br>• <strong>Transfer BCA</strong> ke rekening PT Tekno Medis Solusi Digital, memakai kode unik 3 angka. Tim kami mengeceknya dulu sebelum akses aktif.<br><br>Tagihan <strong>Cekrek</strong> dibayar lewat transfer BCA dari menu Langganan (Subscription) di dalam Cekrek. Tagihan <strong>SiJaspel</strong> dikirim tim kami.<br><br>Bukti pembayaran dikirim ke email Anda setelah pembayaran kami terima.</div>
       </div>
 
       <div class="faq-item">
@@ -2776,7 +2853,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)">Apa yang terjadi jika langganan kedaluwarsa?<span class="faq-chevron">▼</span></button>
-        <div class="faq-a">Jika langganan tidak diperpanjang setelah masa aktif berakhir, akses ke Layanan akan dinonaktifkan sementara. Data Anda <strong>tidak akan dihapus</strong> selama 30 hari setelah kedaluwarsa — Anda masih bisa memperpanjang dan langsung mengakses kembali tanpa kehilangan data. Setelah 30 hari tanpa perpanjangan, data mungkin dihapus permanen sesuai kebijakan retensi kami.<br><br><strong>Cekrek</strong> memakai ketentuan sendiri untuk keterlambatan pembayaran dan berhenti berlangganan — lihat <a href="#cekrek" onclick="showProductPage('cekrek');setTimeout(()=>ckKe('ck-faq'),250);return false;">FAQ di halaman Cekrek</a>.</div>
+        <div class="faq-a">Jika langganan tidak diperpanjang setelah masa aktif berakhir, akses ke Layanan akan dinonaktifkan sementara. Data Anda <strong>tidak akan dihapus</strong> selama 30 hari setelah kedaluwarsa — Anda masih bisa memperpanjang dan langsung mengakses kembali tanpa kehilangan data. Setelah 30 hari tanpa perpanjangan, data mungkin dihapus permanen sesuai kebijakan retensi kami.<br><br><strong>Cekrek</strong> memakai ketentuan sendiri untuk keterlambatan pembayaran dan berhenti berlangganan — lihat <a href="#cekrek" onclick="ckBuka('cekrek','ck-faq');return false;">FAQ di halaman Cekrek</a>.</div>
       </div>
 
       <div class="faq-item">
@@ -2983,6 +3060,12 @@ function _ckAlamat(page) {
 function ckKe(id) {
   const el = document.getElementById(id);
   if (el) el.scrollIntoView({behavior:'smooth', block:'start'});
+}
+// Buka halaman produk lalu langsung ke satu bagiannya. Tanpa gulir halus: gambar di atasnya baru dimuat, jadi letaknya dibetulkan sekali lagi.
+function ckBuka(produk, id) {
+  showProductPage(produk);
+  const ke = () => { const el = document.getElementById(id); if (el) el.scrollIntoView({behavior:'instant', block:'start'}); };
+  setTimeout(ke, 60); setTimeout(ke, 600);
 }
 function ckKeFormulir(produk = 'cekrek') {
   showPage('home');
@@ -3345,7 +3428,22 @@ window.addEventListener('hashchange', () => {
   if (HALAMAN_BERALAMAT.includes(h)) showPage(h);
 });
 // Harga "mulai Rp…" di sorotan beranda ikut angka langsung dari SiChatBot.
-document.addEventListener('DOMContentLoaded', () => cbMuatHarga());
+document.addEventListener('DOMContentLoaded', () => { cbMuatHarga(); sjMuatHarga(); });
+// Harga SiJaspel ikut Panel (SiJaspel, Katalog). Kalau tidak terbaca, angka yang tertulis di halaman tetap tampil.
+function sjMuatHarga() {
+  const rp = (n) => 'Rp ' + Math.round(n).toLocaleString('id-ID');
+  fetch('/api/pricing/sijaspel', { cache: 'no-store' }).then((r) => r.json()).then((d) => {
+    const paket = Object.values(d.sijaspel || {}), isi = {};
+    for (const u of ['klinik', 'rs']) {
+      const b = paket.find((p) => p.untuk === u && p.days === 30), t = paket.find((p) => p.untuk === u && p.days >= 360);
+      if (!b || !t || !(b.price > 0) || !(t.price > 0)) continue;
+      const hemat = b.price * 12 - t.price;
+      isi[u + '_1'] = rp(b.price); isi[u + '_12'] = rp(t.price); isi[u + '_hemat'] = rp(hemat);
+      document.querySelectorAll(`[data-sj-hemat="${u}"]`).forEach((el) => { el.hidden = hemat <= 0; });
+    }
+    document.querySelectorAll('[data-sj]').forEach((el) => { if (isi[el.dataset.sj]) el.textContent = isi[el.dataset.sj]; });
+  }).catch(() => {});
+}
 // Hub now web-based (hub.teknomedis.com) — no auto-fill download link needed
 
 // === LEAD CAPTURE FORM ===

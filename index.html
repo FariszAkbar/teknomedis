@@ -54,9 +54,14 @@ nav.scrolled{box-shadow:0 2px 20px rgba(0,0,0,0.06)}
 .nav-links a:hover,.nav-links button:hover{color:var(--primary);background:var(--primary-light)}
 .nav-cta{background:var(--primary)!important;color:#fff!important;padding:0 18px!important;border-radius:8px!important;font-weight:700!important}
 .nav-cta:hover{background:var(--primary-dark)!important}
-.nav-chat{display:inline-flex;align-items:center;gap:8px;flex-shrink:0;height:40px;padding:0 18px;margin-left:14px;border-radius:9px;background:#0e7490;color:#fff;font-size:14px;font-weight:700;transition:background .2s}
-.nav-chat:hover{background:#155e75;color:#fff}
-.nav-chat svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+/* Tombol chat: diam di kanan bawah layar, ikut terus saat halaman digulir */
+.chat-apung{position:fixed;z-index:1050;right:22px;bottom:22px;display:flex;align-items:center;height:52px;padding:0 22px 0 70px;border-radius:26px;background:#0e7490;color:#fff;font-size:16px;font-weight:700;box-shadow:0 8px 24px rgba(12,26,42,.28);transition:background .2s}
+.chat-apung:hover{background:#155e75;color:#fff}
+.chat-apung:focus-visible{outline:3px solid #0c1a2a;outline-offset:3px}
+.chat-apung img{position:absolute;left:-4px;bottom:-4px;width:64px;height:64px;border-radius:50%;border:3px solid #fff;box-shadow:0 2px 8px rgba(12,26,42,.22)}
+.tmc-kunci .chat-apung{visibility:hidden}
+@media(max-width:600px){.chat-apung{right:14px;bottom:max(14px,env(safe-area-inset-bottom));height:48px;padding:0 18px 0 64px;font-size:15px}.chat-apung img{width:60px;height:60px}body>footer{padding-bottom:88px}}
+@media print{.chat-apung{display:none}}
 .nav-hamburger{display:none;background:none;border:none;cursor:pointer;padding:4px}
 
 /* SPA PAGES */
@@ -637,10 +642,8 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 @media(max-width:960px){.sj-cust-grid{grid-template-columns:minmax(0,1fr)}.sj-cust-pita{flex-direction:column;align-items:stretch}}
 /* Menu atas: 4 produk — bar dilebarkan, item tambahan disembunyikan di layar sedang (15 Des 2026) */
 .nav-inner{max-width:1460px}
-@media(max-width:1500px){.nav-links .nav-opsional{display:none}}
-@media(max-width:1400px){.nav-links .nav-opsional2{display:none}}
-@media(max-width:1090px){.nav-links span{display:none!important}}
-@media(max-width:350px){.nav-inner{padding:14px}.nav-logo img{height:30px}.nav-chat{padding:0 12px;margin-left:8px}}
+@media(max-width:1400px){.nav-links .nav-opsional{display:none}}
+@media(max-width:1280px){.nav-links .nav-opsional2{display:none}}
 .sj-cek{display:flex;align-items:center;gap:9px;font-size:13.5px;color:var(--text);cursor:pointer;padding:10px 12px;border:1.5px dashed #e7c66d;border-radius:10px;background:#fffaf0}
 .sj-cek input{width:17px;height:17px;accent-color:var(--sj-emas)}
 .sj-sim-ket{font-size:12px;color:var(--text3);line-height:1.55;margin-top:auto}
@@ -741,9 +744,8 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       <button onclick="showPage('home');smoothTo('cara-pakai')" class="nav-opsional2">Cara Mulai</button>
       <button onclick="showPage('home');smoothTo('playstore')" class="nav-opsional">Play Store</button>
       <button onclick="showPage('home');smoothTo('affiliate')">Affiliate</button>
-      <button onclick="showPage('home');smoothTo('kontak')">Hubungi Kami</button>
+      <button onclick="showPage('home');smoothTo('kontak')" class="nav-cta">Hubungi Kami</button>
     </div>
-    <a class="nav-chat" data-chat data-wa-link href="https://wa.me/6288211213393" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/></svg>Chat</a>
   </div>
 </nav>
 
@@ -891,12 +893,12 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
           <span class="product-status status-new">Baru · SaaS</span>
         </div>
         <div class="pc-name">SiJaspel</div>
-        <div class="pc-desc">Sistem Informasi Jasa Pelayanan — jasa dihitung dari data SIMRS dan nilai klaim INA-CBG per SEP. Klaim yang belum cair ditahan otomatis, PPh 21 terpotong otomatis, dan setiap tenaga melihat rinciannya sendiri.</div>
+        <div class="pc-desc">Sistem Informasi Jasa Pelayanan. Mengikuti cara pembagian jasa yang sudah Anda pakai, dihitung dari data SIMRS dan nilai klaim INA-CBG per SEP. PPh 21 terpotong otomatis, dan setiap tenaga melihat rinciannya sendiri.</div>
         <div class="pc-features">
           <span class="pc-feature-tag">Cegah kebocoran jasa</span>
           <span class="pc-feature-tag">Klaim INA-CBG per SEP</span>
           <span class="pc-feature-tag">PPh 21 otomatis</span>
-          <span class="pc-feature-tag">Sesuai kebutuhan RS/klinik</span>
+          <span class="pc-feature-tag">Ikut cara hitung Anda</span>
           <span class="pc-feature-tag">Tanpa nama pasien</span>
         </div>
         <div class="pc-footer">
@@ -917,7 +919,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <div class="cb-logo sj-logo"><img src="/assets/sijaspel/logo-192.png" alt="" width="48" height="48"><div><b>SiJaspel</b><span>by TeknoMedis · Sistem Informasi Jasa Pelayanan</span></div></div>
         <span class="ck-baru">Produk baru</span>
         <h3>Klaim BPJS belum cair, jasa medis sudah telanjur dibayar?</h3>
-        <p>SiJaspel menghitung jasa pelayanan dari data SIMRS dan nilai klaim INA-CBG per SEP. Klaim yang lebih kecil dari tarif ikut menyesuaikan, SEP yang klaimnya pending atau ditolak ditahan otomatis, PPh 21 terpotong otomatis, dan setiap tenaga bisa memeriksa rincian jasanya sendiri — tanpa nama pasien dan No RM. Aturannya mengikuti kebijakan rumah sakit atau klinik Anda.</p>
+        <p>SiJaspel menghitung jasa pelayanan dari data SIMRS dan nilai klaim INA-CBG per SEP. Klaim yang lebih kecil dari tarif ikut menyesuaikan, jasa ditahan selama nilai klaimnya belum masuk, PPh 21 terpotong otomatis, dan setiap tenaga bisa memeriksa rincian jasanya sendiri, tanpa nama pasien dan No RM. <strong>Tidak harus memakai metode kami:</strong> cara pembagian jasa yang sudah berjalan di tempat Anda kami buatkan di SiJaspel.</p>
         <div class="ck-btns">
           <button class="ck-btn ck-btn-utama" onclick="showProductPage('sijaspel')">Lihat SiJaspel →</button>
           <button class="ck-btn ck-btn-garis" onclick="showProductPage('sijaspel');setTimeout(()=>ckKe('sj-hitung'),450)">Hitung kebocoran</button>
@@ -2056,9 +2058,9 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Bisa tersambung dengan SIMRS kami?<span class="faq-chevron">▼</span></button>
           <div class="faq-a">Bisa. SIMRS mengirim data pasien dan kunjungan lewat API (kunci API dibuat di menu <strong>Data Pasien</strong>), atau unggah data dari templat Excel. Data ini dipakai untuk pengingat kontrol, ucapan ulang tahun, dan laporan pasien yang datang sesudah diingatkan.</div></div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Bagaimana dengan data pasien?<span class="faq-chevron">▼</span></button>
-          <div class="faq-a">Data milik faskes Anda dan terpisah dari faskes lain — hanya akun faskes Anda yang bisa melihatnya. Rincian penerima broadcast (nama, nomor, isi pesan) dihapus otomatis 45 hari sesudah broadcast selesai; angka ringkasannya tetap. Kami tidak menjual data pribadi.</div></div>
+          <div class="faq-a">Data milik faskes Anda dan terpisah, jadi akun faskes lain tidak bisa melihatnya. Untuk menyusun balasan, isi pesan pasien diproses penyedia layanan AI yang servernya di luar Indonesia; datanya tidak diserahkan untuk melatih AI. Rincian penerima broadcast (nama, nomor, isi pesan) dihapus otomatis 45 hari sesudah broadcast selesai; angka ringkasannya tetap. Kami tidak menjual data pribadi.</div></div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Bagaimana kalau ingin berhenti?<span class="faq-chevron">▼</span></button>
-          <div class="faq-a">Langganan dibayar di muka per paket dan tidak diperpanjang otomatis. Bila tidak diperpanjang, bot berhenti membalas pasien saat masa langganan habis.</div></div>
+          <div class="faq-a">Langganan dibayar di muka per paket dan tidak diperpanjang otomatis. Bila tidak diperpanjang, bot berhenti membalas pasien saat masa langganan habis. Data Anda masih disimpan 30 hari sesudahnya, setelah itu dapat dihapus permanen.</div></div>
       </div>
     </div>
   </section>
@@ -2082,6 +2084,8 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 <!-- ===== SiJaspel (15 Des 2026): #page-sijaspel — kerangka ck-* Cekrek, warna hijau-emas SiJaspel.
      Gambar = layar asli SiJaspel dengan RS fiktif "RS Demo Medika". Semua klaim fitur sudah dicek ke kode
      (faktor klaim maks 1,00 per SEP; SEP tanpa klaim ditahan; nama belum dikenali ditahan; id_layanan = koreksi, bukan tambah).
+     29 Des 2026: SiJaspel TIDAK membaca status klaim. Yang ditahan hanya SEP yang nilai klaimnya belum ada di file; jangan
+     menulis "pending/dispute/ditolak ditahan otomatis". Owner: metode hitung mengikuti yang sudah dipakai RS, kami yang buatkan.
      Belum ada di Hub & harga belum ditetapkan → CTA = Minta Demo (WhatsApp) / formulir. -->
 <div id="page-sijaspel" class="page sj-tema">
 
@@ -2093,7 +2097,8 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
           <div class="cb-logo sj-logo"><img src="/assets/sijaspel/logo-192.png" alt="" width="48" height="48"><div><b>SiJaspel</b><span>by TeknoMedis · Sistem Informasi Jasa Pelayanan</span></div></div>
           <div class="ck-eyebrow">Rumah Sakit · Klinik Utama · Bagian Keuangan</div>
           <h1>Jangan bayar jasa medis <span>dari klaim yang belum cair</span></h1>
-          <p class="ck-lead">Kalau jasa pasien BPJS dibagi dari tarif rumah sakit, padahal klaim INA-CBG yang dibayar lebih kecil, masih pending, atau ditolak — selisihnya keluar dari kas rumah sakit. SiJaspel menghitung jasa dari nilai klaim per SEP, menahan yang belum cair, dan membuka rinciannya untuk setiap tenaga.</p>
+          <p class="ck-lead">Kalau jasa pasien BPJS dibagi dari tarif rumah sakit, padahal klaim INA-CBG yang dibayar lebih kecil, masih pending, atau ditolak — selisihnya keluar dari kas rumah sakit. SiJaspel menghitung jasa dari nilai klaim per SEP, menahannya selama nilai klaimnya belum masuk, dan membuka rinciannya untuk setiap tenaga.</p>
+          <p class="ck-lead"><strong>Tidak harus memakai metode kami.</strong> Cara pembagian jasa yang sudah berjalan di tempat Anda, kami buatkan di SiJaspel.</p>
           <div class="ck-btns">
             <a class="ck-btn ck-btn-utama" data-wa-link data-wa-text="Halo TeknoMedis, saya ingin melihat demo SiJaspel (Sistem Informasi Jasa Pelayanan) untuk rumah sakit kami." href="https://wa.me/6288211213393?text=Halo%20TeknoMedis%2C%20saya%20ingin%20melihat%20demo%20SiJaspel%20(Sistem%20Informasi%20Jasa%20Pelayanan)%20untuk%20rumah%20sakit%20kami." target="_blank" rel="noopener">Minta Demo
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -2133,7 +2138,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
     <div class="container">
       <div class="ck-fakta">
         <div><b>Per SEP</b><span>jasa BPJS mengikuti nilai klaim INA-CBG</span></div>
-        <div><b>Otomatis ditahan</b><span>SEP yang klaimnya belum ada</span></div>
+        <div><b>Otomatis ditahan</b><span>SEP yang nilai klaimnya belum ada</span></div>
         <div><b>0 nama pasien</b><span>dan 0 No RM yang kami terima</span></div>
         <div><b>Setiap tenaga</b><span>bisa memeriksa rincian jasanya sendiri</span></div>
       </div>
@@ -2153,13 +2158,13 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
           <div class="sj-celah-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
           <h4>Klaim pending atau dispute</h4>
           <p>Berkas klaim belum disetujui, tetapi jasa dokter dan perawatnya sudah ikut dibayar bulan ini.</p>
-          <div class="sj-tutup"><b>SiJaspel:</b> SEP yang belum punya nilai klaim ditahan otomatis, lalu dihitung begitu klaimnya diunggah.</div>
+          <div class="sj-tutup"><b>SiJaspel:</b> jasa ditahan selama nilai klaimnya belum ada di file yang Anda unggah. Unggah klaim yang sudah disetujui saja, sisanya tetap tertahan.</div>
         </div>
         <div class="sj-celah">
           <div class="sj-celah-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg></div>
           <h4>Klaim ditolak</h4>
           <p>Klaim dinyatakan tidak layak bayar, padahal jasa atas pelayanan itu sudah telanjur keluar.</p>
-          <div class="sj-tutup"><b>SiJaspel:</b> selama nilai klaimnya tidak ada di file E-Klaim, jasanya tidak ikut dibagi.</div>
+          <div class="sj-tutup"><b>SiJaspel:</b> selama nilai klaimnya tidak ada di file yang Anda unggah, jasanya tidak ikut dibagi.</div>
         </div>
         <div class="sj-celah">
           <div class="sj-celah-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg></div>
@@ -2190,7 +2195,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       <div class="ck-head tengah">
         <div class="ck-tag">Coba hitung sendiri</div>
         <h2 class="ck-judul">Berapa yang bocor di rumah sakit Anda?</h2>
-        <p class="ck-desk">Masukkan satu contoh tindakan pasien BPJS. Rumusnya sama dengan yang dipakai SiJaspel — hasilnya langsung terlihat.</p>
+        <p class="ck-desk">Masukkan satu contoh tindakan pasien BPJS. Ini salah satu cara hitung di SiJaspel, yaitu jasa yang mengikuti nilai klaim. Kalau cara Anda berbeda, kami ikuti cara Anda.</p>
       </div>
       <div class="sj-sim">
         <form class="sj-sim-form" onsubmit="return false" oninput="sjHitung()">
@@ -2208,7 +2213,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
               <label class="sj-isian"><span>Total tarif RS pada SEP</span><div class="sj-rp"><i>Rp</i><input id="sj_tarif" inputmode="numeric" value="3.000.000" data-angka></div></label>
               <label class="sj-isian"><span>Nilai klaim INA-CBG</span><div class="sj-rp"><i>Rp</i><input id="sj_klaim" inputmode="numeric" value="2.414.071" data-angka></div></label>
             </div>
-            <label class="sj-cek"><input type="checkbox" id="sj_belum"> Klaim belum cair (pending, dispute, atau ditolak)</label>
+            <label class="sj-cek"><input type="checkbox" id="sj_belum"> Nilai klaimnya belum ada di file E-Klaim</label>
           </div>
           <label class="sj-isian"><span>Tindakan serupa per bulan</span><div class="sj-rp kanan"><input id="sj_n" inputmode="numeric" value="500" data-angka><i>tindakan</i></div></label>
           <p class="sj-sim-ket">Angka contoh. Porsi, bagian per kategori, dan batas faktor diatur sendiri oleh rumah sakit di SiJaspel.</p>
@@ -2288,12 +2293,12 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       <div class="ck-baris">
         <div class="ck-baris-teks">
           <h3>Klaim BPJS dicocokkan per SEP</h3>
-          <p class="ck-sub">Unggah file ekspor E-Klaim, sisanya dikerjakan sistem — termasuk menahan jasa yang belum aman dibayar.</p>
+          <p class="ck-sub">Unggah file ekspor E-Klaim, sisanya dikerjakan sistem, termasuk menahan jasa yang nilai klaimnya belum ada.</p>
           <ul class="ck-poin">
             <li><b>File dibaca di komputer Anda.</b> Yang dikirim ke server hanya No SEP, nilai klaim INA-CBG, tarif iDRG bila ada, serta nama DPJP dan jenis rawat (inap/jalan) untuk cek silang.</li>
             <li><b>Tab Cocok, Belum ada klaim, Klaim tanpa data SIMRS, DPJP berbeda, Rawat berbeda</b> — selisih langsung terlihat.</li>
             <li><b>Faktor klaim per SEP</b> = nilai klaim ÷ total tarif RS, dengan batas atas yang Anda tentukan. Dasarnya bisa klaim INA-CBG atau tarif iDRG.</li>
-            <li><b>Jasa SEP yang belum ada klaimnya ditahan</b> dan tampil sebagai angka tersendiri di Ringkasan.</li>
+            <li><b>Jasa SEP yang belum ada nilai klaimnya ditahan</b> dan tampil sebagai angka tersendiri di Ringkasan.</li>
           </ul>
         </div>
         <div><div class="ck-gambar"><div class="ck-browser"><div class="ck-browser-bar"><i></i><i></i><i></i></div><img src="/assets/sijaspel/web-klaim.jpg" alt="Halaman Klaim BPJS: SEP cocok, belum ada klaim, dan DPJP berbeda" width="1400" height="875" loading="lazy"></div></div></div>
@@ -2302,9 +2307,10 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       <div class="ck-baris balik">
         <div class="ck-baris-teks">
           <h3>Model perhitungan mengikuti aturan rumah sakit</h3>
-          <p class="ck-sub">Bukan rumus pabrikan. Setiap rumah sakit punya kebijakan jasa sendiri — SiJaspel menyesuaikan.</p>
+          <p class="ck-sub">Bukan rumus pabrikan. Pakai model yang sudah tersedia, atau kami buatkan sesuai cara hitung Anda.</p>
           <ul class="ck-poin">
-            <li><b>Empat cara hitung:</b> komponen tarif, faktor klaim INA-CBG, persen dari klaim, dan nominal tetap.</li>
+            <li><b>Tujuh model siap pakai:</b> per tindakan, per peran, poin, RVU, persen dari klaim atau pendapatan, gabungan, dan bertingkat.</li>
+            <li><b>Cara Anda tidak ada di daftar itu?</b> Tim kami membuatkannya di SiJaspel.</li>
             <li><b>Aturan per penjamin, jenis rawat, departemen, atau nama tindakan</b> — diperiksa berurutan.</li>
             <li><b>Porsi medis, keperawatan, dan kebersamaan</b> serta <b>bobot peran</b> (DPJP, operator, anestesi, asisten, perawat).</li>
             <li><b>Dana kebersamaan dengan indeks poin</b> untuk seluruh tenaga, termasuk non-medis.</li>
@@ -2337,7 +2343,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
             <li><b>Pool jasa per departemen</b>: medis, keperawatan, kebersamaan, dan yang ditahan.</li>
             <li><b>Status periode</b>: data masuk, klaim diunggah, dihitung, masa keberatan, dikunci.</li>
             <li><b>Kunci periode</b> — angka dibekukan dan final di portal tenaga.</li>
-            <li><b>PPh 21 dipotong otomatis</b> per tenaga — tarif per kategori atau per orang. <b>Daftar bayar</b> berisi bruto, PPh 21, dan jasa diterima, siap untuk transfer dan rekap pajak.</li>
+            <li><b>PPh 21 dipotong otomatis</b> per tenaga, dengan cara potong per kategori atau per orang. <b>Daftar bayar</b> berisi bruto, PPh 21, dan jasa diterima, siap untuk transfer dan rekap pajak.</li>
           </ul>
         </div>
         <div><div class="ck-gambar"><div class="ck-browser"><div class="ck-browser-bar"><i></i><i></i><i></i></div><img src="/assets/sijaspel/web-ringkasan.jpg" alt="Ringkasan: pool jasa per departemen dan status periode" width="1200" height="750" loading="lazy"></div></div></div>
@@ -2350,24 +2356,24 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
     <div class="container">
       <div class="ck-head tengah">
         <div class="ck-tag">Sesuai kebutuhan</div>
-        <h2 class="ck-judul">Kebijakan jasa Anda yang berlaku, bukan kebijakan kami</h2>
-        <p class="ck-desk">Setiap rumah sakit dan klinik membagi jasa dengan caranya sendiri. SiJaspel mengikuti cara itu — sebagian cukup diatur di layar, sisanya kami sesuaikan untuk Anda.</p>
+        <h2 class="ck-judul">Tidak harus memakai metode kami</h2>
+        <p class="ck-desk">Setiap rumah sakit dan klinik sudah punya cara sendiri membagi jasa. Cara itu yang dipakai. Kalau sudah ada pilihannya di SiJaspel, cukup diatur di layar. Kalau belum ada, kami buatkan.</p>
       </div>
       <div class="sj-cust-grid">
         <div class="sj-cust">
           <div class="sj-cust-kepala"><span class="sj-cust-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></span><h3>Diatur sendiri di layar<small>Tanpa menunggu vendor, tanpa koding</small></h3></div>
           <ul>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Aturan per penjamin, jenis rawat, departemen, atau nama tindakan</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Empat cara hitung: komponen tarif, faktor klaim, persen dari klaim, atau nominal tetap</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Tujuh model siap pakai, dari per tindakan, poin, RVU, sampai persen dari klaim</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Porsi medis, keperawatan, dan kebersamaan, plus bobot setiap peran</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Batas faktor klaim dan indeks poin kebersamaan</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Tarif PPh 21 per kategori tenaga, bisa berbeda untuk orang tertentu</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Cara potong PPh 21 per kategori tenaga, bisa berbeda untuk orang tertentu</span></li>
           </ul>
         </div>
         <div class="sj-cust emas">
-          <div class="sj-cust-kepala"><span class="sj-cust-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></span><h3>Disesuaikan oleh tim kami<small>Untuk kebutuhan di luar pilihan bawaan</small></h3></div>
+          <div class="sj-cust-kepala"><span class="sj-cust-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></span><h3>Dibuatkan oleh tim kami<small>Kalau cara Anda belum ada di pilihan kami</small></h3></div>
           <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Model pembagian jasa khusus yang dipakai rumah sakit atau klinik Anda</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Rumus pembagian jasa yang sekarang dipakai rumah sakit atau klinik Anda</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Penyambungan ke SIMRS apa pun — buatan vendor maupun buatan sendiri</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Format daftar bayar dan laporan mengikuti format bagian keuangan Anda</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Kategori tenaga, peran, dan unit mengikuti struktur organisasi Anda</span></li>
@@ -2375,7 +2381,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         </div>
       </div>
       <div class="sj-cust-pita">
-        <p><b>Ceritakan cara Anda membagi jasa hari ini</b> — dari file Excel, SK direksi, atau kebiasaan yang sudah berjalan. Saat demo, kami tunjukkan bentuknya di SiJaspel.</p>
+        <p><b>Ceritakan cara Anda membagi jasa hari ini</b>, dari file Excel, SK direksi, atau kebiasaan yang sudah berjalan. Kami pelajari dulu, lalu kami buatkan seperti itu di SiJaspel.</p>
         <a class="ck-btn ck-btn-utama" data-wa-link data-wa-text="Halo TeknoMedis, saya ingin mendiskusikan kebutuhan jasa pelayanan rumah sakit/klinik kami di SiJaspel." href="https://wa.me/6288211213393?text=Halo%20TeknoMedis,%20saya%20ingin%20mendiskusikan%20kebutuhan%20jasa%20pelayanan%20rumah%20sakit/klinik%20kami%20di%20SiJaspel." target="_blank" rel="noopener">Diskusikan Kebutuhan Anda</a>
       </div>
     </div>
@@ -2430,8 +2436,8 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <p class="ck-desk">Tanpa server di rumah sakit. Tim kami menemani dari demo sampai periode pertama dikunci.</p>
       </div>
       <div class="ck-langkah">
-        <div><h4>Demo &amp; bedah aturan jasa</h4><p>Kami pelajari kebijakan jasa pelayanan rumah sakit Anda, lalu menyiapkannya di SiJaspel.</p></div>
-        <div><h4>SIMRS tersambung</h4><p>Tim IT membuat kunci API dan mengirim data layanan. Contoh kode PHP, Python, dan Java tersedia.</p></div>
+        <div><h4>Demo &amp; bedah aturan jasa</h4><p>Kami pelajari cara hitung yang sekarang Anda pakai, lalu menyiapkannya di SiJaspel. Kalau belum ada pilihannya, kami buatkan.</p></div>
+        <div><h4>SIMRS tersambung</h4><p>Tim IT membuat kunci API dan mengirim data layanan. Belum bisa lewat API? Unggah file Excel atau CSV memakai templat kami.</p></div>
         <div><h4>Unggah E-Klaim</h4><p>Bagian keuangan mengunggah file ekspor E-Klaim; SEP langsung dicocokkan.</p></div>
         <div><h4>Hitung, periksa, kunci</h4><p>Tenaga memeriksa dan mengajukan keberatan, keuangan mengunci periode dan mengunduh daftar bayar.</p></div>
       </div>
@@ -2449,21 +2455,21 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Apakah data pasien dikirim ke SiJaspel?<span class="faq-chevron">▼</span></button>
           <div class="faq-a">Tidak. SiJaspel tidak menerima nama pasien, No RM, NIK, nomor kartu, tanggal lahir, alamat, nomor HP, maupun diagnosis. Kiriman yang memuat salah satunya ditolak seluruhnya. Yang diterima: No registrasi, No SEP (bila ada), departemen, layanan, tindakan, biaya, dan nama tenaga.</div></div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Bagaimana dengan klaim yang pending, dispute, atau ditolak?<span class="faq-chevron">▼</span></button>
-          <div class="faq-a">Jasa untuk SEP yang belum punya nilai klaim di file E-Klaim <strong>ditahan otomatis</strong> dan tampil terpisah di Ringkasan maupun di portal tenaga. Begitu klaimnya diunggah dan periode dihitung ulang, jasanya ikut terhitung sesuai nilai klaim.</div></div>
-        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Model jasa kami berbeda dengan rumah sakit lain. Bisa?<span class="faq-chevron">▼</span></button>
-          <div class="faq-a">Bisa. Aturan disusun per penjamin, jenis rawat, departemen, atau nama tindakan, dengan empat cara hitung (komponen tarif, faktor klaim, persen dari klaim, nominal tetap), porsi medis/keperawatan/kebersamaan, bobot per peran, dan indeks poin kebersamaan. Setiap perubahan disimpan sebagai versi baru. Bila ada kebutuhan di luar pilihan itu, tim kami menyesuaikannya untuk Anda.</div></div>
+          <div class="faq-a">SiJaspel menahan jasa selama <strong>nilai klaimnya belum ada</strong> di file E-Klaim yang Anda unggah. Klaim yang nilainya sudah ada di file ikut terhitung walaupun statusnya masih pending atau dispute, jadi unggah klaim yang sudah disetujui saja. SEP yang belum diunggah tetap tertahan dan tampil terpisah di Ringkasan maupun di portal tenaga, lalu ikut terhitung begitu nilainya masuk dan periode dihitung ulang.<br><br>Kalau di rumah sakit Anda ada aturan lain untuk klaim seperti ini, ceritakan saat demo supaya kami sesuaikan.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Apakah harus memakai metode hitung dari SiJaspel?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Tidak. Cara pembagian jasa yang sudah berjalan di rumah sakit atau klinik Anda tetap dipakai, dan kami buatkan di SiJaspel.<br><br>Yang sudah siap pakai ada tujuh model: per tindakan, per peran, poin, RVU, persen dari klaim atau pendapatan, gabungan, dan bertingkat. Persentase, komponen, bobot peran, poin, dan kelompok penerimanya diatur sendiri. Kalau cara Anda tidak ada di situ, kirimkan contoh hitungan atau SK-nya tanpa data pasien, lalu tim kami mempelajari dan membuatkannya.</div></div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Bisa dipakai klinik, bukan hanya rumah sakit?<span class="faq-chevron">▼</span></button>
           <div class="faq-a">Bisa. SiJaspel dipakai rumah sakit maupun klinik, besar atau kecil. Aturan jasa, peran, kategori tenaga, dan unit disesuaikan dengan struktur faskes Anda.</div></div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">SIMRS kami buatan vendor atau buatan sendiri. Bisa tersambung?<span class="faq-chevron">▼</span></button>
-          <div class="faq-a">Bisa, selama SIMRS dapat mengirim data JSON lewat HTTPS. Kunci API dibuat di menu Integrasi API, lengkap dengan contoh kode PHP, Python, dan Java. Pengiriman boleh harian atau lebih sering, maksimal 5.000 baris per kiriman; kiriman ulang dengan ID yang sama dianggap koreksi, bukan data baru.</div></div>
+          <div class="faq-a">Bisa, selama SIMRS dapat mengirim data JSON lewat HTTPS, atau mengekspor Excel atau CSV untuk diunggah memakai templat kami. Kunci API dibuat di menu Integrasi API, lengkap dengan contoh kode PHP, Python, dan Java. Pengiriman boleh harian atau lebih sering, maksimal 5.000 baris per kiriman; kiriman ulang dengan ID yang sama dianggap koreksi, bukan data baru.</div></div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Apakah dokter bisa melihat jasa dokter lain?<span class="faq-chevron">▼</span></button>
           <div class="faq-a">Tidak. Setiap tenaga hanya melihat jasanya sendiri, kepala unit hanya unitnya, dan admin RS tidak melihat angka per orang. Tenaga juga bisa melihat siapa saja yang membuka rincian jasanya.</div></div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Tenaga non-medis ikut dihitung?<span class="faq-chevron">▼</span></button>
           <div class="faq-a">Ya. Dana kebersamaan dibagi ke seluruh tenaga — medis maupun non-medis — memakai indeks poin (misalnya risiko, jabatan, kehadiran, masa kerja, pendidikan) yang diatur rumah sakit.</div></div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Bagaimana dengan PPh 21?<span class="faq-chevron">▼</span></button>
-          <div class="faq-a">PPh 21 dipotong otomatis setiap kali periode dihitung: jasa bruto × tarif. Tarif diatur bagian keuangan per kategori (medis, keperawatan, tenaga kesehatan lain, non-medis) dan bisa dibedakan untuk tenaga tertentu. Jasa bruto, PPh 21, dan jasa diterima tampil di rincian setiap tenaga dan di daftar bayar yang bisa diunduh — tidak perlu lagi menghitung potongan satu per satu di Excel.</div></div>
+          <div class="faq-a">PPh 21 dipotong otomatis setiap kali periode dihitung. Bagian keuangan memilih caranya per kategori tenaga, dan bisa dibedakan untuk orang tertentu: tarif tetap, bukan pegawai (50% × tarif Pasal 17), pegawai dengan TER bulanan, atau dipotong di penggajian. Jasa bruto, PPh 21, dan jasa diterima tampil di rincian setiap tenaga dan di daftar bayar yang bisa diunduh.<br><br>Hitungan ulang bulan Desember dan bukti potong tetap dibuat di penggajian rumah sakit.</div></div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Perlu server atau instalasi di rumah sakit?<span class="faq-chevron">▼</span></button>
-          <div class="faq-a">Tidak. SiJaspel berjalan di cloud dan dibuka dari browser — komputer maupun HP. Rumah sakit cukup menyambungkan SIMRS lewat API.</div></div>
+          <div class="faq-a">Tidak. SiJaspel berjalan di cloud dan dibuka dari browser — komputer maupun HP. Rumah sakit cukup menyambungkan SIMRS lewat API, atau mengunggah file Excel atau CSV.</div></div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Berapa biayanya?<span class="faq-chevron">▼</span></button>
           <div class="faq-a">Disesuaikan dengan ukuran rumah sakit dan kebutuhan model perhitungannya. <a data-wa-link data-wa-text="Halo TeknoMedis, saya ingin penawaran dan demo SiJaspel untuk rumah sakit kami." href="https://wa.me/6288211213393?text=Halo%20TeknoMedis%2C%20saya%20ingin%20penawaran%20dan%20demo%20SiJaspel%20untuk%20rumah%20sakit%20kami." target="_blank" rel="noopener" style="color:var(--ck-tua);font-weight:600">Hubungi tim kami lewat WhatsApp</a> untuk penawaran dan demo.</div></div>
       </div>
@@ -2493,7 +2499,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <button class="back-btn" onclick="showPage('home')" style="margin-bottom:20px">← Kembali ke Beranda</button>
         <div class="legal-tag">Legal</div>
         <h1 class="legal-h1">Syarat &amp; Ketentuan</h1>
-        <p class="legal-meta">Berlaku sejak 1 Januari 2026 &nbsp;·&nbsp; Diperbarui 9 Desember 2026 &nbsp;·&nbsp; PT Tekno Medis Solusi Digital</p>
+        <p class="legal-meta">Berlaku sejak 1 Januari 2026 &nbsp;·&nbsp; Diperbarui 29 Desember 2026 &nbsp;·&nbsp; PT Tekno Medis Solusi Digital</p>
       </div>
     </div>
     <div class="legal-body">
@@ -2503,11 +2509,11 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       <p>Dalam dokumen ini, istilah-istilah berikut memiliki arti sebagaimana didefinisikan:</p>
       <ul>
         <li><strong>"TeknoMedis"</strong> merujuk pada PT Tekno Medis Solusi Digital, penyedia layanan perangkat lunak manajemen fasilitas kesehatan.</li>
-        <li><strong>"Layanan"</strong> merujuk pada seluruh produk perangkat lunak yang disediakan TeknoMedis, termasuk namun tidak terbatas pada TeknoMedis Care dan Cekrek.</li>
+        <li><strong>"Layanan"</strong> merujuk pada seluruh produk perangkat lunak yang disediakan TeknoMedis, termasuk namun tidak terbatas pada TeknoMedis Care, SiChatBot, Cekrek, dan SiJaspel.</li>
         <li><strong>"Pengguna"</strong> adalah rumah sakit, klinik, atau entitas fasilitas kesehatan yang mendaftarkan diri dan menggunakan Layanan.</li>
         <li><strong>"Akun"</strong> adalah akses unik yang diberikan kepada Pengguna setelah pendaftaran dan pembayaran berhasil diproses.</li>
         <li><strong>"Data Pengguna"</strong> adalah seluruh informasi yang dimasukkan, diunggah, atau diproses oleh Pengguna melalui Layanan.</li>
-        <li><strong>"Hub TeknoMedis"</strong> adalah platform storefront daring di hub.teknomedis.com sebagai pusat pembelian dan manajemen langganan.</li>
+        <li><strong>"Hub TeknoMedis"</strong> adalah situs hub.teknomedis.com, tempat memilih dan membeli paket TeknoMedis Care dan SiChatBot. Perpanjangan dan penggantian paket dilakukan dari dalam aplikasi masing-masing.</li>
       </ul>
 
       <h2>2. Penerimaan Syarat</h2>
@@ -2517,7 +2523,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 
       <h2>3. Akun &amp; Akses Layanan</h2>
       <h3>3.1 Pendaftaran</h3>
-      <p>Untuk menggunakan Layanan, Pengguna wajib mendaftar melalui Hub TeknoMedis dengan data yang akurat, lengkap, dan terkini. Pengguna bertanggung jawab penuh atas keabsahan data pendaftaran yang disampaikan.</p>
+      <p>Untuk menggunakan Layanan, Pengguna wajib mendaftar melalui Hub TeknoMedis, atau melalui tim TeknoMedis untuk Layanan yang tidak dijual di Hub (Cekrek dan SiJaspel), dengan data yang akurat, lengkap, dan terkini. Pengguna bertanggung jawab penuh atas keabsahan data pendaftaran yang disampaikan.</p>
       <h3>3.2 Keamanan Akun</h3>
       <p>Pengguna wajib menjaga kerahasiaan kredensial akun (nama pengguna dan kata sandi). Segala aktivitas yang terjadi melalui akun Pengguna — baik yang diketahui maupun tidak diketahui — menjadi tanggung jawab Pengguna sepenuhnya. Harap segera laporkan akses tidak sah ke tim kami.</p>
       <h3>3.3 Akses Multi-Pengguna</h3>
@@ -2526,11 +2532,13 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       <h2>4. Paket Layanan &amp; Pembayaran</h2>
       <h3>4.1 Jenis Layanan</h3>
       <ul>
-        <li><strong>Produk SaaS (Berlangganan):</strong> Dibayar per bulan atau per tahun. Akses berlanjut selama langganan aktif. Contoh: TeknoMedis Care, Cekrek.</li>
+        <li><strong>Produk SaaS (Berlangganan):</strong> Dibayar per bulan atau per tahun. Akses berlanjut selama langganan aktif. Contoh: TeknoMedis Care, SiChatBot, Cekrek.</li>
         <li><strong>Produk On-Premise (Berlangganan):</strong> Diinstal di infrastruktur Pengguna sendiri, dengan pembayaran berlangganan sesuai paket yang dipilih (bulanan, tahunan, atau paket lain yang tersedia).</li>
       </ul>
       <h3>4.2 Pembayaran</h3>
-      <p>Pembayaran dilakukan melalui metode yang tersedia di Hub TeknoMedis. Layanan aktif setelah pembayaran berhasil dikonfirmasi. TeknoMedis berhak menangguhkan akses apabila pembayaran tidak diterima pada tanggal jatuh tempo.</p>
+      <p>Pembayaran TeknoMedis Care dan SiChatBot dilakukan di Hub TeknoMedis atau di menu langganan dalam aplikasi, melalui pembayaran online (Virtual Account bank, e-wallet, atau minimarket) atau transfer BCA ke rekening PT Tekno Medis Solusi Digital. Layanan aktif setelah pembayaran berhasil dikonfirmasi.</p>
+      <p>Langganan TeknoMedis Care dan SiChatBot dibayar di muka dan <strong>tidak diperpanjang otomatis</strong>. Bila diperpanjang atau diganti paketnya sebelum berakhir, masa yang baru ditambahkan sesudah sisa masa yang masih berjalan.</p>
+      <p>TeknoMedis berhak menangguhkan akses apabila pembayaran tidak diterima pada tanggal jatuh tempo.</p>
       <h3>4.3 Perubahan Harga</h3>
       <p>TeknoMedis dapat mengubah harga Layanan dengan pemberitahuan minimal <strong>30 hari</strong> sebelum perubahan berlaku, melalui email terdaftar dan/atau notifikasi di platform. Harga lama tetap berlaku hingga akhir periode berlangganan yang sedang berjalan.</p>
 
@@ -2556,6 +2564,9 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       <h2>7. Kerahasiaan &amp; Perlindungan Data</h2>
       <p>TeknoMedis berkomitmen menjaga kerahasiaan Data Pengguna. Data tidak akan dijual, disewakan, atau dibagikan kepada pihak ketiga tanpa persetujuan Pengguna, kecuali diwajibkan oleh hukum atau regulasi yang berlaku.</p>
       <p>Untuk produk on-premise, Data Pengguna sepenuhnya tersimpan di infrastruktur Pengguna sendiri dan tidak meninggalkan lingkungan server Pengguna. Untuk produk SaaS, TeknoMedis menerapkan enkripsi dan kontrol akses standar industri.</p>
+      <h3>7.1 Chat di teknomedis.com</h3>
+      <p>Chat di situs ini dijawab otomatis memakai kecerdasan buatan (AI). Isi percakapan diproses oleh penyedia layanan AI yang servernya berada di luar Indonesia, disimpan TeknoMedis selama <strong>30 hari</strong> supaya dapat ditindaklanjuti tim kami, lalu terhapus otomatis.</p>
+      <p>Nama dan nomor WhatsApp hanya kami simpan bila Anda mengisinya untuk dihubungi, dan dipakai untuk keperluan itu. Mohon tidak menuliskan data pasien, kata sandi, atau data rahasia lain di chat. Jawaban otomatis bersifat informasi umum; harga dan ketentuan yang berlaku adalah yang tertulis di halaman produk, penawaran, atau tagihan resmi.</p>
 
       <h2>8. Jaminan &amp; Batasan Tanggung Jawab</h2>
       <p>TeknoMedis berupaya memberikan Layanan dengan ketersediaan tinggi dan kualitas terbaik. Namun, Layanan disediakan <em>"sebagaimana adanya"</em> (<em>as-is</em>) tanpa jaminan ketersediaan 100%.</p>
@@ -2569,7 +2580,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <li>Keterlambatan pembayaran lebih dari 14 hari sejak jatuh tempo.</li>
         <li>Penggunaan Layanan untuk tujuan ilegal atau merugikan pihak lain.</li>
       </ul>
-      <p>Pengguna dapat mengakhiri langganan kapan saja melalui Hub TeknoMedis. Pengakhiran berlaku di akhir periode berlangganan yang sedang berjalan.</p>
+      <p>Pengguna dapat berhenti kapan saja dengan tidak memperpanjang langganannya. Akses tetap aktif sampai akhir masa yang sudah dibayar.</p>
 
       <h2>10. Perubahan Syarat</h2>
       <p>TeknoMedis dapat memperbarui Syarat &amp; Ketentuan ini sewaktu-waktu. Perubahan material akan diberitahukan minimal 14 hari sebelum berlaku melalui email terdaftar. Penggunaan Layanan setelah tanggal berlaku perubahan dianggap sebagai persetujuan terhadap syarat baru.</p>
@@ -2597,7 +2608,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <button class="back-btn" onclick="showPage('home')" style="margin-bottom:20px">← Kembali ke Beranda</button>
         <div class="legal-tag">Legal</div>
         <h1 class="legal-h1">Kebijakan Pengembalian Dana</h1>
-        <p class="legal-meta">Berlaku sejak 1 Januari 2026 &nbsp;·&nbsp; Diperbarui 9 Desember 2026 &nbsp;·&nbsp; PT Tekno Medis Solusi Digital</p>
+        <p class="legal-meta">Berlaku sejak 1 Januari 2026 &nbsp;·&nbsp; Diperbarui 29 Desember 2026 &nbsp;·&nbsp; PT Tekno Medis Solusi Digital</p>
       </div>
     </div>
     <div class="legal-body">
@@ -2615,7 +2626,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <li>Belum ada data pasien aktif yang sudah digunakan untuk pengiriman WA broadcast.</li>
       </ul>
       <h3>1.2 Setelah 7 Hari</h3>
-      <p>Di luar periode garansi, pembayaran bersifat <strong>tidak dapat dikembalikan</strong>. Akses tetap aktif hingga akhir periode berlangganan yang telah dibayar. Pengguna dapat menghentikan perpanjangan otomatis kapan saja melalui Hub TeknoMedis.</p>
+      <p>Di luar periode garansi, pembayaran bersifat <strong>tidak dapat dikembalikan</strong>. Akses tetap aktif hingga akhir periode berlangganan yang telah dibayar. Langganan tidak diperpanjang otomatis, jadi tidak ada tagihan lanjutan bila Pengguna tidak memperpanjang.</p>
       <h3>1.3 Paket Tahunan</h3>
       <p>Untuk langganan tahunan yang dibatalkan setelah 7 hari pertama namun sebelum 30 hari pertama, pengembalian dana dapat diberikan secara <em>pro-rata</em> untuk sisa bulan penuh yang belum digunakan, dikurangi biaya administrasi sebesar 10%.</p>
 
@@ -2642,7 +2653,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       <p>Pengembalian dana dilakukan ke rekening/metode pembayaran asal yang digunakan saat transaksi:</p>
       <ul>
         <li><strong>Transfer Bank:</strong> Dikembalikan ke rekening bank yang didaftarkan saat pembayaran.</li>
-        <li><strong>Virtual Account / QRIS:</strong> Dikembalikan ke rekening terdaftar. Konfirmasi nomor rekening diperlukan.</li>
+        <li><strong>Virtual Account, e-wallet, atau minimarket:</strong> Dikembalikan ke rekening terdaftar. Konfirmasi nomor rekening diperlukan.</li>
       </ul>
 
       <h2>5. Pengecualian</h2>
@@ -2674,7 +2685,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <button class="back-btn" onclick="showPage('home')" style="margin-bottom:20px">← Kembali ke Beranda</button>
         <div class="legal-tag">Bantuan</div>
         <h1 class="legal-h1">Pertanyaan yang Sering Diajukan</h1>
-        <p class="legal-meta">FAQ &nbsp;·&nbsp; Diperbarui Desember 2026</p>
+        <p class="legal-meta">FAQ &nbsp;·&nbsp; Diperbarui 29 Desember 2026</p>
       </div>
     </div>
     <div class="legal-body">
@@ -2687,7 +2698,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)">Apa itu TeknoMedis?<span class="faq-chevron">▼</span></button>
-        <div class="faq-a">TeknoMedis adalah platform software yang dikembangkan oleh PT Tekno Medis Solusi Digital untuk fasilitas kesehatan — dan lewat Cekrek, juga untuk perusahaan &amp; usaha umum. Saat ini kami menyediakan empat produk: <strong>TeknoMedis Care</strong> untuk layanan pasien (aplikasi pasien &amp; dokter, booking, pengingat WhatsApp, chatbot AI), <strong>SiChatBot</strong> untuk customer service AI di WhatsApp, <strong>Cekrek</strong> untuk absensi, SDM &amp; penggajian (absensi selfie + GPS, jadwal shift, cuti, lembur, payroll dengan BPJS &amp; PPh 21), dan <strong>SiJaspel</strong> untuk perhitungan jasa pelayanan rumah sakit &amp; klinik (jasa dari nilai klaim INA-CBG, klaim belum cair ditahan, PPh 21 terpotong otomatis).</div>
+        <div class="faq-a">TeknoMedis adalah platform software yang dikembangkan oleh PT Tekno Medis Solusi Digital untuk fasilitas kesehatan — dan lewat Cekrek, juga untuk perusahaan &amp; usaha umum. Saat ini kami menyediakan empat produk: <strong>TeknoMedis Care</strong> untuk layanan pasien (aplikasi pasien &amp; dokter, booking, pengingat WhatsApp, chatbot AI), <strong>SiChatBot</strong> untuk customer service AI di WhatsApp, <strong>Cekrek</strong> untuk absensi, SDM &amp; penggajian (absensi selfie + GPS, jadwal shift, cuti, lembur, payroll dengan BPJS &amp; PPh 21), dan <strong>SiJaspel</strong> untuk perhitungan jasa pelayanan rumah sakit &amp; klinik (mengikuti cara pembagian jasa Anda sendiri, jasa BPJS dari nilai klaim INA-CBG, PPh 21 terpotong otomatis).</div>
       </div>
 
       <div class="faq-item">
@@ -2697,12 +2708,12 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)">Apakah tersedia demo atau uji coba gratis?<span class="faq-chevron">▼</span></button>
-        <div class="faq-a">Ya, dan kami sebutkan bedanya supaya jelas:<br><br><strong>Cekrek</strong> — ada masa coba gratis: minimal 7 hari sejak akun dibuat, lalu berlanjut sampai tanggal tutup periode gaji. Akun dibuatkan tim kami setelah konsultasi atau demo.<br><strong>TeknoMedis Care</strong> — langsung berlangganan, tanpa masa uji coba. Sebagai gantinya kami sediakan <strong>sesi demo langsung</strong> bersama tim, memakai contoh alur klinik Anda sendiri.<br><br>Hubungi kami via WhatsApp untuk menjadwalkan demo.</div>
+        <div class="faq-a">Ya, dan kami sebutkan bedanya supaya jelas:<br><br><strong>Cekrek</strong> — ada masa coba gratis: minimal 7 hari sejak akun dibuat, lalu berlanjut sampai tanggal tutup periode gaji. Akun dibuatkan tim kami setelah konsultasi atau demo.<br><strong>TeknoMedis Care dan SiChatBot</strong> — langsung berlangganan, tanpa masa uji coba. Sebagai gantinya kami sediakan <strong>sesi demo langsung</strong> bersama tim, memakai contoh alur klinik Anda sendiri.<br><strong>SiJaspel</strong> — demo bersama tim, lalu penawaran sesuai cara hitung jasa Anda.<br><br>Hubungi kami via WhatsApp untuk menjadwalkan demo.</div>
       </div>
 
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)">Apakah data pasien kami aman?<span class="faq-chevron">▼</span></button>
-        <div class="faq-a">Layanan kami berbasis cloud, jadi data klinik tersimpan di server TeknoMedis — ini kami sampaikan terus terang supaya tidak ada salah paham di kemudian hari.<br><br>Pengamanannya: koneksi terenkripsi, kontrol akses berbasis peran (staf pendaftaran tidak melihat apa yang dilihat direktur), dan backup otomatis harian. TeknoMedis tidak menjual atau membagikan data Anda kepada pihak ketiga mana pun.</div>
+        <div class="faq-a">Layanan kami berbasis cloud, jadi data klinik tersimpan di server TeknoMedis — ini kami sampaikan terus terang supaya tidak ada salah paham di kemudian hari.<br><br>Pengamanannya: koneksi terenkripsi, kontrol akses berbasis peran (staf pendaftaran tidak melihat apa yang dilihat direktur), dan backup otomatis harian. TeknoMedis tidak menjual data Anda dan tidak membagikannya kepada pihak lain tanpa persetujuan Anda.</div>
       </div>
 
       <div class="faq-item">
@@ -2714,12 +2725,12 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)">Bagaimana cara membeli produk TeknoMedis?<span class="faq-chevron">▼</span></button>
-        <div class="faq-a">Berlangganan dilakukan melalui <strong>Hub TeknoMedis</strong> di hub.teknomedis.com:<br><br>1. Buka hub.teknomedis.com, lalu pilih produk dan paketnya.<br>2. Isi nama fasilitas, email, dan nomor HP. Akun Anda dibuat otomatis.<br>3. Bayar dengan metode yang tersedia.<br>4. Akses aktif begitu pembayaran kami terima — User ID dan password dikirim ke email Anda.<br><br>Perpanjang atau naik paket selanjutnya cukup dari dalam aplikasi.<br><br><strong>Khusus Cekrek:</strong> tidak melalui Hub. Hubungi kami untuk konsultasi &amp; demo; akun dibuatkan tim TeknoMedis, dan tagihan dibayar dari menu Langganan (Subscription) di dalam Cekrek.</div>
+        <div class="faq-a">Berlangganan dilakukan melalui <strong>Hub TeknoMedis</strong> di hub.teknomedis.com:<br><br>1. Buka hub.teknomedis.com, lalu pilih produk dan paketnya.<br>2. Isi nama fasilitas, email, dan nomor HP. Akun Anda dibuat otomatis.<br>3. Bayar dengan metode yang tersedia.<br>4. Akses aktif begitu pembayaran kami terima — User ID dan password dikirim ke email Anda.<br><br>Perpanjang atau naik paket selanjutnya cukup dari dalam aplikasi.<br><br><strong>Khusus Cekrek:</strong> tidak melalui Hub. Hubungi kami untuk konsultasi &amp; demo; akun dibuatkan tim TeknoMedis, dan tagihan dibayar dari menu Langganan (Subscription) di dalam Cekrek.<br><br><strong>Khusus SiJaspel:</strong> juga tidak melalui Hub. Mulainya dari demo dan penawaran bersama tim kami.</div>
       </div>
 
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)">Metode pembayaran apa yang diterima?<span class="faq-chevron">▼</span></button>
-        <div class="faq-a">Kami menerima berbagai metode pembayaran melalui platform kami, termasuk:<br>• Transfer bank (BCA, BRI, BNI, Mandiri, dan lainnya) via Virtual Account<br>• QRIS<br>• Kartu kredit/debit Visa &amp; Mastercard<br>• Dompet digital<br><br>Bukti pembayaran dikirim ke email Anda setelah pembayaran berhasil.</div>
+        <div class="faq-a">Untuk TeknoMedis Care dan SiChatBot ada dua pilihan:<br>• <strong>Pembayaran online</strong> lewat Xendit: Virtual Account bank, e-wallet, atau minimarket. Lunasnya otomatis. Biaya layanannya, kalau ada, ditampilkan sebelum Anda membayar.<br>• <strong>Transfer BCA</strong> ke rekening PT Tekno Medis Solusi Digital, memakai kode unik 3 angka. Tim kami mengeceknya dulu sebelum akses aktif.<br><br>Tagihan <strong>Cekrek</strong> dibayar lewat transfer BCA dari menu Langganan (Subscription) di dalam Cekrek.<br><br>Bukti pembayaran dikirim ke email Anda setelah pembayaran kami terima.</div>
       </div>
 
       <div class="faq-item">
@@ -2758,7 +2769,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)">Bagaimana cara memperpanjang langganan?<span class="faq-chevron">▼</span></button>
-        <div class="faq-a">Perpanjangan dapat dilakukan langsung melalui Hub TeknoMedis sebelum masa berlangganan berakhir. Sistem akan mengirimkan notifikasi pengingat melalui email dan WhatsApp 7 hari sebelum jatuh tempo. Anda juga dapat mengaktifkan perpanjangan otomatis di pengaturan akun.</div>
+        <div class="faq-a">Dari dalam aplikasinya, kapan saja, tanpa kembali ke Hub: menu <strong>Berlangganan</strong> di TeknoMedis Care, atau menu <strong>Langganan</strong> di SiChatBot. Tanggal berakhirnya tampil di menu yang sama.<br><br>Sisa hari tidak hangus, karena masa yang baru ditambahkan sesudahnya. Tidak ada perpanjangan otomatis, jadi tidak ada tagihan yang ditarik tanpa sepengetahuan Anda.<br><br><strong>Cekrek</strong> ditagih setiap periode gaji, dan tagihannya dikirim ke email HR.</div>
       </div>
 
       <div class="faq-item">
@@ -2768,7 +2779,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)">Bisakah upgrade atau downgrade paket?<span class="faq-chevron">▼</span></button>
-        <div class="faq-a">Ya. Upgrade paket dapat dilakukan kapan saja dan berlaku langsung (selisih biaya disesuaikan secara pro-rata). Downgrade paket berlaku di awal periode berlangganan berikutnya. Hubungi tim kami untuk membantu proses perubahan paket.</div>
+        <div class="faq-a">Bisa, dari menu yang sama dengan perpanjangan. Pilih paket yang Anda mau, bayar sesuai harga paketnya, lalu masanya ditambahkan sesudah sisa hari yang masih berjalan. Jadi tidak ada hitungan selisih harga, dan tidak ada hari yang hangus.</div>
       </div>
 
       <div class="faq-cat">🛟 Dukungan &amp; Layanan</div>
@@ -2924,7 +2935,7 @@ const PRODUCTS = {
       'Broadcast pengingat kontrol H-3, ulang tahun, recall & PRB — status terkirim, sampai, dan dibaca per pasien',
       'Beberapa nomor WhatsApp dalam satu akun',
       'Segera hadir: balas otomatis DM Instagram & Messenger Facebook di kotak masuk yang sama',
-      'Saldo AI isi ulang via QRIS / transfer — bayar sesuai pemakaian',
+      'Saldo AI isi ulang lewat pembayaran online / transfer BCA — bayar sesuai pemakaian',
     ],
     specs: [
       {label:'Tipe', val:'SaaS Cloud'},
@@ -3151,7 +3162,7 @@ async function loadChatbotPricing(grid) {
     grid.innerHTML = cards + `
       <div style="grid-column:1/-1;background:#f0fdfa;border:1px solid #99f6e4;border-radius:16px;padding:16px 18px;font-size:14px;line-height:1.6;color:#134e4a">
         <b>Ditambah sesuai kebutuhan:</b><br>
-        • <b>Saldo AI</b> — bayar sesuai pemakaian, isi ulang mulai ${rp(d.topup_min)} lewat QRIS / transfer.<br>
+        • <b>Saldo AI</b> — bayar sesuai pemakaian, isi ulang mulai ${rp(d.topup_min)} lewat pembayaran online atau transfer BCA.<br>
         • <b>Lisensi Nomor Resmi</b> (opsional) — ${rp(d.meta_number_price)} per nomor per bulan, khusus broadcast lewat nomor resmi Meta. Biaya pesan Meta dibayar langsung ke Meta, tanpa markup dari kami. Chat pasien lewat scan QR tidak memerlukan lisensi.
       </div>`;
   } catch (e) {
@@ -3277,9 +3288,9 @@ function sjHitung() {
   if (document.getElementById('sj_belum').checked) {
     vonis.classList.add('tahan');
     _sjTeks('sj_rumus_sj', 'Menunggu klaim BPJS'); _sjTeks('sj_jasa_sj', 'Ditahan');
-    _sjTeks('sj_vonis_judul', 'Ditahan sampai klaim cair'); _sjTeks('sj_vonis_angka', 'Rp ' + _sjRp(dariTarif)); _sjTeks('sj_vonis_ket', 'per tindakan — tidak keluar dari kas sebelum klaimnya ada');
+    _sjTeks('sj_vonis_judul', 'Ditahan sampai nilai klaimnya masuk'); _sjTeks('sj_vonis_angka', 'Rp ' + _sjRp(dariTarif)); _sjTeks('sj_vonis_ket', 'per tindakan — tidak keluar dari kas sebelum klaimnya ada');
     perBulan(Math.round(dariTarif + 1e-9));
-    _sjTeks('sj_hasil_ket', 'Tanpa SiJaspel, jasa ini sudah telanjur dibayar walaupun klaimnya pending, dispute, atau ditolak. SiJaspel menahannya dan menghitung ulang begitu nilai klaimnya diunggah.');
+    _sjTeks('sj_hasil_ket', 'Nilai klaim SEP ini belum ada di file yang diunggah, jadi jasanya ditahan dulu. Begitu nilainya diunggah dan periode dihitung ulang, jasanya ikut terhitung.');
     return;
   }
   const T = _sjBulat('sj_tarif'), K = _sjBulat('sj_klaim');
@@ -3524,6 +3535,8 @@ async function loadAffiliateDashboard(e) {
   } catch (e) { console.warn('support-contact fetch failed:', e); }
 })();
 </script>
-<script src="/assets/chat/chat.js?v=1" defer></script>
+<!-- Tanpa JavaScript tombol ini membuka WhatsApp; chat.js mengubahnya jadi jendela chat. -->
+<a class="chat-apung" data-chat data-wa-link href="https://wa.me/6288211213393" target="_blank" rel="noopener"><img src="/assets/chat/cs.svg?v=2" alt="" width="64" height="64">Chat</a>
+<script src="/assets/chat/chat.js?v=2" defer></script>
 </body>
 </html>

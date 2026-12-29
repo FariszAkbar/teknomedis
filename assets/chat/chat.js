@@ -1,0 +1,123 @@
+/* Chat di teknomedis.com: penyambut menanyakan produknya, lalu menyambungkan ke CS produk itu.
+   Tombolnya tautan WhatsApp biasa; berkas ini yang mengubahnya jadi jendela chat. Kalau berkas ini gagal dimuat, tombolnya tetap ke WhatsApp.
+   Semua tulisan dari pengunjung dan dari CS dipasang sebagai teks, tidak pernah sebagai HTML. */
+(() => {
+  const A = '/assets/chat/', WA = '6288211213393', SAPA = 'Halo, selamat datang di TeknoMedis. Mau tanya soal produk apa?', SIMPAN = 'tm_chat';
+  const LINK = /(\+62 882-1121-3393)|(admin@teknomedis\.com)|((?:https?:\/\/)?(?:[a-z]+\.)?teknomedis\.com(?:\/[\w\-\/?=&#]*[\w\/])?)/g;
+  let kotak, isi, ketik, tombolKirim, pemicu, sibuk = false, st = {sid: '', isi: [], lanjut: false, petugas: ''};
+  try { const s = JSON.parse(sessionStorage.getItem(SIMPAN)); if (s && Array.isArray(s.isi)) st = s; } catch (e) { /* penyimpanan ditutup: mulai baru */ }
+  const simpan = () => { try { sessionStorage.setItem(SIMPAN, JSON.stringify(st)); } catch (e) { /* tidak apa-apa */ } };
+
+  function el(tag, kelas, teks) { const x = document.createElement(tag); if (kelas) x.className = kelas; if (teks) x.textContent = teks; return x; }
+  function bertaut(induk, teks) {
+    let i = 0;
+    for (const m of teks.matchAll(LINK)) {
+      induk.append(teks.slice(i, m.index)); i = m.index + m[0].length;
+      const a = el('a', '', m[0]); a.target = '_blank'; a.rel = 'noopener';
+      a.href = m[1] ? 'https://wa.me/' + WA : m[2] ? 'mailto:' + m[0] : m[0].startsWith('http') ? m[0] : 'https://' + m[0];
+      if (m[3] && m[3].includes('hub.') && typeof withAffiliateRef === 'function') a.href = withAffiliateRef(a.href);
+      induk.append(a);
+    }
+    induk.append(teks.slice(i)); return induk;
+  }
+  function gelembung(x) {
+    if (x.jenis === 'sambung') {
+      const s = el('div', 'tmc-sambung'), g = el('img'), t = el('span', '', 'Tersambung dengan '); g.src = A + x.logo.replace(/[^\w.-]/g, ''); g.alt = ''; t.append(el('b', '', x.nama)); s.append(g, t); return s;
+    }
+    return x.jenis === 'orang' ? el('div', 'tmc-g tmc-o', x.teks) : bertaut(el('div', 'tmc-g tmc-a'), x.teks);
+  }
+  const turun = () => { isi.scrollTop = isi.scrollHeight; };
+  function tambah(x) { st.isi.push(x); simpan(); isi.append(gelembung(x)); }
+  function buang(pilih) { isi.querySelectorAll(pilih).forEach(e => e.remove()); }
+
+  async function minta(jalur, data) {
+    const c = new AbortController(), t = setTimeout(() => c.abort(), 90000);
+    try {
+      const r = await fetch('/api/chat/' + jalur, {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(data), signal: c.signal}), d = await r.json();
+      if (!d.ok) throw new Error(d.error || 'gagal');
+      return d;
+    } catch (e) { throw new Error(e instanceof TypeError || e.name === 'AbortError' || e instanceof SyntaxError ? 'Belum terkirim. Periksa internetnya, lalu kirim lagi.' : e.message); }
+    finally { clearTimeout(t); }
+  }
+  function kerja(ya) {
+    sibuk = ya; buang('.tmc-ketik');
+    if (ya) { const k = el('div', 'tmc-g tmc-a tmc-ketik'); k.setAttribute('aria-label', 'Sedang menulis jawaban'); k.append(el('i'), el('i'), el('i')); isi.append(k); turun(); }
+    ukur();
+  }
+  async function terima(d) {
+    st.sid = d.sid; st.lanjut = d.lanjut; st.petugas = d.petugas;
+    kerja(false); d.balasan.forEach(tambah); simpan(); titip();
+    const jawab = isi.querySelectorAll('.tmc-a'), akhir = jawab[jawab.length - 1];
+    if (akhir && akhir.offsetHeight > isi.clientHeight * .7) isi.scrollTop = akhir.offsetTop - isi.offsetTop - 12; else turun();
+    if (d.lanjut) await lanjut();
+  }
+  async function lanjut() {
+    kerja(true);
+    try { await terima(await minta('lanjut', {sid: st.sid})); } catch (e) { st.lanjut = false; simpan(); galat(e); }
+  }
+  function galat(e) { kerja(false); isi.append(el('div', 'tmc-galat', e.message)); turun(); }
+  async function kirim() {
+    const t = ketik.value.trim(); if (!t || sibuk) return;
+    buang('.tmc-galat,.tmc-tombol,.tmc-titip'); ketik.value = ''; tambah({jenis: 'orang', teks: t}); st.petugas = ''; kerja(true);
+    const hal = (document.querySelector('.page.active') || {id: ''}).id.replace('page-', '');
+    try { await terima(await minta('kirim', {sid: st.sid, pesan: t, halaman: hal})); }
+    catch (e) { st.isi.pop(); simpan(); const o = isi.querySelectorAll('.tmc-o'); o[o.length - 1].remove(); if (!ketik.value) ketik.value = t; galat(e); }
+    if (matchMedia('(hover:hover)').matches) ketik.focus();
+  }
+  function ukur() { ketik.style.height = '44px'; ketik.style.height = Math.min(ketik.scrollHeight + 2, 120) + 'px'; tombolKirim.disabled = sibuk || !ketik.value.trim(); }
+
+  // Titip nama dan nomor untuk dihubungi petugas: 'isi' = formulirnya langsung tampil, 'tawar' = tombolnya dulu.
+  function titip() {
+    buang('.tmc-tombol,.tmc-titip');
+    if (st.petugas === 'tawar') { const b = el('button', 'tmc-tombol', 'Minta dihubungi petugas'); b.type = 'button'; b.onclick = () => { st.petugas = 'isi'; simpan(); titip(); turun(); isi.querySelector('.tmc-titip input').focus(); }; isi.append(b); }
+    if (st.petugas !== 'isi' || !st.sid) return;
+    const f = el('form', 'tmc-titip'), baris = (nama, tipe, isian) => { const l = el('label', '', nama), i = el('input'); i.type = tipe; Object.assign(i, isian); l.append(i); f.append(l); return i; };
+    f.noValidate = true; f.append(el('b', '', 'Mau dihubungi petugas kami?'));
+    const n = baris('Nama Anda atau nama usahanya', 'text', {maxLength: 120, autocomplete: 'name'}), w = baris('Nomor WhatsApp', 'tel', {maxLength: 20, autocomplete: 'tel', placeholder: '0812 3456 7890'});
+    const l = el('label', 'tmc-setuju'), c = el('input'); c.type = 'checkbox'; l.append(c, el('span', '', 'Saya setuju dihubungi petugas TeknoMedis lewat WhatsApp.')); f.append(l);
+    const b = el('button', '', 'Kirim'), p = el('p'); p.setAttribute('role', 'alert'); f.append(b, p);
+    const hp = [...st.isi].reverse().filter(x => x.jenis === 'orang').map(x => (x.teks.match(/(?:\+?62|0)[\s-]?8[\d\s-]{7,15}\d/) || [''])[0]).find(Boolean); if (hp) w.value = hp;
+    f.onsubmit = async e => {
+      e.preventDefault(); b.disabled = true; p.textContent = '';
+      try { const d = await minta('petugas', {sid: st.sid, nama: n.value, wa: w.value, setuju: c.checked}); st.petugas = ''; f.remove(); tambah({jenis: 'teks', teks: d.teks}); turun(); }
+      catch (x) { p.textContent = x.message; b.disabled = false; f.scrollIntoView({block: 'nearest'}); }
+    };
+    isi.append(f);
+  }
+
+  function gambar() {
+    isi.replaceChildren(gelembung({jenis: 'teks', teks: SAPA}), ...st.isi.map(gelembung)); titip(); turun();
+  }
+  function bangun() {
+    const css = el('link'); css.rel = 'stylesheet'; css.href = A + 'chat.css' + versi;
+    kotak = el('div'); kotak.id = 'tmc'; kotak.hidden = true; kotak.setAttribute('role', 'dialog'); kotak.setAttribute('aria-label', 'Chat TeknoMedis');
+    kotak.innerHTML = '<div class="tmc-kepala"><img src="' + A + 'tn.png" alt=""><div><b>TeknoMedis</b><small>Dijawab otomatis, kapan saja</small></div>'
+      + '<button type="button" class="tmc-tutup" aria-label="Tutup chat"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div>'
+      + '<div class="tmc-isi" aria-live="polite" tabindex="0" aria-label="Percakapan"></div>'
+      + '<div class="tmc-bawah"><form class="tmc-kirim"><textarea rows="1" maxlength="500" placeholder="Tulis pertanyaan..." aria-label="Tulis pertanyaan"></textarea>'
+      + '<button aria-label="Kirim"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></form>'
+      + '<p class="tmc-catatan">Jangan kirim data pasien atau kata sandi. <button type="button" aria-expanded="false">Soal data chat</button></p>'
+      + '<p class="tmc-data" hidden>Jawabannya dibuat AI, dan isi chat diproses penyedia AI yang servernya di luar Indonesia. Percakapan disimpan 30 hari supaya bisa ditindaklanjuti petugas kami, lalu terhapus otomatis. Nama dan nomor WhatsApp hanya kami simpan kalau Anda mengisinya untuk dihubungi.</p></div>';
+    isi = kotak.querySelector('.tmc-isi'); ketik = kotak.querySelector('textarea'); tombolKirim = kotak.querySelector('.tmc-kirim button');
+    kotak.querySelector('.tmc-tutup').onclick = tutup;
+    kotak.querySelector('.tmc-kirim').onsubmit = e => { e.preventDefault(); kirim(); };
+    ketik.oninput = ukur; ketik.onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); kirim(); } };
+    const b = kotak.querySelector('.tmc-catatan button'), p = kotak.querySelector('.tmc-data'); b.onclick = () => { p.hidden = !p.hidden; b.setAttribute('aria-expanded', !p.hidden); };
+    kotak.addEventListener('keydown', e => { if (e.key === 'Escape') tutup(); });
+    document.body.append(kotak);
+    return new Promise(s => { css.onload = css.onerror = s; document.head.append(css); });
+  }
+  async function buka(e) {
+    if (e) { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); pemicu = e.currentTarget; }
+    if (kotak && !kotak.hidden) return tutup();
+    if (!kotak) await bangun();
+    kotak.hidden = false; document.documentElement.classList.add('tmc-kunci'); gambar(); ukur(); ketik.focus();
+    if (st.lanjut) return lanjut();
+    if (st.isi.length) return;
+    try { const d = await (await fetch('/api/chat/status', {cache: 'no-store'})).json(); if (d.buka) return; } catch (x) { /* dianggap tutup */ }
+    isi.append(gelembung({jenis: 'teks', teks: 'Chat otomatisnya sedang tutup. Petugas kami bisa bantu lewat WhatsApp +62 882-1121-3393, Senin sampai Jumat 08.00 sampai 17.00 WIB.'})); ketik.disabled = tombolKirim.disabled = true;
+  }
+  function tutup() { kotak.hidden = true; document.documentElement.classList.remove('tmc-kunci'); if (pemicu) pemicu.focus(); }
+  const versi = new URL(document.currentScript.src).search;
+  document.querySelectorAll('[data-chat]').forEach(t => { t.addEventListener('click', buka); });
+})();

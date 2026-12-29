@@ -27,6 +27,7 @@
 .tmc-galat{align-self:center;max-width:94%;text-align:center;font-size:13.5px;color:#b91c1c}
 .tmc-tombol{align-self:flex-start;border:1px solid #0e7490;background:#fff;color:#0e7490;font-size:14px;font-weight:700;padding:10px 15px;border-radius:10px;cursor:pointer}
 .tmc-tombol:hover{background:#ecfeff}
+.tmc-ulang{align-self:center}
 .tmc-titip{align-self:stretch;background:#fff;border:1px solid #cbd5e1;border-radius:14px;padding:14px 15px 15px}
 .tmc-titip>b{display:block;font-size:14.5px;color:#0c1a2a;margin-bottom:8px}
 .tmc-titip label{display:block;font-size:13px;font-weight:600;color:#334155;margin-top:9px}

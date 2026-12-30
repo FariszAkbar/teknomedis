@@ -9,7 +9,7 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta name="theme-color" content="#0a2042">
 <title>TeknoMedis — Solusi Digital untuk Rumah Sakit & Klinik</title>
-<meta name="description" content="TeknoMedis menyediakan software profesional untuk rumah sakit, klinik, dan usaha: TeknoMedis Care, SiChatBot, dan Cekrek untuk absensi, SDM &amp; penggajian.">
+<meta name="description" content="TeknoMedis menyediakan software profesional untuk rumah sakit, klinik, dan usaha: TeknoMedis Care (aplikasi pasien &amp; dokter), SiChatBot, SiJaspel, dan Cekrek untuk absensi, SDM &amp; penggajian.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TeknoMedis">
 <meta property="og:title" content="TeknoMedis — Solusi Digital untuk Rumah Sakit &amp; Klinik">
@@ -137,33 +137,8 @@ nav.scrolled{box-shadow:0 2px 20px rgba(0,0,0,0.06)}
 .pc-coming-note{font-size:12px;color:var(--text3)}
 
 /* PRODUCT DETAIL PAGE */
-.product-page{padding:100px 0 80px;background:var(--bg2);min-height:100vh}
 .back-btn{display:inline-flex;align-items:center;gap:8px;color:var(--text2);font-size:14px;font-weight:500;cursor:pointer;border:none;background:none;font-family:inherit;padding:0;margin-bottom:32px;transition:color .2s}
 .back-btn:hover{color:var(--primary)}
-.pd-hero{background:#fff;border-radius:20px;border:1.5px solid var(--border);padding:36px;margin-bottom:28px;display:grid;grid-template-columns:auto minmax(0, 1.5fr) minmax(280px, 360px);gap:28px;align-items:start}
-.pd-icon{width:72px;height:72px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:36px;flex-shrink:0;overflow:hidden}
-.pd-title{font-size:26px;font-weight:800;color:var(--dark);margin-bottom:6px;line-height:1.2}
-.pd-subtitle{font-size:15px;color:var(--text2);line-height:1.65}
-.pd-actions{display:flex;flex-direction:column;gap:10px;min-width:180px}
-.btn-primary{background:var(--primary);color:#fff;padding:11px 22px;border-radius:10px;font-size:13.5px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:7px;transition:all .2s;border:none;cursor:pointer;font-family:inherit}
-.btn-primary:hover{background:var(--primary-dark)}
-.btn-secondary{background:#fff;color:var(--text);padding:10px 22px;border-radius:10px;font-size:13.5px;font-weight:500;border:1.5px solid var(--border);display:inline-flex;align-items:center;justify-content:center;gap:7px;transition:all .2s;cursor:pointer;font-family:inherit}
-.btn-secondary:hover{border-color:var(--primary);color:var(--primary)}
-.pd-grid{display:grid;grid-template-columns:1fr 340px;gap:20px}
-.pd-card{background:#fff;border-radius:16px;border:1.5px solid var(--border);padding:28px}
-.pd-card h4{font-size:14px;font-weight:700;color:var(--text3);text-transform:uppercase;letter-spacing:.6px;margin-bottom:18px}
-.pd-pricing{margin-top:32px;padding-top:32px;border-top:2px solid var(--border)}
-.feature-list{list-style:none;display:flex;flex-direction:column;gap:10px}
-.feature-list li{font-size:14px;color:var(--text);display:flex;align-items:flex-start;gap:10px;line-height:1.5}
-.feature-list li::before{content:'';width:17px;height:17px;border-radius:50%;background:var(--primary-light);border:2px solid var(--primary);flex-shrink:0;margin-top:1px}
-.pd-spec-row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--bg3);font-size:13.5px}
-.pd-spec-row:last-child{border-bottom:none}
-.pd-spec-label{color:var(--text2)}
-.pd-spec-val{font-weight:600;color:var(--dark)}
-.pd-action-note{font-size:12px;color:var(--text3);margin-top:6px;line-height:1.5}
-.pd-actions .btn-primary{width:100%}
-.pd-action-links{display:flex;flex-direction:column;gap:8px;margin-top:8px}
-.pd-action-links .btn-secondary{width:100%}
 
 /* FITUR */
 .features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -228,24 +203,9 @@ nav.scrolled{box-shadow:0 2px 20px rgba(0,0,0,0.06)}
 .badge-coming{background:#fffbeb;color:#b45309}
 .price-panel{animation:fadeIn .25s ease}
 @keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
-.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.price-card{background:#fff;border-radius:16px;padding:28px;border:1.5px solid var(--border);transition:all .25s;position:relative}
-.price-card:hover{transform:translateY(-3px);box-shadow:0 8px 28px rgba(0,0,0,0.07)}
-.price-card.popular{border-color:var(--primary)}
-.popular-badge{position:absolute;top:-11px;left:50%;transform:translateX(-50%);background:var(--primary);color:#fff;font-size:10px;font-weight:700;padding:3px 14px;border-radius:10px;letter-spacing:.5px;white-space:nowrap}
-.price-name{font-size:17px;font-weight:700;color:var(--dark);margin-bottom:3px}
-.price-desc{font-size:12px;color:var(--text3);margin-bottom:16px}
-.price-amount{font-size:34px;font-weight:800;color:var(--dark);line-height:1}
-.price-amount sub{font-size:14px;font-weight:500;color:var(--text2);vertical-align:baseline}
-.price-period{font-size:13px;color:var(--text3);margin:4px 0 20px}
 .price-features{list-style:none;margin-bottom:22px;display:flex;flex-direction:column;gap:8px}
 .price-features li{font-size:13px;color:var(--text);display:flex;align-items:flex-start;gap:8px}
 .price-features li::before{content:'';width:14px;height:14px;border-radius:50%;background:var(--accent);flex-shrink:0;margin-top:2px}
-.btn-price{width:100%;padding:11px;border-radius:10px;font-size:14px;font-weight:600;cursor:pointer;border:none;font-family:inherit;transition:all .2s;display:block;text-align:center}
-.btn-price-primary{background:var(--primary);color:#fff}
-.btn-price-primary:hover{background:var(--primary-dark)}
-.btn-price-outline{background:#fff;color:var(--primary);border:1.5px solid var(--primary)}
-.btn-price-outline:hover{background:var(--primary-light)}
 
 /* BUNDLE */
 .bundle-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
@@ -322,9 +282,6 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
   .steps-grid{grid-template-columns:repeat(2,1fr)}
   .hub-callout{grid-template-columns:1fr;text-align:center}
   .hub-dl{align-items:center}
-  .pd-hero{grid-template-columns:1fr;text-align:center}
-  .pd-grid{grid-template-columns:1fr}
-  .pricing-grid{grid-template-columns:1fr;max-width:380px;margin:0 auto}
   .bundle-grid{grid-template-columns:1fr}
   .product-price-tabs{grid-template-columns:repeat(2,1fr)}
   .affiliate-grid{grid-template-columns:1fr}
@@ -652,7 +609,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 .sj-cust-pita p b{color:#fff}
 .sj-cust-pita .ck-btn{flex:none}
 @media(max-width:960px){.sj-cust-grid{grid-template-columns:minmax(0,1fr)}.sj-cust-pita{flex-direction:column;align-items:stretch}}
-/* Menu atas: 4 produk — bar dilebarkan, item tambahan disembunyikan di layar sedang (15 Des 2026) */
+/* Menu atas: 5 tombol produk & harga — bar dilebarkan, item tambahan disembunyikan di layar sedang (15 Des 2026) */
 .nav-inner{max-width:1460px}
 @media(max-width:1400px){.nav-links .nav-opsional{display:none}}
 @media(max-width:1280px){.nav-links .nav-opsional2{display:none}}
@@ -737,6 +694,99 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
   .sj-dua{grid-template-columns:1fr}
   .sj-vonis b{font-size:26px}
 }
+/* ===== TeknoMedis Care (30 Des 2026): #page-care + sorotan beranda memakai kerangka ck-* Cekrek, warna toska Care; ungu = aplikasi dokter ===== */
+.cr-tema{--ck:#2ad4e6;--ck-tua:#0a6c7b;--ck-tinta:#06272f;--ck-krem:#e6f6f8;--ck-abu:#4f6469;--cr-dok:#6d28d9;--cr-dok-krem:#f3eeff}
+.cr-tema .ck-btn-utama:hover{background:#67e8f9;box-shadow:0 8px 22px rgba(42,212,230,.35)}
+.cr-tema .ck-hero{background:radial-gradient(900px 420px at 88% 8%,rgba(139,92,246,.24),transparent 60%),linear-gradient(160deg,#04181e 0%,#06343f 55%,#0a5f6d 100%)}
+.cr-tema .ck-eyebrow{color:#a5f3fc;background:rgba(42,212,230,.13);border-color:rgba(42,212,230,.35)}
+.cr-tema .ck-hero h1 span{color:#67e8f9}
+.cr-tema .ck-store a{color:#a5f3fc}
+.cr-tema .ck-store a.ck-play{color:#fff}
+.cr-tema .ck-fakta div{border-color:#b9e3e9}
+.cr-tema .ck-pita{border-color:#b9e3e9;color:#0b4a55}
+.cr-tema .ck-poin li::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230a6c7b' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+.cr-tema .ck-harga-kartu.sorot{box-shadow:0 10px 30px rgba(10,108,123,.14)}
+.cr-tema .ck-cta{background:radial-gradient(700px 300px at 50% 0%,rgba(139,92,246,.2),transparent 65%),linear-gradient(160deg,#04181e,#06343f)}
+.cr-tema .ck-cta .ck-kecil a{color:#a5f3fc}
+.cr-tema .ck-hp{border-color:#0f172a;background:#0f172a}
+#page-care .faq-q:hover,#page-care .faq-item.open .faq-q{color:var(--ck-tua)}
+#page-care .ck-subnav button:hover{background:var(--ck-krem);color:var(--ck-tua)}
+.cr-tema .ck-subnav a.cb-sub-cta:hover{background:#67e8f9}
+.nav-links button.nav-cr{color:#0a6c7b}
+.nav-links button.nav-cr:hover{color:#0a6c7b;background:#e6f6f8}
+.ck-teaser.cr-tema{background:radial-gradient(700px 320px at 90% 0%,rgba(139,92,246,.24),transparent 60%),linear-gradient(150deg,#04181e 0%,#06343f 60%,#0a5f6d 100%)}
+.ck-teaser.cr-tema .ck-baru{color:#a5f3fc;background:rgba(42,212,230,.14);border-color:rgba(42,212,230,.4)}
+.ck-teaser.cr-tema .cb-logo{margin-bottom:14px}
+/* dua HP berdampingan: pasien (toska) dan dokter (ungu) */
+.cr-dua-hp{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start;max-width:500px;margin:0 auto;width:100%}
+.cr-dua-hp > div{min-width:0}
+.cr-dua-hp > div:nth-child(2){margin-top:44px}
+.cr-pil{display:flex;align-items:center;justify-content:center;gap:7px;width:fit-content;margin:0 auto 12px;padding:5px 13px;border-radius:999px;font-size:12.5px;font-weight:700;white-space:nowrap;background:#d5f4f8;color:#075460}
+.cr-pil.dok{background:#e9defe;color:#4c1d95}
+.cr-pil svg{width:14px;height:14px;flex-shrink:0}
+.cr-teaser-hp .cr-dua-hp{max-width:400px;gap:18px}
+/* kartu layar aplikasi */
+.cr-app-kepala{display:flex;align-items:center;gap:18px;margin-bottom:26px;flex-wrap:wrap}
+.cr-app-kepala > img{width:64px;height:64px;border-radius:16px;flex-shrink:0}
+.cr-app-kepala > div{flex:1 1 380px;min-width:0}
+.cr-app-kepala .ck-tag{margin-bottom:8px}
+.cr-app-kepala .ck-desk{margin-top:6px;max-width:720px}
+.cr-play{display:inline-flex;align-items:center;gap:9px;background:#0f172a;color:#fff;padding:12px 18px;border-radius:10px;font-weight:700;font-size:14px;white-space:nowrap}
+.cr-play:hover{background:#1e293b;color:#fff}
+.cr-play svg{width:17px;height:17px}
+.cr-layar{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.cr-layar.empat{grid-template-columns:repeat(4,1fr)}
+.cr-kartu{margin:0;background:#fff;border:1px solid var(--border);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.cr-bingkai{height:340px;padding:24px 20px 0;overflow:hidden;background:linear-gradient(180deg,#d9f1f4,#eefafb)}
+.cr-bingkai .ck-hp{width:min(230px,100%);margin:0 auto;border-width:6px;border-radius:24px 24px 0 0;border-bottom:none;box-shadow:0 14px 34px rgba(6,39,47,.2)}
+.cr-kartu figcaption{padding:16px 18px 18px;font-size:13.5px;line-height:1.6;color:var(--text2)}
+.cr-kartu figcaption b{display:block;font-size:15px;color:var(--ck-tinta);margin-bottom:4px}
+.cr-dokter .cr-bingkai{background:linear-gradient(180deg,#e6dcfd,#f6f2ff)}
+.cr-dokter .ck-tag{background:var(--cr-dok-krem);color:var(--cr-dok)}
+.cr-dokter .ck-poin li::before{border-color:#c4b5fd;background-color:var(--cr-dok-krem);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236d28d9' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+.cr-poin-dua{display:grid;grid-template-columns:1fr 1fr;gap:12px 34px;margin-top:24px}
+.cr-catatan{margin-top:18px;font-size:13px;line-height:1.65;color:var(--text2)}
+/* alur konsultasi */
+.cr-alur{list-style:none;counter-reset:cr;display:flex;flex-direction:column;gap:16px}
+.cr-alur li{counter-increment:cr;position:relative;padding-left:46px;font-size:14px;line-height:1.6;color:var(--text2)}
+.cr-alur li::before{content:counter(cr);position:absolute;left:0;top:1px;width:31px;height:31px;border-radius:50%;background:var(--ck);color:var(--ck-tinta);font-size:14px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.cr-alur li b{display:block;font-size:15px;color:var(--ck-tinta)}
+/* Care atau SiChatBot */
+.cr-banding{max-width:820px;margin:0 auto;background:#fff;border:1px solid var(--border);border-radius:16px;overflow:hidden}
+.cr-banding table{width:100%;border-collapse:collapse;font-size:14px}
+.cr-banding th,.cr-banding td{padding:12px 18px;border-bottom:1px solid var(--bg3);text-align:center}
+.cr-banding th:first-child,.cr-banding td:first-child{text-align:left}
+.cr-banding thead th{font-size:14.5px;color:var(--ck-tinta);background:var(--bg2)}
+.cr-banding thead th:nth-child(2),.cr-banding td:nth-child(2){background:var(--ck-krem)}
+.cr-banding tbody tr:last-child td{border-bottom:none;font-weight:700;color:var(--ck-tinta)}
+.cr-banding svg{width:19px;height:19px;color:var(--ck-tua);vertical-align:middle}
+.cr-banding .kosong{color:#94a3b8}
+.cr-banding td small{display:block;font-weight:500;font-size:12px;color:var(--text2)}
+.cr-banding-kaki{max-width:820px;margin:16px auto 0;text-align:center;font-size:13.5px;line-height:1.65;color:var(--text2)}
+.cr-banding-kaki button{background:none;border:none;padding:0;font:inherit;font-weight:700;color:var(--ck-tua);cursor:pointer;text-decoration:underline}
+.cr-harga .ck-harga-kartu{display:flex;flex-direction:column}
+.cr-harga .ck-harga-satuan{margin-bottom:14px}
+.cr-harga .ck-poin{margin-bottom:18px}
+.cr-harga .cb-hemat{margin:0 0 14px}
+.cr-harga .ck-btn{margin-top:auto;width:100%}
+.cr-tema .ck-cta h2{line-height:1.25}
+[data-cr],.cr-utuh{white-space:nowrap}
+@media(max-width:960px){
+  .cr-layar.empat{grid-template-columns:repeat(2,1fr)}
+  .cr-poin-dua{grid-template-columns:1fr}
+}
+/* di HP kartu layar digeser ke samping, kartu berikutnya sengaja mengintip */
+@media(max-width:700px){
+  .cr-layar,.cr-layar.empat{display:flex;overflow-x:auto;gap:14px;margin:0 -24px;padding:2px 24px 14px;scroll-snap-type:x mandatory;scroll-padding:24px}
+  .cr-kartu{flex:0 0 min(76%,290px);scroll-snap-align:start}
+  .cr-dua-hp{gap:14px}
+  .cr-dua-hp > div:nth-child(2){margin-top:28px}
+  .cr-dua-hp .ck-hp{border-width:5px;border-radius:20px}
+  .cr-pil{font-size:11.5px;padding:5px 10px}
+  .cr-tema .ck-tabel td.angka{white-space:normal;width:46%}
+  .cr-play{width:100%;justify-content:center}
+  .cr-banding th,.cr-banding td{padding:11px 10px;font-size:13px}
+}
 </style>
 </head>
 <body>
@@ -749,6 +799,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
     </div>
     <div class="nav-links">
       <button onclick="showPage('home');smoothTo('produk')">Produk &amp; Harga</button>
+      <button onclick="showProductPage('care')" class="nav-cr">Care</button>
       <button onclick="showProductPage('cekrek')" class="nav-ck">Cekrek<span class="nav-ck-baru">Baru</span></button>
       <button onclick="showProductPage('chatbot')" class="nav-cb">SiChatBot</button>
       <button onclick="showProductPage('sijaspel')" class="nav-sj">SiJaspel<span class="nav-sj-baru">Baru</span></button>
@@ -834,7 +885,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
     </div>
     <div class="product-grid">
 
-      <!-- TeknoMedis Care -->
+      <!-- TeknoMedis Care — halaman produk: #page-care (teknomedis.com/#care) -->
       <div class="product-card" onclick="showProductPage('care')">
         <div class="pc-top">
           <div class="pc-icon">
@@ -843,16 +894,16 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
           <span class="product-status status-saas">Tersedia · SaaS</span>
         </div>
         <div class="pc-name">TeknoMedis Care</div>
-        <div class="pc-desc">Telemedicine SaaS — pasien booking online via aplikasi Pasien, dokter terima notif via aplikasi Dokter. Plus chatbot AI untuk customer service 24/7.</div>
+        <div class="pc-desc">Aplikasi pasien dan aplikasi dokter untuk rumah sakit &amp; klinik: booking dokter, konsultasi lewat chat, paket promo, member &amp; koin. Ditambah chatbot AI di WhatsApp yang menjawab 24 jam dan pengingat kontrol otomatis.</div>
         <div class="pc-features">
-          <span class="pc-feature-tag">Mobile app pasien & dokter</span>
-          <span class="pc-feature-tag">Booking online</span>
-          <span class="pc-feature-tag">Chat AI 24/7</span>
-          <span class="pc-feature-tag">Pengingat WhatsApp resmi</span>
+          <span class="pc-feature-tag">Aplikasi pasien &amp; dokter</span>
+          <span class="pc-feature-tag">Booking &amp; konsultasi online</span>
+          <span class="pc-feature-tag">Chatbot AI 24 jam</span>
+          <span class="pc-feature-tag">Pengingat kontrol otomatis</span>
         </div>
         <div class="pc-footer">
-          <span class="pc-cta">Lihat Detail →</span>
-          <span style="font-size:12px;color:var(--text3)">Bulanan / Tahunan</span>
+          <span class="pc-cta" style="color:#0a6c7b">Lihat Detail →</span>
+          <span style="font-size:12px;color:var(--text3)">Mulai <span class="cb-isi" data-cr="mulai">Rp 500.000</span>/bulan</span>
         </div>
       </div>
 
@@ -923,8 +974,32 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
   </div>
 </section>
 
+<!-- SOROTAN CARE (beranda, 30 Des 2026) — detail di #page-care. Gambar = layar asli kedua aplikasi, data contoh. -->
+<section id="care-sorot" style="background:var(--bg2);padding:8px 0 40px">
+  <div class="container">
+    <div class="ck-teaser cr-tema">
+      <div>
+        <div class="cb-logo"><img src="/assets/care/logo-96.png" alt="" width="48" height="48"><div><b>TeknoMedis Care</b><span>Aplikasi pasien, aplikasi dokter, dan chatbot AI</span></div></div>
+        <span class="ck-baru">Untuk RS &amp; klinik</span>
+        <h3>RS atau klinik Anda, serasa punya aplikasi sendiri</h3>
+        <p>Pasien scan QR di tempat Anda, lalu booking dokter, konsultasi lewat chat, melihat paket promo, dan mengumpulkan koin dari HP-nya. Dokter menjawab dari aplikasinya sendiri. Di WhatsApp, chatbot AI menjawab pasien 24 jam dan pengingat kontrol terkirim otomatis. Mulai <span class="cb-isi" data-cr="mulai">Rp 500.000</span> per bulan, belum termasuk Saldo AI, Saldo WA, dan nomor resmi Meta.</p>
+        <div class="ck-btns">
+          <button class="ck-btn ck-btn-utama" onclick="showProductPage('care')">Lihat TeknoMedis Care →</button>
+          <a class="ck-btn ck-btn-garis" href="https://play.google.com/store/apps/details?id=com.teknomedis.care" target="_blank" rel="noopener">Google Play</a>
+        </div>
+      </div>
+      <div class="cr-teaser-hp">
+        <div class="cr-dua-hp">
+          <div><div class="cr-pil">Pasien</div><div class="ck-hp"><img src="/assets/care/pasien-booking.jpg" alt="Aplikasi pasien TeknoMedis Care: memilih dokter untuk booking (data contoh)" width="540" height="1169" loading="lazy"></div></div>
+          <div><div class="cr-pil dok">Dokter</div><div class="ck-hp"><img src="/assets/care/dokter-konsultasi.jpg" alt="Aplikasi TeknoMedis Dokter: menjawab konsultasi pasien (data contoh)" width="540" height="1169" loading="lazy"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- SOROTAN SIJASPEL (beranda, 15 Des 2026) — detail di #page-sijaspel. Gambar = layar asli SiJaspel, RS & data fiktif. -->
-<section id="sijaspel-sorot" style="background:var(--bg2);padding:8px 0 40px">
+<section id="sijaspel-sorot" style="background:var(--bg2);padding:0 0 40px">
   <div class="container">
     <div class="ck-teaser sj-tema">
       <div>
@@ -1193,7 +1268,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
     <div class="section-head">
       <div class="section-tag">Play Store</div>
       <h2 class="section-title">Aplikasi Mobile TeknoMedis</h2>
-      <p class="section-desc">Wadah resmi download aplikasi Android TeknoMedis. Aplikasi karyawan Cekrek sudah tersedia di Google Play (pengguna iPhone memakai Web App). Aplikasi pasien &amp; dokter menyusul.</p>
+      <p class="section-desc">Aplikasi karyawan Cekrek dan aplikasi pasien TeknoMedis Care sudah tersedia di Google Play. Aplikasi dokter dibagikan oleh RS atau klinik tempat dokter praktik.</p>
     </div>
 
     <div class="app-grid">
@@ -1211,25 +1286,25 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       </div>
 
       <div class="app-card">
-        <div class="app-icon"><img src="/assets/app-tekme-pasien.png" alt="TekMe Pasien" style="width:100%;height:100%;object-fit:contain"></div>
+        <div class="app-icon" style="background:transparent"><img src="/assets/care/ikon-pasien.png" alt="TeknoMedis Care" width="192" height="192" style="width:100%;height:100%;object-fit:contain"></div>
         <div>
           <div class="app-subtitle">Pasien</div>
-          <div class="app-title">TekMe Pasien</div>
+          <div class="app-title">TeknoMedis Care</div>
         </div>
-        <div class="app-desc">Aplikasi pasien untuk cari klinik, booking layanan, chat, notifikasi jadwal, dan akses layanan TeknoMedis Care.</div>
-        <button class="store-btn pending" type="button" disabled>Google Play segera</button>
-        <div class="store-note">Disiapkan untuk link Play Store TekMe Pasien saat aplikasi sudah publish.</div>
+        <div class="app-desc">Aplikasi pasien untuk booking dokter, konsultasi lewat chat, tanya CS, melihat paket promo, serta mengumpulkan koin dan voucher.</div>
+        <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.teknomedis.care" target="_blank" rel="noopener" style="text-decoration:none;text-align:center">▶ Download di Google Play</a>
+        <div class="store-note">Resmi di Google Play Store. Paling mudah: scan poster QR di RS atau klinik Anda.</div>
       </div>
 
       <div class="app-card">
-        <div class="app-icon"><img src="/assets/app-tekme-dokter.png" alt="TekMe Dokter" style="width:100%;height:100%;object-fit:contain"></div>
+        <div class="app-icon" style="background:transparent"><img src="/assets/care/ikon-dokter.png" alt="TeknoMedis Dokter" width="192" height="192" style="width:100%;height:100%;object-fit:contain"></div>
         <div>
           <div class="app-subtitle">Dokter</div>
-          <div class="app-title">TekMe Dokter</div>
+          <div class="app-title">TeknoMedis Dokter</div>
         </div>
-        <div class="app-desc">Aplikasi dokter untuk melihat jadwal, menerima notifikasi pasien, mengelola sesi layanan, dan komunikasi klinik.</div>
-        <button class="store-btn pending" type="button" disabled>Google Play segera</button>
-        <div class="store-note">Disiapkan untuk link Play Store TekMe Dokter saat aplikasi sudah publish.</div>
+        <div class="app-desc">Aplikasi dokter untuk menjawab konsultasi pasien, melihat pasien yang booking, ulasan, dan rekap pendapatan konsultasi.</div>
+        <button class="store-btn" type="button" onclick="ckBuka('care','cr-dokter')">Lihat Aplikasi Dokter</button>
+        <div class="store-note">Untuk HP Android. Akun dan aplikasinya dibagikan admin RS atau klinik lewat Care Admin.</div>
       </div>
     </div>
   </div>
@@ -1323,7 +1398,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
           <option value="cekrek">Cekrek (Absensi, SDM &amp; Payroll)</option>
           <option value="chatbot">SiChatBot (CS AI WhatsApp)</option>
           <option value="sijaspel">SiJaspel (Jasa Pelayanan Rumah Sakit)</option>
-          <option value="care">TeknoMedis Care (Telemedicine)</option>
+          <option value="care">TeknoMedis Care (Aplikasi Pasien &amp; Dokter)</option>
           <option value="all">Bundling semua produk</option>
           <option value="konsultasi">Konsultasi umum</option>
         </select>
@@ -1345,26 +1420,347 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 
 </div><!-- end page-home -->
 
-<!-- ===== PRODUCT DETAIL PAGE ===== -->
-<div id="page-product" class="page">
-  <div class="product-page">
+<!-- ===== TeknoMedis Care (30 Des 2026): #page-care — kerangka ck-* Cekrek, warna toska Care, ungu untuk aplikasi dokter.
+     Gambar = layar asli Care dengan klinik contoh fiktif (dari Product Knowledge Care). Klaim dicek ke kode dan Product Knowledge:
+     aplikasinya SATU untuk semua faskes, jadi tulis "serasa punya aplikasi sendiri"; booking hanya umum & asuransi (BPJS lewat Mobile JKN);
+     koin baru dari konsultasi berbayar; aplikasi hanya Android. JANGAN menulis video call, masa coba, resep online, rekam medis, atau pengingat booking.
+     Harga diisi dari /api/catalog (Panel); angka di HTML = cadangan. ===== -->
+<div id="page-care" class="page cr-tema">
+
+  <section class="ck-hero" id="cr-atas">
     <div class="container">
-      <button class="back-btn" onclick="showPage('home')">
-        ← Kembali ke Semua Produk
-      </button>
-      <div id="product-detail-content"></div>
+      <button class="ck-kembali" onclick="showPage('home')">← Semua produk TeknoMedis</button>
+      <div class="ck-hero-grid">
+        <div>
+          <div class="cb-logo"><img src="/assets/care/logo-96.png" alt="" width="48" height="48"><div><b>TeknoMedis Care</b><span>Aplikasi pasien, aplikasi dokter, dan chatbot AI</span></div></div>
+          <div class="ck-eyebrow">Rumah Sakit · Klinik</div>
+          <h1>RS atau klinik Anda, <span>serasa punya aplikasi sendiri</span></h1>
+          <p class="ck-lead">Satu aplikasi untuk pasien, satu aplikasi untuk dokter, dan chatbot AI yang menjawab WhatsApp 24 jam. Pasien booking, konsultasi dengan dokter, menukar koin, sampai diingatkan jadwal kontrolnya. Petugas memantau semuanya dari satu layar.</p>
+          <div class="ck-btns">
+            <a class="ck-btn ck-btn-utama" href="https://hub.teknomedis.com?product=care" target="_blank" rel="noopener">Pilih Paket di Hub
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <button class="ck-btn ck-btn-garis" onclick="ckKe('cr-pasien')">Lihat Aplikasinya</button>
+          </div>
+          <div class="ck-store">
+            <a class="ck-play" href="https://play.google.com/store/apps/details?id=com.teknomedis.care" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5Z"/></svg>
+              Aplikasi pasien di Google Play
+            </a>
+            <span>Sudah punya akun? <a href="https://care.teknomedis.com" target="_blank" rel="noopener">Masuk Care Admin</a></span>
+            <span>Mau tanya dulu? <a data-wa-link data-wa-text="Halo TeknoMedis, saya ingin tahu lebih lanjut tentang TeknoMedis Care." href="https://wa.me/6288211213393?text=Halo%20TeknoMedis%2C%20saya%20ingin%20tahu%20lebih%20lanjut%20tentang%20TeknoMedis%20Care." target="_blank" rel="noopener">WhatsApp tim kami</a></span>
+          </div>
+          <div class="ck-trust"><span>✓ Tanpa server sendiri</span><span>✓ Pakai nomor WhatsApp yang sudah ada</span><span>✓ Tanpa biaya pemasangan</span></div>
+        </div>
+        <div>
+          <div class="cr-dua-hp">
+            <div><div class="cr-pil">Aplikasi pasien</div><div class="ck-hp"><img src="/assets/care/pasien-booking.jpg" alt="Aplikasi pasien TeknoMedis Care: memilih dokter untuk booking" width="540" height="1169" loading="lazy"></div></div>
+            <div><div class="cr-pil dok">Aplikasi dokter</div><div class="ck-hp"><img src="/assets/care/dokter-konsultasi.jpg" alt="Aplikasi TeknoMedis Dokter: menjawab konsultasi pasien" width="540" height="1169" loading="lazy"></div></div>
+          </div>
+          <div class="ck-caption" style="text-align:center">Tampilan asli kedua aplikasi · data contoh</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ck-subnav" role="navigation" aria-label="Isi halaman TeknoMedis Care">
+    <div class="ck-subnav-inner">
+      <button onclick="ckKe('cr-pasien')">Aplikasi Pasien</button>
+      <button onclick="ckKe('cr-konsul')">Konsultasi Online</button>
+      <button onclick="ckKe('cr-dokter')">Aplikasi Dokter</button>
+      <button onclick="ckKe('cr-wa')">Chatbot &amp; Pengingat</button>
+      <button onclick="ckKe('cr-lain')">Keunggulan Lain</button>
+      <button onclick="ckKe('cr-harga')">Harga</button>
+      <button onclick="ckKe('cr-faq')">FAQ</button>
+      <a class="cb-sub-cta" href="https://hub.teknomedis.com?product=care" target="_blank" rel="noopener">Pilih Paket</a>
     </div>
   </div>
 
-  <!-- CTA inside product page -->
-  <section class="cta-section" style="padding:60px 0">
+  <!-- APLIKASI PASIEN -->
+  <section id="cr-pasien">
     <div class="container">
-      <h2 style="font-size:24px">Tertarik? Hubungi Kami</h2>
-      <p>Konsultasi gratis — pemilihan paket, instalasi, dan training</p>
-      <div class="cta-btns" style="margin-top:20px">
-        <a href="https://wa.me/6288211213393?text=Halo%20TeknoMedis%2C%20saya%20tertarik%20dengan%20produk%20Anda" data-wa-link target="_blank" class="btn-wa">WhatsApp Kami</a>
-        <button onclick="document.getElementById('pd-pricing-mount')?.scrollIntoView({behavior:'smooth'})" class="btn-email">Lihat Paket</button>
+      <div class="ck-fakta">
+        <div><b>2 aplikasi Android</b><span>satu untuk pasien, satu untuk dokter</span></div>
+        <div><b>24 jam</b><span>chatbot AI menjawab pasien di WhatsApp dan di aplikasi</span></div>
+        <div><b>3 hari sebelumnya</b><span>pasien diingatkan jadwal kontrol, terkirim otomatis</span></div>
+        <div><b>Mulai <span class="cb-isi" data-cr="mulai">Rp 500.000</span></b><span>per bulan (<span class="cb-isi" data-cr="mulai-paket">paket 365 hari</span>), belum termasuk Saldo AI, Saldo WA, dan nomor resmi Meta</span></div>
       </div>
+      <div class="cr-app-kepala">
+        <img src="/assets/care/ikon-pasien.png" alt="" width="64" height="64">
+        <div>
+          <div class="ck-tag">Aplikasi pasien</div>
+          <h2 class="ck-judul">Pasien scan QR, isinya langsung RS atau klinik Anda</h2>
+          <p class="ck-desk">Tempel poster QR di pendaftaran. Sesudah discan, dokter, layanan, promo, dan artikel yang tampil di aplikasi adalah milik Anda.</p>
+        </div>
+        <a class="cr-play" href="https://play.google.com/store/apps/details?id=com.teknomedis.care" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5Z"/></svg>Google Play</a>
+      </div>
+      <div class="cr-layar">
+        <figure class="cr-kartu"><div class="cr-bingkai"><div class="ck-hp"><img src="/assets/care/pasien-booking.jpg" alt="Daftar dokter dengan jadwal berikutnya dan tombol Booking" width="540" height="1169" loading="lazy"></div></div><figcaption><b>Booking dokter</b>Pilih dokter, tanggal, dan sesi, lalu dapat kode antrean. Sesi yang penuh atau dokter yang cuti otomatis tidak bisa dipilih.</figcaption></figure>
+        <figure class="cr-kartu"><div class="cr-bingkai"><div class="ck-hp"><img src="/assets/care/pasien-konsultasi.jpg" alt="Daftar dokter yang sedang online beserta tarif konsultasinya" width="540" height="1169" loading="lazy"></div></div><figcaption><b>Konsultasi lewat chat</b>Pasien melihat dokter yang sedang online beserta tarifnya, membayar di aplikasi, lalu langsung chat dengan dokternya.</figcaption></figure>
+        <figure class="cr-kartu"><div class="cr-bingkai"><div class="ck-hp"><img src="/assets/care/pasien-chat.jpg" alt="Chat customer service yang dijawab asisten AI" width="540" height="1169" loading="lazy"></div></div><figcaption><b>Tanya CS, 24 jam</b>Jadwal dokter, tarif, dan persiapan pemeriksaan dijawab asisten AI. Petugas bisa mengambil alih kapan saja.</figcaption></figure>
+        <figure class="cr-kartu"><div class="cr-bingkai"><div class="ck-hp"><img src="/assets/care/pasien-paket.jpg" alt="Daftar layanan dan paket dengan harga promo" width="540" height="1169" loading="lazy"></div></div><figcaption><b>Layanan, paket &amp; promo</b>Paket MCU, laboratorium, dan tindakan tampil lengkap dengan harga dan label promonya. Ada juga artikel kesehatan dan pengumuman.</figcaption></figure>
+        <figure class="cr-kartu"><div class="cr-bingkai"><div class="ck-hp"><img src="/assets/care/pasien-member.jpg" alt="Halaman Member dengan tingkatan Blue, Silver, Gold, Platinum dan jumlah koin" width="540" height="1191" loading="lazy"></div></div><figcaption><b>Member &amp; koin</b>Tingkatan Blue, Silver, Gold, dan Platinum. Koin didapat dari konsultasi online berbayar, nilainya Anda yang mengatur.</figcaption></figure>
+        <figure class="cr-kartu"><div class="cr-bingkai"><div class="ck-hp"><img src="/assets/care/pasien-voucher.jpg" alt="Voucher dengan QR dan barcode untuk ditunjukkan ke kasir" width="540" height="1095" loading="lazy"></div></div><figcaption><b>Voucher untuk kasir</b>Koin ditukar jadi voucher ber-QR dan barcode. Kasir memindai atau mengetik kodenya, lalu menandainya terpakai.</figcaption></figure>
+      </div>
+      <p class="cr-catatan">Booking di aplikasi untuk pasien umum dan asuransi. Pasien BPJS tetap mengambil antrean lewat Mobile JKN, dan chatbot membantu menjelaskan rujukan serta caranya.</p>
+    </div>
+  </section>
+
+  <!-- KONSULTASI ONLINE -->
+  <section id="cr-konsul" style="background:var(--bg2)">
+    <div class="container">
+      <div class="ck-baris" style="border-top:none;padding:8px 0">
+        <div class="ck-baris-teks">
+          <div class="ck-tag">Konsultasi online</div>
+          <h3>Dijawab dokter Anda sendiri, bukan bot</h3>
+          <p class="ck-sub">Jam kosong dokter jadi layanan baru, dan pasien tidak perlu datang hanya untuk bertanya hasil pemeriksaan.</p>
+          <ol class="cr-alur">
+            <li><b>Pasien memilih dokter</b>Ada profil, nomor SIP, ulasan, dan tanda siapa yang sedang online.</li>
+            <li><b>Bayar di aplikasi</b>Tarifnya terlihat sebelum pasien membayar.</li>
+            <li><b>HP dokter berdering</b>Bunyinya khusus untuk konsultasi baru, dan berbunyi lagi tiap pesan masuk sampai dokter membalas pertama kali.</li>
+            <li><b>Chat dan kirim foto</b>Pasien bisa mengirim foto hasil lab. Waktu kurang? Dokter menambah 10, 15, atau 30 menit tanpa biaya.</li>
+            <li><b>Pasien memberi ulasan</b>Pendapatannya tercatat per transaksi dan bisa diunduh ke Excel.</li>
+          </ol>
+        </div>
+        <div>
+          <div class="cr-dua-hp">
+            <div><div class="cr-pil">Yang dilihat pasien</div><div class="ck-hp"><img src="/assets/care/pasien-konsultasi.jpg" alt="Pasien memilih dokter yang sedang online" width="540" height="1169" loading="lazy"></div></div>
+            <div><div class="cr-pil dok">Yang dilihat dokter</div><div class="ck-hp"><img src="/assets/care/dokter-chat.jpg" alt="Kotak masuk chat pasien di aplikasi dokter" width="540" height="1169" loading="lazy"></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="ck-pita">Tarif dokter dan bagian RS atau klinik <b>Anda tentukan sendiri</b>. Pasien membayar jumlah keduanya ditambah biaya platform 5%, dan bagian Anda dicairkan ke rekening Anda.</div>
+    </div>
+  </section>
+
+  <!-- APLIKASI DOKTER -->
+  <section id="cr-dokter" class="cr-dokter">
+    <div class="container">
+      <div class="cr-app-kepala">
+        <img src="/assets/care/ikon-dokter.png" alt="" width="64" height="64">
+        <div>
+          <div class="ck-tag">Aplikasi dokter</div>
+          <h2 class="ck-judul">Dokter cukup membuka satu aplikasi</h2>
+          <p class="ck-desk">Pasien, jadwal, ulasan, dan pendapatan konsultasinya ada di TeknoMedis Dokter. Nomor WhatsApp pribadi dokter tidak perlu dibagikan ke pasien.</p>
+        </div>
+      </div>
+      <div class="cr-layar empat">
+        <figure class="cr-kartu"><div class="cr-bingkai"><div class="ck-hp"><img src="/assets/care/dokter-konsultasi.jpg" alt="Percakapan dokter dengan pasien, keluhan tampil di atas" width="540" height="1169" loading="lazy"></div></div><figcaption><b>Chat pasien</b>Keluhan pasien tampil di atas percakapan. Dokter bisa mematikan terima chat saat sedang praktik.</figcaption></figure>
+        <figure class="cr-kartu"><div class="cr-bingkai"><div class="ck-hp"><img src="/assets/care/dokter-booking.jpg" alt="Daftar pasien booking hari ini dengan status check-in" width="540" height="1169" loading="lazy"></div></div><figcaption><b>Pasien booking</b>Siapa yang datang hari ini, sudah check-in atau belum, dan mana yang pasien baru.</figcaption></figure>
+        <figure class="cr-kartu"><div class="cr-bingkai"><div class="ck-hp"><img src="/assets/care/dokter-ulasan.jpg" alt="Ulasan dan persentase puas dari pasien" width="540" height="1169" loading="lazy"></div></div><figcaption><b>Ulasan</b>Persentase pasien yang puas dan komentarnya, dipisah antara chat dan booking.</figcaption></figure>
+        <figure class="cr-kartu"><div class="cr-bingkai"><div class="ck-hp"><img src="/assets/care/dokter-pendapatan.jpg" alt="Rekap pendapatan konsultasi hari ini, minggu ini, dan bulan ini" width="540" height="1169" loading="lazy"></div></div><figcaption><b>Pendapatan</b>Rekap konsultasi hari ini, minggu ini, dan bulan ini, lengkap dengan jumlah sesinya.</figcaption></figure>
+      </div>
+      <ul class="ck-poin cr-poin-dua">
+        <li><b>Hanya dokter berizin:</b> tanpa nomor STR dan SIP yang masih berlaku, dokter tidak bisa menerima konsultasi online.</li>
+        <li><b>Notifikasi tetap berbunyi</b> walaupun aplikasinya sedang ditutup.</li>
+        <li><b>Akun dokter dibuatkan admin</b> RS atau klinik, jadi hanya dokter Anda yang bisa masuk.</li>
+        <li><b>Untuk HP Android,</b> diunduh dari menu Download App di Care Admin.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CHATBOT & PENGINGAT -->
+  <section id="cr-wa" style="background:var(--bg2)">
+    <div class="container">
+      <div class="ck-head tengah">
+        <div class="ck-tag">Chatbot &amp; pengingat WhatsApp</div>
+        <h2 class="ck-judul">Pasien yang belum memasang aplikasi tetap terlayani</h2>
+        <p class="ck-desk">Mereka cukup chat ke nomor WhatsApp yang sudah biasa dipakai.</p>
+      </div>
+      <div class="ck-baris">
+        <div class="ck-baris-teks">
+          <h3>Chatbot AI menjawab, petugas tinggal memantau</h3>
+          <p class="ck-sub">Chat dari WhatsApp dan dari aplikasi masuk ke satu kotak yang sama.</p>
+          <ul class="ck-poin">
+            <li><b>Menjawab dari data Anda:</b> jadwal dan cuti dokter, tarif, layanan, lokasi, dan persiapan pemeriksaan.</li>
+            <li><b>Paham BPJS sejak awal:</b> rujukan, antrean Mobile JKN, dan faskes perujuk.</li>
+            <li><b>Pendaftaran dan ganti jadwal kontrol</b> diisi pasien lewat formulir di chat, lalu petugas yang memprosesnya.</li>
+            <li><b>Tidak tahu, tidak mengarang:</b> pertanyaan yang belum ada datanya ditawarkan ke petugas, dan HP petugas dikabari.</li>
+            <li><b>Tombol "Kurang tepat?":</b> petugas menulis jawaban yang benar sekali, bot langsung memakainya.</li>
+          </ul>
+        </div>
+        <div><div class="ck-gambar"><div class="ck-browser"><div class="ck-browser-bar"><i></i><i></i><i></i></div><img src="/assets/care/web-chat.jpg" alt="Chat Admin di Care: chat yang dijawab AI dan yang butuh admin" width="1200" height="750" loading="lazy"></div></div></div>
+      </div>
+      <div class="ck-baris balik">
+        <div class="ck-baris-teks">
+          <h3>Pasien diingatkan, lalu datang lagi</h3>
+          <p class="ck-sub">Sumbernya dari SIMRS atau cukup file Excel.</p>
+          <ul class="ck-poin">
+            <li><b>Pengingat kontrol</b> terkirim sendiri 3 hari sebelumnya, setiap pukul 09.00 WIB.</li>
+            <li><b>Recall</b> untuk pasien yang kontrolnya terlewat, follow-up sesudah kunjungan, peserta PRB, dan ucapan ulang tahun.</li>
+            <li><b>Pesan bebas:</b> dokter cuti, layanan baru, atau undangan acara, bisa ke daftar kontak dari Excel.</li>
+            <li><b>Hasilnya terlihat:</b> siapa yang menerima, membaca, dan datang kontrol.</li>
+            <li><b>Dikirim bertahap dengan jeda</b> supaya nomor lebih aman, atau lewat nomor resmi Meta khusus broadcast.</li>
+          </ul>
+        </div>
+        <div><div class="ck-gambar"><div class="ck-browser"><div class="ck-browser-bar"><i></i><i></i><i></i></div><img src="/assets/care/web-broadcast.jpg" alt="Halaman Broadcast di Care: jenis pengingat dan templat pesan" width="1200" height="750" loading="lazy"></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEUNGGULAN LAIN -->
+  <section id="cr-lain">
+    <div class="container">
+      <div class="ck-head tengah">
+        <div class="ck-tag">Keunggulan lain</div>
+        <h2 class="ck-judul">Sudah termasuk di semua paket</h2>
+        <p class="ck-desk">Paket 30, 180, dan 365 hari berisi fitur yang sama. Yang dibayar sesuai pemakaian hanya saldo dan nomor resmi Meta.</p>
+      </div>
+      <div class="ck-lain">
+        <div><b>AI Assistant</b>Ceritakan atau foto brosur, jadwal, dan daftar harga. Datanya tersusun, Anda tinggal memeriksa.</div>
+        <div><b>Sambungan SIMRS</b>Data pasien dan jadwal kontrol masuk otomatis lewat API, atau unggah file Excel. Tidak wajib.</div>
+        <div><b>Poster QR siap cetak</b>Kalimatnya bisa diubah. Pasien yang scan otomatis terhubung ke tempat Anda.</div>
+        <div><b>Promo &amp; artikel</b>Pasang banner promo, artikel kesehatan, dan pengumuman yang tampil di HP pasien.</div>
+        <div><b>Rapor mingguan</b>Ringkasan 7 hari dikirim ke WhatsApp petugas dan email admin setiap Senin pagi.</div>
+        <div><b>Dashboard</b>Yang perlu dibereskan hari ini tampil paling atas, lengkap dengan tombolnya.</div>
+        <div><b>Survei pasien</b>Dari mana pasien mengenal Anda dan seberapa puas, lengkap dengan rekapnya.</div>
+        <div><b>Uji Bot</b>Coba dulu jawaban bot sebelum dipakai pasien. Tidak ada pesan yang terkirim.</div>
+        <div><b>Bahasa sehari-hari</b>Bot memahami sapaan dan kata umum bahasa Jawa dan Sunda.</div>
+        <div><b>Saran jam datang</b>Diatur per dokter, supaya pasien tidak menunggu terlalu lama.</div>
+        <div><b>Panduan di dalam aplikasi</b>Menunjukkan langkah yang belum beres, dengan tombol Tanya di setiap halaman.</div>
+        <div><b>Beberapa nomor WhatsApp</b>Dua nomor untuk chat pasien, ditambah dua nomor khusus broadcast.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEAMANAN -->
+  <section id="cr-aman" style="background:var(--bg2)">
+    <div class="container">
+      <div class="ck-head tengah">
+        <div class="ck-tag">Keselamatan &amp; data pasien</div>
+        <h2 class="ck-judul">Dibuat untuk layanan kesehatan</h2>
+      </div>
+      <div class="ck-grid3">
+        <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div><h4>Gawat darurat ke UGD</h4><p>Keluhan dengan tanda gawat darurat langsung diarahkan ke UGD. Bot tidak mendiagnosis dan tidak menyebut obat.</p></div>
+        <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><h4>Data setiap faskes terpisah</h4><p>RS atau klinik lain tidak bisa melihat pasien Anda. Datanya disimpan di Indonesia dan tidak dijual.</p></div>
+        <div class="ck-kartu"><div class="ck-ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg></div><h4>Ada perjanjian datanya</h4><p>Perjanjian Pemrosesan Data disetujui di aplikasi dan bisa diunduh. Isi chat pasien dihapus otomatis sesudah 30 hari.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARE ATAU SICHATBOT -->
+  <section id="cr-banding">
+    <div class="container">
+      <div class="ck-head tengah">
+        <div class="ck-tag">Pilih yang mana?</div>
+        <h2 class="ck-judul">TeknoMedis Care atau SiChatBot</h2>
+        <p class="ck-desk">Keduanya menjawab pasien di WhatsApp. Care menambahkan aplikasi untuk pasien dan dokter.</p>
+      </div>
+      <div class="cr-banding">
+        <table>
+          <thead><tr><th scope="col">Yang Anda dapat</th><th scope="col">Care</th><th scope="col">SiChatBot</th></tr></thead>
+          <tbody>
+            <tr><td>Chatbot AI WhatsApp 24 jam</td><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Ada"><path d="M20 6 9 17l-5-5"/></svg></td><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Ada"><path d="M20 6 9 17l-5-5"/></svg></td></tr>
+            <tr><td>Pengingat kontrol &amp; broadcast</td><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Ada"><path d="M20 6 9 17l-5-5"/></svg></td><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Ada"><path d="M20 6 9 17l-5-5"/></svg></td></tr>
+            <tr><td>Pendaftaran &amp; ganti jadwal lewat chat</td><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Ada"><path d="M20 6 9 17l-5-5"/></svg></td><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Ada"><path d="M20 6 9 17l-5-5"/></svg></td></tr>
+            <tr><td>Aplikasi pasien &amp; aplikasi dokter</td><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Ada"><path d="M20 6 9 17l-5-5"/></svg></td><td><span class="kosong" role="img" aria-label="Tidak ada">–</span></td></tr>
+            <tr><td>Booking dokter dengan kode antrean</td><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Ada"><path d="M20 6 9 17l-5-5"/></svg></td><td><span class="kosong" role="img" aria-label="Tidak ada">–</span></td></tr>
+            <tr><td>Konsultasi online berbayar</td><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Ada"><path d="M20 6 9 17l-5-5"/></svg></td><td><span class="kosong" role="img" aria-label="Tidak ada">–</span></td></tr>
+            <tr><td>Paket, promo &amp; artikel di HP pasien</td><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Ada"><path d="M20 6 9 17l-5-5"/></svg></td><td><span class="kosong" role="img" aria-label="Tidak ada">–</span></td></tr>
+            <tr><td>Member, koin &amp; voucher</td><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Ada"><path d="M20 6 9 17l-5-5"/></svg></td><td><span class="kosong" role="img" aria-label="Tidak ada">–</span></td></tr>
+            <tr><td>Langganan per bulan<small>belum termasuk saldo dan nomor resmi Meta</small></td><td>mulai <span class="cb-isi" data-cr="mulai">Rp 500.000</span></td><td>mulai <span class="cb-isi" data-cb="mulai">Rp 291.667</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="cr-banding-kaki">Hanya butuh balasan chat pasien? SiChatBot sudah cukup. <button type="button" onclick="showProductPage('chatbot')">Lihat SiChatBot</button></p>
+    </div>
+  </section>
+
+  <!-- HARGA -->
+  <section id="cr-harga" style="background:var(--bg2)">
+    <div class="container">
+      <div class="ck-head tengah">
+        <div class="ck-tag">Harga</div>
+        <h2 class="ck-judul">Fiturnya sama di setiap paket</h2>
+        <p class="ck-desk">Bedanya lama langganan, jumlah akun staf, dan bonusnya. Harga <b>belum termasuk Saldo AI, Saldo WA, dan nomor resmi Meta</b>. Tanpa biaya pemasangan.</p>
+      </div>
+      <div class="ck-harga cr-harga" id="cr-harga-grid">
+        <div class="ck-harga-kartu"><div class="ck-harga-nama">30 hari</div><div class="ck-harga-angka">Rp 600.000</div><div class="ck-harga-satuan">untuk 30 hari</div><ul class="ck-poin kecil"><li>5 akun staf</li></ul><a class="ck-btn ck-btn-terang" href="https://hub.teknomedis.com?product=care&amp;paket=Premium" target="_blank" rel="noopener">Pilih paket</a></div>
+        <div class="ck-harga-kartu"><div class="ck-harga-nama">180 hari</div><div class="ck-harga-angka">Rp 540.000</div><div class="ck-harga-satuan">per bulan · Rp 3.240.000 untuk 180 hari</div><div class="cb-hemat">Hemat 10%</div><ul class="ck-poin kecil"><li>10 akun staf</li><li>Bonus Saldo AI Rp 100.000 untuk langganan pertama</li></ul><a class="ck-btn ck-btn-terang" href="https://hub.teknomedis.com?product=care&amp;paket=Premium%20180" target="_blank" rel="noopener">Pilih paket</a></div>
+        <div class="ck-harga-kartu sorot"><div class="ck-label-sorot">PALING HEMAT</div><div class="ck-harga-nama">365 hari</div><div class="ck-harga-angka">Rp 500.000</div><div class="ck-harga-satuan">per bulan · Rp 6.000.000 untuk 365 hari</div><div class="cb-hemat">Hemat 18%</div><ul class="ck-poin kecil"><li>15 akun staf</li><li>Bonus Saldo AI Rp 100.000 untuk langganan pertama</li></ul><a class="ck-btn ck-btn-utama" href="https://hub.teknomedis.com?product=care&amp;paket=Premium-Yearly" target="_blank" rel="noopener">Pilih paket</a></div>
+      </div>
+      <div class="ck-dua">
+        <div class="ck-panel">
+          <h4>Belum termasuk di harga langganan</h4>
+          <table class="ck-tabel">
+            <tr><td>Saldo AI: balasan bot<span class="rumus">contoh 1.000 balasan = ± Rp 85.000</span></td><td class="angka">umumnya <span style="white-space:nowrap">Rp 75–90</span> / balasan</td></tr>
+            <tr><td>Saldo AI: AI Assistant &amp; baca foto<span class="rumus">dipotong tiap dipakai</span></td><td class="angka">sesuai pemakaian</td></tr>
+            <tr><td>Saldo WA: broadcast lewat scan QR<span class="rumus">balasan chat tidak dipotong</span></td><td class="angka">Rp 25 / pesan</td></tr>
+            <tr><td>Nomor resmi Meta, tidak wajib<span class="rumus">khusus broadcast, ditambah biaya pesan Meta</span></td><td class="angka">Rp 100.000 / nomor / bulan</td></tr>
+          </table>
+        </div>
+        <div class="ck-panel">
+          <h4>Ketentuan pembayaran</h4>
+          <ul class="ck-poin kecil">
+            <li>Bayar lewat <b>payment gateway Xendit</b> (lunas otomatis) atau <b>transfer BCA</b>.</li>
+            <li><b>Perpanjang atau ganti paket</b> kapan saja dari menu Berlangganan di Care. Sisa hari tidak hangus.</li>
+            <li>Tidak ada perpanjangan otomatis, jadi tidak ada tagihan yang ditarik diam-diam.</li>
+            <li>Saldo AI habis? Bot berhenti membalas, tetapi chat tetap masuk dan bisa dibalas petugas.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARA MULAI -->
+  <section id="cr-mulai">
+    <div class="container">
+      <div class="ck-head tengah">
+        <div class="ck-tag">Cara mulai</div>
+        <h2 class="ck-judul">Empat langkah sampai pasien memakainya</h2>
+        <p class="ck-desk">Kalau data dokter, jadwal, dan tarifnya sudah siap, biasanya selesai dalam sehari.</p>
+      </div>
+      <div class="ck-langkah">
+        <div><h4>Pilih paket di Hub</h4><p>Buka <a href="https://hub.teknomedis.com?product=care" target="_blank" rel="noopener" style="color:var(--ck-tua);font-weight:600">hub.teknomedis.com</a>, pilih paket, lalu bayar. User ID dan password dikirim ke email.</p></div>
+        <div><h4>Isi data Anda</h4><p>Dokter, jadwal, layanan, dan tarif. Cukup bercerita atau memfoto brosur ke AI Assistant.</p></div>
+        <div><h4>Sambungkan WhatsApp</h4><p>Scan QR dari HP pendaftaran, isi Saldo AI, coba di Uji Bot, lalu nyalakan chatbot-nya.</p></div>
+        <div><h4>Tempel poster QR</h4><p>Pasien scan dan memasang aplikasinya. Dokter masuk ke TeknoMedis Dokter dengan akun dari admin.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ CARE -->
+  <section id="cr-faq" style="background:var(--bg2)">
+    <div class="container">
+      <div class="ck-head tengah">
+        <div class="ck-tag">Tanya jawab</div>
+        <h2 class="ck-judul">Pertanyaan tentang TeknoMedis Care</h2>
+      </div>
+      <div class="ck-faq">
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Apakah aplikasinya memakai nama RS atau klinik kami?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Di Google Play namanya TeknoMedis Care, satu aplikasi untuk semua RS dan klinik. Sesudah pasien scan QR Anda, yang tampil di dalamnya adalah tempat Anda: nama, dokter, layanan, promo, dan artikelnya. Aplikasi terpisah dengan nama sendiri tidak termasuk dalam paket.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Bisa dipakai di iPhone?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Aplikasi pasien dan dokter saat ini hanya untuk Android. Pasien pengguna iPhone tetap bisa bertanya dan mendaftar lewat WhatsApp Anda, dan Care Admin bisa dibuka di browser apa saja.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Bagaimana kalau pasien tidak mau memasang aplikasi?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Tidak masalah. Pasien tetap bisa bertanya, mendaftar, dan menerima pengingat lewat WhatsApp. Pendaftaran di loket juga berjalan seperti biasa.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Pasien BPJS bisa booking di aplikasi?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Booking di aplikasi untuk pasien umum dan asuransi. Pasien BPJS tetap mengambil antrean lewat Mobile JKN. Untuk ganti jadwal kontrol, pasien BPJS bisa mengisi formulir di chat, lalu petugas Anda yang memprosesnya.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Apakah konsultasinya bisa video call?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Belum. Konsultasi online saat ini lewat chat, dan pasien maupun dokter bisa mengirim foto.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Berapa yang diterima dokter dan RS dari konsultasi online?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Tarif dokter dan bagian RS atau klinik Anda tentukan sendiri. Pasien membayar jumlah keduanya ditambah biaya platform 5%. Contoh: tarif dokter Rp 50.000 dan bagian RS Rp 25.000, pasien membayar Rp 78.750. Bagian Anda dicairkan ke rekening RS atau klinik, lalu dibagi ke dokter sesuai aturan di tempat Anda.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Harus tersambung ke SIMRS?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Tidak wajib. Pengingat kontrol sudah bisa berjalan dari file Excel hasil ekspor SIMRS. Kalau ingin otomatis setiap hari, tim IT atau vendor SIMRS menyambungkannya lewat API, dan panduannya kami sediakan. Care bukan rekam medis elektronik dan tidak menggantikan SIMRS Anda.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Ada masa coba gratis?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Tidak ada, tetapi tim kami bisa menunjukkan cara kerjanya lewat demo dengan contoh alur di tempat Anda. Kalau cocok, Anda bisa mulai dari paket 30 hari. <a data-wa-link data-wa-text="Halo TeknoMedis, saya ingin melihat demo TeknoMedis Care." href="https://wa.me/6288211213393?text=Halo%20TeknoMedis%2C%20saya%20ingin%20melihat%20demo%20TeknoMedis%20Care." target="_blank" rel="noopener" style="color:var(--ck-tua);font-weight:600">Minta demo lewat WhatsApp</a>.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Bagaimana dengan data pasien?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Data milik Anda dan terpisah dari RS atau klinik lain, disimpan di server di Indonesia. Untuk menyusun balasan, isi pesan pasien diproses penyedia layanan AI yang servernya di luar Indonesia; nama dan nomor rekam medis dari data Anda tidak ikut dikirim, tetapi yang ditulis pasien sendiri di chat ikut terbaca. Datanya tidak dipakai untuk melatih AI. Asisten AI bisa dimatikan kapan saja.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Bagaimana kalau langganan habis?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Layanan terkunci sementara: bot dan broadcast berhenti, dan tempat Anda tidak muncul di pencarian aplikasi pasien. Begitu diperpanjang, semuanya langsung aktif lagi. Kalau berhenti, salinan data bisa diminta dalam 30 hari sesudah layanan berakhir, lalu datanya dihapus.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="ck-cta" id="cr-kontak">
+    <div class="container">
+      <h2>Pasien pulang, RS dan klinik Anda tetap di <span class="cr-utuh">HP-nya</span></h2>
+      <p>Pilih paket di Hub, atau minta tim kami menunjukkan aplikasinya dulu.</p>
+      <div class="ck-btns">
+        <a class="ck-btn ck-btn-utama" href="https://hub.teknomedis.com?product=care" target="_blank" rel="noopener">Pilih Paket di Hub</a>
+        <a class="ck-btn ck-btn-garis" data-wa-link data-wa-text="Halo TeknoMedis, saya ingin melihat demo TeknoMedis Care." href="https://wa.me/6288211213393?text=Halo%20TeknoMedis%2C%20saya%20ingin%20melihat%20demo%20TeknoMedis%20Care." target="_blank" rel="noopener">Minta Demo</a>
+        <button class="ck-btn ck-btn-garis" onclick="ckKeFormulir('care')">Isi Formulir Konsultasi</button>
+      </div>
+      <div class="ck-kecil">Sudah punya akun? Masuk: <a href="https://care.teknomedis.com" target="_blank" rel="noopener">care.teknomedis.com</a></div>
     </div>
   </section>
 </div>
@@ -2891,6 +3287,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       </div>
       <div class="footer-links">
         <button onclick="showPage('home');smoothTo('produk')">Produk &amp; Harga</button>
+        <button onclick="showProductPage('care')">TeknoMedis Care</button>
         <button onclick="showProductPage('cekrek')">Cekrek</button>
         <button onclick="showProductPage('chatbot')">SiChatBot</button>
         <button onclick="showProductPage('sijaspel')">SiJaspel</button>
@@ -2953,86 +3350,6 @@ document.addEventListener('DOMContentLoaded', () => {
   if (codeInput && AFF_REF) codeInput.value = AFF_REF;
 });
 
-const PRODUCTS = {
-  care: {
-    icon: '<img src="/assets/logo-care.png" alt="TeknoMedis Care" style="width:100%;height:100%;object-fit:contain">',
-    iconBg: 'transparent',
-    status: 'Tersedia · SaaS',
-    statusClass: 'status-saas',
-    name: 'TeknoMedis Care',
-    tagline: 'Telemedicine SaaS — Aplikasi Pasien + Aplikasi Dokter',
-    desc: 'Platform telemedicine cloud — pasien booking online via aplikasi Pasien, dokter terima notifikasi via aplikasi Dokter. Plus chatbot AI 24/7 untuk customer service via WhatsApp. Aktivasi otomatis begitu pembayaran terkonfirmasi — klinik bisa dipakai hari itu juga.',
-    features: [
-      'Aktivasi otomatis — akun klinik siap beberapa menit setelah bayar',
-      'Aplikasi Pasien (Android) — booking, chat, scan QR klinik',
-      'Aplikasi Dokter (Android) — schedule, notif, chat pasien',
-      'Multi-tenant: pasien bisa cari klinik via QR / search / GPS terdekat',
-      'Booking online layanan klinik (offline visit + telemedicine)',
-      'Chat AI customer service 24/7 — WhatsApp klinik + chat in-app aplikasi Pasien',
-      'Knowledge base + FAQ chatbot per klinik',
-      'Take-over manual chat oleh staff klinik',
-      'Broadcast reminder kontrol otomatis (H-3) + recall pasien lama',
-      'Integrasi SIMRS klinik (opsional) — data kunjungan otomatis',
-      'Push notification real-time (FCM)',
-      'Branding klinik: logo, warna, koordinat GPS, jam operasional',
-      'Multi-tenant cloud — auto-provision setelah bayar',
-      'Magic-link login (1 klik dari email)',
-    ],
-    specs: [
-      {label:'Tipe', val:'SaaS Cloud'},
-      {label:'Database', val:'Server TeknoMedis'},
-      {label:'Platform', val:'Web admin + aplikasi mobile'},
-      {label:'Mobile App', val:'Aplikasi Pasien + Aplikasi Dokter'},
-      {label:'Internet', val:'Diperlukan'},
-      {label:'Provision', val:'Auto 60 detik'},
-    ],
-    loginUrl: 'https://care.teknomedis.com',
-    loginLabel: 'Login Admin Care',
-    appTarget: 'playstore',
-    priceNote: 'Paket 1, 6 & 12 bulan · 🎁 Paket 6 & 12 bulan gratis saldo AI Rp100.000',
-    color: '#0d7a8a',
-  },
-  chatbot: {
-    icon: '<img src="/assets/logo-chatbot.png?v=3" alt="SiChatBot" style="width:100%;height:100%;object-fit:contain">',
-    iconBg: 'transparent',
-    status: 'Baru · SaaS',
-    statusClass: 'status-new',
-    name: 'SiChatBot',
-    tagline: 'Customer Service AI WhatsApp untuk Klinik & Rumah Sakit',
-    desc: 'Chatbot AI yang membalas pasien di WhatsApp 24 jam — jadwal dokter, tarif, layanan, prosedur BPJS, dan persiapan pemeriksaan — dari data faskes Anda sendiri. Pertanyaan yang perlu manusia ditawarkan ke admin, tanda gawat darurat langsung diarahkan ke IGD. Daftar sendiri, aktif hari itu juga.',
-    features: [
-      'Balas pasien 24/7 di WhatsApp dari data dokter, jadwal praktik, tarif & layanan faskes Anda',
-      'Paham BPJS: rujukan, antrean Mobile JKN, UGD tanpa rujukan — pasien BPJS diarahkan ke jalur resminya',
-      'Penjaga keselamatan: tanda gawat darurat langsung ke IGD, tanpa diagnosis dan tanpa menyebut obat',
-      'Paket Bawaan TeknoMedis — prosedur BPJS, kebijakan standar & persiapan pemeriksaan siap pakai',
-      'Form pendaftaran (umum & asuransi) dan ganti jadwal kontrol masuk ke menu Permintaan Pasien',
-      'Bot menawarkan admin saat tidak yakin; admin ambil alih chat dari Inbox atau langsung dari HP',
-      'Hubungkan nomor WhatsApp yang sudah ada lewat scan QR — nomornya tetap bisa dipakai di HP',
-      'Nomor resmi Meta khusus broadcast (opsional) lewat TeknoMedis sebagai Tech Provider — biaya pesan Meta tanpa markup',
-      'AI Assistant menyusun knowledge dari cerita Anda; impor tarif & layanan dari Excel',
-      'Uji Bot sebelum tayang + tombol "Kurang tepat?" untuk mengoreksi jawaban',
-      'Broadcast pengingat kontrol H-3, ulang tahun, recall & PRB — status terkirim, sampai, dan dibaca per pasien',
-      'Beberapa nomor WhatsApp dalam satu akun',
-      'Segera hadir: balas otomatis DM Instagram & Messenger Facebook di kotak masuk yang sama',
-      'Saldo AI isi ulang lewat pembayaran online / transfer BCA — bayar sesuai pemakaian',
-    ],
-    specs: [
-      {label:'Tipe', val:'SaaS Cloud'},
-      {label:'Bidang', val:'Klinik & rumah sakit'},
-      {label:'Kanal', val:'Chat: WhatsApp scan QR · Broadcast: scan QR / resmi Meta · IG & FB segera hadir'},
-      {label:'Platform', val:'Web — desktop & HP'},
-      {label:'Biaya AI', val:'Saldo isi ulang, per balasan'},
-      {label:'Aktivasi', val:'Daftar sendiri, hitungan menit'},
-    ],
-    loginUrl: 'https://chatbot.teknomedis.com/masuk',
-    loginLabel: 'Masuk SiChatBot',
-    hubLabel: '🌐 Daftar via Hub TeknoMedis',
-    hubNote: 'Pilih paket SiChatBot di Hub → bayar → User ID &amp; password dikirim ke email → isi Saldo AI → hubungkan WhatsApp.',
-    priceNote: 'Langganan bulanan + saldo AI',
-    color: '#0891b2',
-  },
-};
-
 // SPA routing
 function showPage(page) {
   document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
@@ -3042,9 +3359,9 @@ function showPage(page) {
   if (page === 'chatbot') cbMuatHarga();
 }
 
-// Halaman produk yang punya alamat sendiri: teknomedis.com/#cekrek, /#chatbot, /#sijaspel (juga ?produk=…)
+// Halaman produk yang punya alamat sendiri: teknomedis.com/#care, /#cekrek, /#chatbot, /#sijaspel (juga ?produk=…)
 // — bisa dibagikan & dibuka langsung.
-const HALAMAN_BERALAMAT = ['cekrek', 'chatbot', 'sijaspel'];
+const HALAMAN_BERALAMAT = ['care', 'cekrek', 'chatbot', 'sijaspel'];
 function _ckAlamat(page) {
   try {
     const u = new URL(location.href);
@@ -3088,177 +3405,8 @@ function showProductPage(code) {
   if (code === 'chatbot') { showPage('chatbot'); return; }
   // SiJaspel = halaman statis sendiri (#page-sijaspel, 15 Des 2026).
   if (code === 'sijaspel' || code === 'jaspel') { showPage('sijaspel'); return; }
-  const p = PRODUCTS[code];
-  if (!p) return;
-
-  const featuresHtml = p.features.map(f => `<li>${f}</li>`).join('');
-  const specsHtml = p.specs.map(s =>
-    `<div class="pd-spec-row"><span class="pd-spec-label">${s.label}</span><span class="pd-spec-val">${s.val}</span></div>`
-  ).join('');
-
-  const secondaryActions = [];
-  if (p.loginUrl) {
-    secondaryActions.push(`<a href="${p.loginUrl}" target="_blank" class="btn-secondary">${p.loginLabel || 'Login Aplikasi'}</a>`);
-  }
-  if (p.appTarget) {
-    secondaryActions.push(`<button onclick="showPage('home');setTimeout(()=>smoothTo('${p.appTarget}'),100)" class="btn-secondary">Lihat Aplikasi Mobile</button>`);
-  }
-  secondaryActions.push(`<button onclick="showPage('home');setTimeout(()=>smoothTo('cara-pakai'),100)" class="btn-secondary">Panduan 3 Langkah</button>`);
-
-  const actionsHtml = `
-    <a href="https://hub.teknomedis.com?product=${encodeURIComponent(code)}" target="_blank" class="btn-primary" style="background:${p.color}">
-      ${p.hubLabel || '🌐 Beli via Hub TeknoMedis'}
-    </a>
-    <div class="pd-action-note">
-      ${p.hubNote || `Pilih ${p.name} di Hub → pilih paket → bayar → akses/license dikirim otomatis sesuai tipe produk.`}
-    </div>
-    <div class="pd-action-links">${secondaryActions.join('')}</div>
-  `;
-
-  // Pricing inline diagregate di section pd-pricing (di-render dibawah).
-  // Tidak ada lagi button "Lihat Harga" karena udah inline di detail page.
-
-  document.getElementById('product-detail-content').innerHTML = `
-    <div class="pd-hero">
-      <div class="pd-icon" style="background:${p.iconBg}">${p.icon}</div>
-      <div>
-        <span class="product-status ${p.statusClass}" style="margin-bottom:10px;display:inline-block">${p.status}</span>
-        <div class="pd-title">${p.name}</div>
-        <div style="font-size:14px;font-weight:600;color:${p.color};margin-bottom:10px">${p.tagline}</div>
-        <div class="pd-subtitle">${p.desc}</div>
-      </div>
-      <div class="pd-actions">${actionsHtml}</div>
-    </div>
-
-    <div class="pd-grid">
-      <div class="pd-card">
-        <h4>Fitur Lengkap</h4>
-        <ul class="feature-list">${featuresHtml}</ul>
-      </div>
-      <div>
-        <div class="pd-card" style="margin-bottom:16px">
-          <h4>Spesifikasi</h4>
-          ${specsHtml}
-        </div>
-      </div>
-    </div>
-
-    <div id="pd-pricing-mount" class="pd-pricing">
-      <h3 style="margin-bottom:18px;font-size:22px;font-weight:800;color:var(--dark)">Paket Harga ${p.name}</h3>
-      <div id="pd-pricing-grid" class="pricing-grid">
-        <div style="grid-column:1/-1;text-align:center;color:var(--text3);padding:40px">⏳ Memuat harga...</div>
-      </div>
-    </div>
-  `;
-
-  showPage('product');
-  updateAffiliateHubLinks(document.getElementById('product-detail-content'));
-  loadProductPricing(code);  // dynamic fetch dari license-server (single source)
-}
-
-// Format harga: 600000 -> "600<sub>rb</sub>", 3240000 -> "3,24<sub>jt</sub>"
-function _formatPrice(rp) {
-  if (rp >= 1_000_000) {
-    return `${(rp / 1_000_000).toLocaleString('id-ID', { maximumFractionDigits: 2 })}<sub>jt</sub>`;
-  }
-  if (rp >= 1_000) {
-    return `${Math.round(rp / 1_000)}<sub>rb</sub>`;
-  }
-  return rp;
-}
-
-// Dynamic pricing dari license-server /api/catalog (proxied via /api/license-catalog)
-// Source of truth tunggal — admin ubah pricing.json -> landing auto-update.
-async function loadProductPricing(code) {
-  const grid = document.getElementById('pd-pricing-grid');
-  if (!grid) return;
-
-  // SiChatBot: harga langsung dari SiChatBot (Panel → SiChatBot → Harga & Diskon)
-  if (code === 'chatbot') {
-    loadChatbotPricing(grid);
-    return;
-  }
-
-  try {
-    // Production: nginx route /api/catalog ke license-server.
-    // Local dev tanpa nginx: fallback ke /api/license-catalog proxy landing.
-    let res = await fetch('/api/catalog');
-    if (!res.ok) res = await fetch('/api/license-catalog');
-    const data = await res.json();
-    const products = data.products || [];
-    const prod = products.find(p => p.code === code);
-    if (!prod || !prod.packages || !prod.packages.length) {
-      grid.innerHTML = '<div style="grid-column:1/-1;text-align:center;color:var(--text3);padding:30px">Pricing belum tersedia. Hubungi sales.</div>';
-      return;
-    }
-
-    // Sort by price ascending. POPULER = paket termurah ke-2 atau yang plan='pro'.
-    const pkgs = [...prod.packages].sort((a, b) => (a.price || 0) - (b.price || 0));
-    const popularIdx = pkgs.findIndex(p => p.plan === 'pro');
-
-    // Label kontekstual per produk
-    const unitLabel = (
-      code === 'care' ? 'staf klinik' :
-      'pengguna'
-    );
-
-    grid.innerHTML = pkgs.map((p, i) => {
-      const popular = i === (popularIdx >= 0 ? popularIdx : Math.min(1, pkgs.length - 1));
-      const userLabel = p.users >= 999 ? `Unlimited ${unitLabel}` : `Maks ${p.users} ${unitLabel}`;
-      const hubUrl = withAffiliateRef(`https://hub.teknomedis.com?product=${encodeURIComponent(code)}&paket=${encodeURIComponent(p.id)}`);
-      return `
-        <div class="price-card${popular ? ' popular' : ''}">
-          ${popular ? '<div class="popular-badge">POPULER</div>' : ''}
-          <div class="price-name">${p.name}</div>
-          <div class="price-desc">${userLabel}</div>
-          <div class="price-amount">${_formatPrice(p.price)}</div>
-          <div class="price-period">${p.days >= 365 ? 'per tahun' : `per ${p.days} hari`}</div>
-          <a href="${hubUrl}" target="_blank" class="btn-price ${popular ? 'btn-price-primary' : 'btn-price-outline'}">Beli via Hub</a>
-        </div>
-      `;
-    }).join('') + (code === 'care' ? `
-      <div style="grid-column:1/-1;background:#fffbeb;border:1px solid #fcd34d;border-radius:16px;padding:16px 18px;font-size:14px;line-height:1.6;color:#78350f">
-        <b>Belum termasuk di harga langganan, dibayar terpisah:</b><br>
-        • <b>Saldo AI</b> — dipotong tiap AI dipakai, umumnya Rp 75 sampai Rp 90 per balasan bot.<br>
-        • <b>Saldo WA</b> — dipotong tiap pesan broadcast lewat nomor scan QR.<br>
-        • <b>Nomor resmi Meta</b> (opsional, khusus broadcast) — lisensi per nomor per bulan, ditambah biaya pesan Meta.
-      </div>` : '');
-  } catch (e) {
-    grid.innerHTML = '<div style="grid-column:1/-1;text-align:center;color:var(--error)">⚠️ Gagal load pricing. Silakan refresh.</div>';
-  }
-}
-
-async function loadChatbotPricing(grid) {
-  const base = 'https://chatbot.teknomedis.com';
-  const hub = withAffiliateRef('https://hub.teknomedis.com?product=chatbot');
-  const rp = (n) => 'Rp' + Math.round(n || 0).toLocaleString('id-ID');
-  grid.style.gridTemplateColumns = 'repeat(auto-fit,minmax(200px,1fr))';
-  try {
-    const d = await (await fetch(base + '/api/public/pricing')).json();
-    const subs = (d.subscription || []).slice().sort((a, b) => a.months - b.months);
-    if (!subs.length) throw new Error('kosong');
-    const best = subs.reduce((a, b) => (b.discount_pct > a.discount_pct ? b : a), subs[0]);
-    const cards = subs.map((q) => {
-      const popular = best.discount_pct > 0 && q === best;
-      return `
-        <div class="price-card${popular ? ' popular' : ''}">
-          ${popular ? '<div class="popular-badge">PALING HEMAT</div>' : ''}
-          <div class="price-name">${q.months} Bulan</div>
-          <div class="price-desc">${q.discount_pct ? `${q.gratis_bulan ? `Gratis ${q.gratis_bulan} bulan` : `Hemat ${Math.round(q.discount_pct)}%`} · ${rp(q.per_month_rp)}/bulan` : 'Langganan bulanan'}</div>
-          <div class="price-amount">${_formatPrice(q.total_rp)}</div>
-          <div class="price-period">${q.months === 1 ? 'per bulan' : `untuk ${q.months} bulan`}</div>
-          <a href="${hub}&paket=${q.months}-bulan" target="_blank" class="btn-price ${popular ? 'btn-price-primary' : 'btn-price-outline'}">Pilih paket</a>
-        </div>`;
-    }).join('');
-    grid.innerHTML = cards + `
-      <div style="grid-column:1/-1;background:#f0fdfa;border:1px solid #99f6e4;border-radius:16px;padding:16px 18px;font-size:14px;line-height:1.6;color:#134e4a">
-        <b>Belum termasuk di harga langganan:</b><br>
-        • <b>Saldo AI</b> — bayar sesuai pemakaian, isi ulang mulai ${rp(d.topup_min)} lewat pembayaran online atau transfer BCA.<br>
-        • <b>Lisensi Nomor Resmi</b> (opsional) — ${rp(d.meta_number_price)} per nomor per bulan, khusus broadcast lewat nomor resmi Meta. Biaya pesan Meta dibayar langsung ke Meta, tanpa markup dari kami. Chat pasien lewat scan QR tidak memerlukan lisensi.
-      </div>`;
-  } catch (e) {
-    grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;color:var(--text3);padding:30px">Lihat harga & daftar lewat <a href="${hub}" target="_blank" style="color:#0891b2;font-weight:700">Hub TeknoMedis</a>.</div>`;
-  }
+  // TeknoMedis Care = halaman statis sendiri (#page-care, 30 Des 2026).
+  if (code === 'care') showPage('care');
 }
 
 // Halaman #page-chatbot & sorotan beranda: kartu harga + angka [data-cb] diisi dari SiChatBot.
@@ -3416,7 +3564,7 @@ window.addEventListener('scroll', () => {
   document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 20);
 });
 
-// teknomedis.com/#cekrek, /#chatbot, /#sijaspel atau ?produk=… → langsung buka halaman produknya
+// teknomedis.com/#care, /#cekrek, /#chatbot, /#sijaspel atau ?produk=… → langsung buka halaman produknya
 (function ckBukaDariAlamat() {
   const q = new URLSearchParams(location.search).get('produk');
   const h = location.hash.slice(1);
@@ -3428,7 +3576,31 @@ window.addEventListener('hashchange', () => {
   if (HALAMAN_BERALAMAT.includes(h)) showPage(h);
 });
 // Harga "mulai Rp…" di sorotan beranda ikut angka langsung dari SiChatBot.
-document.addEventListener('DOMContentLoaded', () => { cbMuatHarga(); sjMuatHarga(); });
+document.addEventListener('DOMContentLoaded', () => { cbMuatHarga(); sjMuatHarga(); crMuatHarga(); });
+// Harga Care ikut Panel (Care, Katalog). Kalau tidak terbaca, angka yang tertulis di halaman tetap tampil.
+function crMuatHarga() {
+  const rp = (n) => 'Rp ' + Math.round(n).toLocaleString('id-ID'), aman = (t) => String(t).replace(/[^\w .%-]/g, '');
+  fetch('/api/catalog', { cache: 'no-store' }).then((r) => r.json()).then((d) => {
+    const care = (d.products || []).find((p) => p.code === 'care');
+    const paket = ((care && care.packages) || []).filter((p) => p.price > 0 && p.days > 0).sort((a, b) => a.days - b.days);
+    if (!paket.length) return;
+    const bulan = (p) => p.per_bulan || p.price * 30 / p.days, murah = paket.reduce((a, b) => (bulan(b) < bulan(a) ? b : a));
+    const isi = { mulai: rp(bulan(murah)), 'mulai-paket': `paket ${murah.days} hari` };
+    document.querySelectorAll('[data-cr]').forEach((el) => { if (isi[el.dataset.cr]) el.textContent = isi[el.dataset.cr]; });
+    document.getElementById('cr-harga-grid').innerHTML = paket.map((p) => {
+      const sorot = paket.length > 1 && p === murah, hub = withAffiliateRef('https://hub.teknomedis.com?product=care&paket=' + encodeURIComponent(p.id));
+      return `<div class="ck-harga-kartu${sorot ? ' sorot' : ''}">
+        ${sorot ? '<div class="ck-label-sorot">PALING HEMAT</div>' : ''}
+        <div class="ck-harga-nama">${p.days} hari</div>
+        <div class="ck-harga-angka">${rp(bulan(p))}</div>
+        <div class="ck-harga-satuan">${p.days > 31 ? `per bulan · ${rp(p.price)} untuk ${p.days} hari` : `untuk ${p.days} hari`}</div>
+        ${p.hemat ? `<div class="cb-hemat">${aman(p.hemat)}</div>` : ''}
+        <ul class="ck-poin kecil"><li>${p.users >= 999 ? 'Akun staf tanpa batas' : `${Number(p.users)} akun staf`}</li>${p.bonus_ai > 0 ? `<li>Bonus Saldo AI ${rp(p.bonus_ai)} untuk langganan pertama</li>` : ''}</ul>
+        <a class="ck-btn ${sorot ? 'ck-btn-utama' : 'ck-btn-terang'}" href="${hub.replace(/"/g, '')}" target="_blank" rel="noopener">Pilih paket</a>
+      </div>`;
+    }).join('');
+  }).catch(() => {});
+}
 // Harga SiJaspel ikut Panel (SiJaspel, Katalog). Kalau tidak terbaca, angka yang tertulis di halaman tetap tampil.
 function sjMuatHarga() {
   const rp = (n) => 'Rp ' + Math.round(n).toLocaleString('id-ID');

@@ -124,6 +124,7 @@
     if (kotak && !kotak.hidden) return tutup();
     if (!kotak) await bangun();
     kotak.hidden = false; document.documentElement.classList.add('tmc-kunci'); gambar(); ukur(); ketik.focus();
+    if (matchMedia('(max-width:600px)').matches) lapis.buka(sembunyi);      // di HP chat menutupi layar: tombol kembali menutupnya dulu (lapis ada di index.html)
     if (sibuk) return;
     if (st.lanjut) return lanjut();
     if (st.antre.length) return nanti(JEDA_TANYA);
@@ -131,7 +132,8 @@
     try { const d = await (await fetch('/api/chat/status', {cache: 'no-store'})).json(); if (d.buka) return; } catch (x) { /* dianggap tutup */ }
     isi.append(gelembung({jenis: 'teks', teks: 'Maaf ya, Kak, chat otomatisnya sedang tutup. Petugas kami siap bantu lewat WhatsApp +62 882-1121-3393, Senin sampai Jumat 08.00 sampai 17.00 WIB.'})); ketik.disabled = tombolKirim.disabled = true;
   }
-  function tutup() { kotak.hidden = true; document.documentElement.classList.remove('tmc-kunci'); if (pemicu) pemicu.focus(); }
+  function sembunyi() { kotak.hidden = true; document.documentElement.classList.remove('tmc-kunci'); if (pemicu) pemicu.focus(); }
+  function tutup() { lapis.lepas(sembunyi); }
   const versi = new URL(document.currentScript.src).search;
   document.querySelectorAll('[data-chat]').forEach(t => { t.addEventListener('click', buka); });
 })();

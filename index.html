@@ -34,7 +34,6 @@
   --indigo:#6366f1;--violet:#8b5cf6;
   --bar:72px; /* tinggi bar menu atas */
 }
-html{scroll-behavior:smooth}
 body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--text);line-height:1.6;background:var(--bg)}
 a{color:var(--primary);text-decoration:none}
 img{max-width:100%}
@@ -386,9 +385,8 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 .ck-poin li b{color:var(--ck-tinta)}
 .ck-poin.kecil li{font-size:13px}
 .ck-gambar{display:flex;gap:18px;justify-content:center;align-items:flex-end}
-.ck-gambar .ck-browser{box-shadow:0 18px 44px rgba(15,23,42,.16);border:1px solid var(--border)}
+.ck-gambar .ck-browser{flex:1;min-width:0;box-shadow:0 18px 44px rgba(15,23,42,.16);border:1px solid var(--border)}
 .ck-gambar .ck-hp{width:min(250px,48%);flex-shrink:0}
-.ck-gambar.dua .ck-browser{flex:1;min-width:0}
 .ck-gambar.dua .ck-hp{width:28%}
 .ck-ket{font-size:11.5px;color:var(--text3);text-align:center;margin-top:10px}
 .ck-lain{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:8px}
@@ -707,6 +705,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 .cr-tema .ck-cta{background:radial-gradient(700px 300px at 50% 0%,rgba(139,92,246,.2),transparent 65%),linear-gradient(160deg,#04181e,#06343f)}
 .cr-tema .ck-cta .ck-kecil a{color:#a5f3fc}
 .cr-tema .ck-hp{border-color:#0f172a;background:#0f172a}
+#page-care section{scroll-margin-top:130px}
 #page-care .faq-q:hover,#page-care .faq-item.open .faq-q{color:var(--ck-tua)}
 #page-care .ck-subnav button:hover{background:var(--ck-krem);color:var(--ck-tua)}
 .cr-tema .ck-subnav a.cb-sub-cta:hover{background:#67e8f9}
@@ -3377,30 +3376,65 @@ document.addEventListener('DOMContentLoaded', () => {
   if (codeInput && AFF_REF) codeInput.value = AFF_REF;
 });
 
-// SPA routing
-function showPage(page) {
-  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+// ===== Pindah halaman & tombol kembali =====
+// Semua halaman ada di berkas ini, jadi perpindahannya dicatat sendiri di riwayat browser: tombol kembali (HP maupun komputer)
+// membawa orang ke halaman sebelumnya di website ini, di letak gulirannya semula. Yang masuk langsung lewat tautan (mis. dari
+// Instagram ke /#care) tetap kembali ke asalnya. Jangan menambah catatan tanpa ditekan orangnya: dilarang Google (back button hijacking).
+// Isi satu catatan: hal = halamannya, y = letak guliran saat ditinggalkan, lapis = ada menu HP atau jendela chat di atasnya.
+const HALAMAN_BERALAMAT = ['care', 'cekrek', 'chatbot', 'sijaspel'];      // teknomedis.com/#care dst., juga ?produk=care
+const catatan = () => history.state || {};
+const halamanIni = () => document.querySelector('.page.active').id.slice(5);
+function halamanTercatat() {
+  const hal = catatan().hal, alamat = [location.hash.slice(1), new URLSearchParams(location.search).get('produk')];
+  return hal && document.getElementById('page-' + hal) ? hal : alamat.find((a) => HALAMAN_BERALAMAT.includes(a)) || 'home';
+}
+function alamatHalaman(hal) {             // kode referal (?ref=) tetap ikut
+  const u = new URL(location.href);
+  if (HALAMAN_BERALAMAT.includes(u.searchParams.get('produk'))) u.searchParams.delete('produk');
+  u.hash = HALAMAN_BERALAMAT.includes(hal) ? hal : '';
+  return u.pathname + u.search + u.hash;
+}
+function catat(isi, alamat) {
+  try {
+    history.replaceState({...catatan(), hal: halamanIni(), y: window.scrollY}, '');
+    history.pushState(isi, '', alamat);
+  } catch (e) {}                          // riwayat tidak bisa ditulis: halamannya tetap berpindah
+}
+function tampilkan(page) {
+  if (window.scrollY) window.scrollTo({top: 0, behavior: 'instant'});      // sebelum isinya berganti: di iPhone letak layar meleset kalau halaman yang lebih pendek muncul selagi digulir jauh
+  document.querySelector('.page.active').classList.remove('active');
   document.getElementById('page-' + page).classList.add('active');
-  window.scrollTo({top:0,behavior:'smooth'});
-  _ckAlamat(page);
   if (page === 'chatbot') cbMuatHarga();
 }
-
-// Halaman produk yang punya alamat sendiri: teknomedis.com/#care, /#cekrek, /#chatbot, /#sijaspel (juga ?produk=…)
-// — bisa dibagikan & dibuka langsung.
-const HALAMAN_BERALAMAT = ['care', 'cekrek', 'chatbot', 'sijaspel'];
-function _ckAlamat(page) {
-  try {
-    const u = new URL(location.href);
-    const buka = HALAMAN_BERALAMAT.includes(page) ? page : '';
-    const adaProduk = HALAMAN_BERALAMAT.includes(u.searchParams.get('produk'));
-    const adaHash = HALAMAN_BERALAMAT.includes(u.hash.slice(1));
-    if (!buka && !adaHash && !adaProduk) return;
-    if (adaProduk) u.searchParams.delete('produk');
-    u.hash = buka;
-    history.replaceState(null, '', u.pathname + u.search + u.hash);
-  } catch (e) {}
+function showPage(page) {
+  const pindah = page !== halamanIni();
+  if (catatan().lapis) history.replaceState({hal: page}, '', alamatHalaman(page));      // dipilih dari menu HP: catatan menunya jadi milik halaman ini
+  else if (pindah) catat({hal: page}, alamatHalaman(page));
+  if (pindah) tampilkan(page);
+  else window.scrollTo({top: 0, behavior: 'smooth'});
 }
+// Menu HP dan jendela chat (di HP menutupi layar) ikut dicatat selama terbuka, supaya tombol kembali menutupnya dulu.
+const lapis = {
+  tutup: null, pulang: false,
+  buka(tutup) { this.tutup = tutup; if (!catatan().lapis) catat({hal: halamanIni(), lapis: true}); },
+  lepas(tutup) {                          // ditutup lewat tombolnya sendiri: catatannya dibuang lagi
+    if (this.tutup === tutup) {
+      this.tutup = null;
+      if (catatan().lapis) { this.pulang = true; history.back(); }
+    }
+    tutup();
+  },
+};
+window.addEventListener('popstate', () => {
+  const k = catatan(), hal = halamanTercatat();
+  if (lapis.pulang) {                     // catatan yang ditutup tadi sudah terbuang; yang ditekan orangnya sementara itu disusulkan
+    lapis.pulang = false;
+    if (lapis.tutup) return catat({hal, lapis: true});
+    if (hal !== halamanIni()) setTimeout(showPage, 0, halamanIni());
+  } else if (lapis.tutup && !k.lapis) { const tutup = lapis.tutup; lapis.tutup = null; tutup(); }
+  if (hal !== halamanIni()) tampilkan(hal);
+  if ('y' in k) window.scrollTo({top: k.y, behavior: 'instant'});
+});
 function ckKe(id) {
   const el = document.getElementById(id);
   if (el) el.scrollIntoView({behavior:'smooth', block:'start'});
@@ -3586,20 +3620,24 @@ document.addEventListener('DOMContentLoaded', () => {
   sjHitung();
 });
 
-// Menu HP: tombol "Menu" membuka .nav-links sebagai panel. Panel ditutup lebih dulu (capture), baru tombol yang ditekan bekerja.
+// Menu HP: tombol "Menu" membuka .nav-links sebagai panel. Panel ditutup lebih dulu (capture), baru tombol yang ditekan bekerja (showPage).
 function menuHp(buka) {
   const tombol = document.querySelector('.nav-tombol');
   document.documentElement.classList.toggle('menu-buka', buka);
   tombol.setAttribute('aria-expanded', buka);
   tombol.lastElementChild.textContent = buka ? 'Tutup' : 'Menu';
 }
+const menuTerbuka = () => document.documentElement.classList.contains('menu-buka');
+const tutupMenu = () => menuHp(false);
 document.getElementById('navbar').addEventListener('click', (e) => {
-  if (e.target.closest('.nav-tombol')) menuHp(!document.documentElement.classList.contains('menu-buka'));
-  else if (e.target.closest('button') || !e.target.closest('.nav-links')) menuHp(false);
+  const kena = (pilih) => e.target.closest(pilih);
+  if (!menuTerbuka()) { if (kena('.nav-tombol')) { menuHp(true); lapis.buka(tutupMenu); } }
+  else if (kena('.nav-links button,.nav-logo')) { lapis.tutup = null; tutupMenu(); }
+  else if (!kena('.nav-links')) lapis.lepas(tutupMenu);      // tombol Tutup, latar gelap, bagian kosong bar
 }, true);
 document.addEventListener('keydown', (e) => {
-  if (e.key !== 'Escape' || !document.documentElement.classList.contains('menu-buka')) return;
-  menuHp(false); document.querySelector('.nav-tombol').focus();
+  if (e.key !== 'Escape' || !menuTerbuka()) return;
+  lapis.lepas(tutupMenu); document.querySelector('.nav-tombol').focus();
 });
 
 // Navbar scroll
@@ -3607,17 +3645,13 @@ window.addEventListener('scroll', () => {
   document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 20);
 });
 
-// teknomedis.com/#care, /#cekrek, /#chatbot, /#sijaspel atau ?produk=… → langsung buka halaman produknya
-(function ckBukaDariAlamat() {
-  const q = new URLSearchParams(location.search).get('produk');
-  const h = location.hash.slice(1);
-  const hal = HALAMAN_BERALAMAT.includes(h) ? h : (HALAMAN_BERALAMAT.includes(q) ? q : '');
-  if (hal) showPage(hal);
+// Dibuka langsung lewat alamatnya (teknomedis.com/#care atau ?produk=care), atau dimuat ulang: tampilkan halaman yang tercatat.
+(function bukaDariAlamat() {
+  const hal = halamanTercatat();
+  if (hal === 'home') return;
+  tampilkan(hal);
+  history.replaceState({...catatan(), hal}, '', alamatHalaman(hal));
 })();
-window.addEventListener('hashchange', () => {
-  const h = location.hash.slice(1);
-  if (HALAMAN_BERALAMAT.includes(h)) showPage(h);
-});
 // Harga "mulai Rp…" di sorotan beranda ikut angka langsung dari SiChatBot.
 document.addEventListener('DOMContentLoaded', () => { cbMuatHarga(); sjMuatHarga(); crMuatHarga(); });
 // Harga Care ikut Panel (Care, Katalog). Kalau tidak terbaca, angka yang tertulis di halaman tetap tampil.
@@ -3858,6 +3892,6 @@ async function loadAffiliateDashboard(e) {
 </script>
 <!-- Tanpa JavaScript tombol ini membuka WhatsApp; chat.js mengubahnya jadi jendela chat. -->
 <a class="chat-apung" data-chat data-wa-link href="https://wa.me/6288211213393" target="_blank" rel="noopener"><img src="/assets/chat/cs.svg?v=2" alt="" width="64" height="64">Chat</a>
-<script src="/assets/chat/chat.js?v=3" defer></script>
+<script src="/assets/chat/chat.js?v=4" defer></script>
 </body>
 </html>

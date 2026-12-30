@@ -3782,7 +3782,8 @@ async function submitAffiliateSignup(e) {
     result.style.background = 'rgba(34,197,94,.12)';
     result.style.border = '1px solid rgba(34,197,94,.35)';
     result.style.color = '#166534';
-    result.innerHTML = `Pendaftaran diterima. Kode affiliate: <b>${escapeText(d.code || '-')}</b><br>${escapeText(d.message || '')}`;
+    result.innerHTML = d.already_registered ? escapeText(d.message)
+      : `Pendaftaran diterima. Kode affiliate: <b>${escapeText(d.code || '-')}</b><br>${escapeText(d.message || '')}`;
     document.getElementById('ad_email').value = payload.email;
     document.getElementById('ad_code').value = d.code || '';
     if (!d.already_registered) document.getElementById('affiliateSignupForm').reset();

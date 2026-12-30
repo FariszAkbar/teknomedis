@@ -72,6 +72,15 @@ def _scan_downloads():
     return products
 
 
+@app.after_request
+def _header_aman(resp):
+    resp.headers.setdefault('Strict-Transport-Security', 'max-age=31536000')
+    resp.headers.setdefault('X-Content-Type-Options', 'nosniff')
+    resp.headers.setdefault('X-Frame-Options', 'SAMEORIGIN')      # tak bisa ditempel di situs lain untuk mengelabui klik
+    resp.headers.setdefault('Referrer-Policy', 'strict-origin-when-cross-origin')
+    return resp
+
+
 @app.route('/')
 def index():
     return send_from_directory('.', 'index.html')

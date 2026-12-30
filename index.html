@@ -32,6 +32,7 @@
   --border:#e2e8f0;
   --accent:#10b981;--accent2:#f59e0b;
   --indigo:#6366f1;--violet:#8b5cf6;
+  --bar:72px; /* tinggi bar menu atas */
 }
 html{scroll-behavior:smooth}
 body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--text);line-height:1.6;background:var(--bg)}
@@ -62,7 +63,6 @@ nav.scrolled{box-shadow:0 2px 20px rgba(0,0,0,0.06)}
 .tmc-kunci .chat-apung{visibility:hidden}
 @media(max-width:600px){.chat-apung{right:14px;bottom:max(14px,env(safe-area-inset-bottom));height:48px;padding:0 18px 0 64px;font-size:15px}.chat-apung img{width:60px;height:60px}body>footer{padding-bottom:88px}}
 @media print{.chat-apung{display:none}}
-.nav-hamburger{display:none;background:none;border:none;cursor:pointer;padding:4px}
 
 /* SPA PAGES */
 .page{display:none}
@@ -107,7 +107,7 @@ nav.scrolled{box-shadow:0 2px 20px rgba(0,0,0,0.06)}
 .section-title{font-size:32px;font-weight:800;color:var(--dark);letter-spacing:-0.3px}
 .section-desc{font-size:15px;color:var(--text2);margin-top:10px;max-width:520px;margin-left:auto;margin-right:auto}
 /* Infrastruktur & integrasi resmi */
-.integrasi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;max-width:900px;margin:0 auto}
+.integrasi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:18px;max-width:900px;margin:0 auto}
 .integrasi-card{display:flex;gap:16px;background:#fff;border:1px solid var(--border);border-radius:14px;padding:20px;box-shadow:0 6px 20px rgba(15,23,42,.05)}
 .integrasi-logo{width:54px;height:54px;border-radius:14px;flex-shrink:0;display:flex;align-items:center;justify-content:center;border:1px solid var(--border);overflow:hidden;padding:6px}
 .integrasi-name{font-weight:800;font-size:16px;color:var(--dark)}
@@ -287,7 +287,6 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
   .affiliate-grid{grid-template-columns:1fr}
   .affiliate-stat-grid{grid-template-columns:repeat(2,1fr)}
   .app-grid{grid-template-columns:1fr}
-  .nav-links{display:none}
 }
 @media(max-width:600px){
   .nav-logo img{height:34px}
@@ -351,7 +350,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 .ck-visual{position:relative;padding-bottom:26px}
 .ck-visual .ck-hp{position:absolute;right:-8px;bottom:0;width:31%;border-width:6px;border-radius:22px;box-shadow:0 18px 40px rgba(0,0,0,.5)}
 .ck-caption{font-size:11.5px;color:rgba(255,255,255,.45);margin-top:10px}
-.ck-subnav{position:sticky;top:72px;z-index:50;background:rgba(255,255,255,.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.ck-subnav{position:sticky;top:var(--bar);z-index:50;background:rgba(255,255,255,.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
 .ck-subnav-inner{display:flex;gap:2px;overflow-x:auto;padding:8px 24px;max-width:1100px;margin:0 auto;scrollbar-width:none}
 .ck-subnav-inner::-webkit-scrollbar{display:none}
 .ck-subnav button{flex-shrink:0;background:none;border:none;font-family:inherit;font-size:13px;font-weight:600;color:var(--text2);padding:7px 12px;border-radius:8px;cursor:pointer;white-space:nowrap}
@@ -486,7 +485,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 .nav-links button.nav-cb:hover{color:#005EC2;background:#eaf4ff}
 .nav-logo{flex-shrink:0}
 @media(max-width:1220px){.nav-links a,.nav-links button{padding:0 9px}.nav-links .nav-opsional{display:none}}
-@media(max-width:1100px){.nav-logo img{height:36px}.nav-links a,.nav-links button{padding:0 7px}}
+@media(max-width:1100px){:root{--bar:64px}.nav-logo img{height:36px}.nav-links a,.nav-links button{padding:0 7px}}
 .footer-links{flex-wrap:wrap;justify-content:center;row-gap:10px}
 @media(max-width:960px){
   .ck-teaser{grid-template-columns:1fr;padding:28px}
@@ -508,7 +507,6 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
   .ck-teaser h3{font-size:21px}
   .ck-hero h1{font-size:26px}
   .ck-judul{font-size:24px}
-  .ck-subnav{top:62px}
   .ck-grid3,.ck-tiga,.ck-langkah{grid-template-columns:1fr}
   .ck-lain{grid-template-columns:1fr}
   .ck-baris h3{font-size:20px}
@@ -787,6 +785,34 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
   .cr-play{width:100%;justify-content:center}
   .cr-banding th,.cr-banding td{padding:11px 10px;font-size:13px}
 }
+/* Menu HP & tablet (30 Des 2026): tombol-tombol menu atas yang sama, di layar sampai 960 px tampil sebagai panel di bawah bar.
+   Logo dan keterangan produk hanya tampil di panel itu. Judul bagian beranda berhenti di bawah bar, tidak tertutup. */
+#page-home section{scroll-margin-top:var(--bar)}
+.nav-tombol,.nav-links img,.nav-links small{display:none}
+@media(max-width:960px){
+  .nav-tombol{display:flex;align-items:center;gap:7px;height:44px;margin:-4px 0;padding:0 13px 0 10px;background:var(--primary-light);border:1px solid #b6e6ee;border-radius:10px;color:#0e7490;font-family:inherit;font-size:14.5px;font-weight:700;cursor:pointer}
+  .nav-tombol svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+  .nav-tombol path{transform-box:fill-box;transform-origin:center;transition:transform .2s,opacity .2s}
+  .nav-links{display:none;position:absolute;z-index:1;top:100%;left:0;right:0;grid-template-columns:1fr 1fr;gap:2px 8px;padding:10px 14px 16px;background:#fff;box-shadow:0 18px 40px rgba(12,26,42,.22);max-height:calc(100vh - var(--bar));max-height:calc(100dvh - var(--bar));overflow-y:auto;overscroll-behavior:contain}
+  .nav-links button,.nav-links .nav-opsional,.nav-links .nav-opsional2{display:flex;order:1;height:44px;padding:0 10px;justify-content:flex-start;font-size:15px;color:var(--text)}
+  .nav-links button:first-child{grid-column:1/-1;border-top:1px solid var(--border);border-radius:0;margin-top:8px;padding-top:6px;height:52px}
+  .nav-links .nav-produk{order:0;grid-column:1/-1;display:grid;grid-template-columns:46px auto 1fr;gap:3px 8px;align-items:center;justify-items:start;height:auto;padding:8px 10px;font-size:16px;font-weight:700;line-height:1.25;text-align:left}
+  .nav-links .nav-produk img{display:block;grid-row:1/3;width:42px;height:42px;object-fit:contain}
+  .nav-links .nav-produk small{display:block;grid-column:2/-1;font-size:13px;font-weight:500;color:var(--text2);white-space:normal}
+  .nav-links .nav-produk span{margin-left:0}
+  .nav-links .nav-cta{order:2;grid-column:1/-1;justify-content:center;height:48px;margin-top:10px;font-size:15.5px}
+  .menu-buka{overflow:hidden}
+  .menu-buka .nav-links{display:grid;animation:menu-turun .18s ease-out}
+  .menu-buka #navbar::after{content:"";position:absolute;top:100%;left:0;right:0;height:100vh;background:rgba(12,26,42,.5)}
+  .menu-buka .nav-tombol path:nth-child(1){transform:translateY(5px) rotate(45deg)}
+  .menu-buka .nav-tombol path:nth-child(2){opacity:0}
+  .menu-buka .nav-tombol path:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+  .menu-buka .chat-apung,.menu-buka #tmc{visibility:hidden}
+}
+@media(min-width:601px) and (max-width:960px){.nav-links{left:auto;right:16px;width:400px;border-radius:0 0 16px 16px}}
+@media(max-width:340px){.nav-tombol{font-size:0;gap:0;padding:0 11px}.cr-tema .ck-fakta div{padding:14px 10px}}
+@keyframes menu-turun{from{opacity:0;transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){.menu-buka .nav-links{animation:none}.nav-tombol path{transition:none}}
 </style>
 </head>
 <body>
@@ -797,12 +823,13 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
     <div class="nav-logo" onclick="showPage('home')">
       <img src="/assets/logo-teknomedis-nav.png" alt="TeknoMedis — Solusi Digital">
     </div>
-    <div class="nav-links">
+    <button type="button" class="nav-tombol" aria-expanded="false" aria-controls="menu-utama"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg><span>Menu</span></button>
+    <div class="nav-links" id="menu-utama">
       <button onclick="showPage('home');smoothTo('produk')">Produk &amp; Harga</button>
-      <button onclick="showProductPage('care')" class="nav-cr">Care</button>
-      <button onclick="showProductPage('cekrek')" class="nav-ck">Cekrek<span class="nav-ck-baru">Baru</span></button>
-      <button onclick="showProductPage('chatbot')" class="nav-cb">SiChatBot</button>
-      <button onclick="showProductPage('sijaspel')" class="nav-sj">SiJaspel<span class="nav-sj-baru">Baru</span></button>
+      <button onclick="showProductPage('care')" class="nav-produk nav-cr"><img src="/assets/care/logo-96.png" alt="">Care<small>Aplikasi pasien, aplikasi dokter, chatbot AI</small></button>
+      <button onclick="showProductPage('cekrek')" class="nav-produk nav-ck"><img src="/assets/cekrek/cekrek-app-192.png" alt="">Cekrek<span class="nav-ck-baru">Baru</span><small>Absensi, jadwal, dan gaji karyawan</small></button>
+      <button onclick="showProductPage('chatbot')" class="nav-produk nav-cb"><img src="/assets/logo-chatbot.png?v=3" alt="">SiChatBot<small>Chatbot AI di WhatsApp, menjawab 24 jam</small></button>
+      <button onclick="showProductPage('sijaspel')" class="nav-produk nav-sj"><img src="/assets/sijaspel/logo-192.png" alt="">SiJaspel<span class="nav-sj-baru">Baru</span><small>Pembagian jasa pelayanan RS &amp; klinik</small></button>
       <button onclick="showPage('home');smoothTo('fitur')" class="nav-opsional2">Fitur</button>
       <button onclick="showPage('home');smoothTo('cara-pakai')" class="nav-opsional2">Cara Mulai</button>
       <button onclick="showPage('home');smoothTo('playstore')" class="nav-opsional">Play Store</button>
@@ -3557,6 +3584,22 @@ document.addEventListener('DOMContentLoaded', () => {
     sjHitung();
   }));
   sjHitung();
+});
+
+// Menu HP: tombol "Menu" membuka .nav-links sebagai panel. Panel ditutup lebih dulu (capture), baru tombol yang ditekan bekerja.
+function menuHp(buka) {
+  const tombol = document.querySelector('.nav-tombol');
+  document.documentElement.classList.toggle('menu-buka', buka);
+  tombol.setAttribute('aria-expanded', buka);
+  tombol.lastElementChild.textContent = buka ? 'Tutup' : 'Menu';
+}
+document.getElementById('navbar').addEventListener('click', (e) => {
+  if (e.target.closest('.nav-tombol')) menuHp(!document.documentElement.classList.contains('menu-buka'));
+  else if (e.target.closest('button') || !e.target.closest('.nav-links')) menuHp(false);
+}, true);
+document.addEventListener('keydown', (e) => {
+  if (e.key !== 'Escape' || !document.documentElement.classList.contains('menu-buka')) return;
+  menuHp(false); document.querySelector('.nav-tombol').focus();
 });
 
 // Navbar scroll

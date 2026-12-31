@@ -559,9 +559,9 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 /* simulasi */
 .sj-sim{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:stretch;max-width:1000px;margin:0 auto}
 .sj-sim-form{background:#fff;border:1px solid var(--border);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:14px}
-.sj-seg{display:grid;grid-template-columns:1fr 1fr;background:var(--bg3);border-radius:10px;padding:4px;gap:4px}
-.sj-seg button{border:none;background:none;font-family:inherit;font-size:13.5px;font-weight:700;color:var(--text2);padding:9px 10px;border-radius:8px;cursor:pointer}
-.sj-seg button.aktif{background:#fff;color:var(--ck-tua);box-shadow:0 1px 3px rgba(15,23,42,.12)}
+.sj-seg,.cr-seg{display:grid;grid-template-columns:1fr 1fr;background:var(--bg3);border-radius:10px;padding:4px;gap:4px}
+.sj-seg button,.cr-seg button{border:none;background:none;font-family:inherit;font-size:13.5px;font-weight:700;color:var(--text2);padding:9px 10px;border-radius:8px;cursor:pointer}
+.sj-seg button.aktif,.cr-seg button.aktif{background:#fff;color:var(--ck-tua);box-shadow:0 1px 3px rgba(15,23,42,.12)}
 .sj-isian{display:flex;flex-direction:column;gap:6px;min-width:0}
 .sj-isian > span{font-size:12.5px;font-weight:700;color:var(--ck-tinta)}
 .sj-rp{display:flex;align-items:center;border:1.5px solid var(--border);border-radius:10px;background:#fff;overflow:hidden;transition:border-color .15s}
@@ -761,6 +761,9 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 .cr-banding td small{display:block;font-weight:500;font-size:12px;color:var(--text2)}
 .cr-banding-kaki{max-width:820px;margin:16px auto 0;text-align:center;font-size:13.5px;line-height:1.65;color:var(--text2)}
 .cr-banding-kaki button{background:none;border:none;padding:0;font:inherit;font-weight:700;color:var(--ck-tua);cursor:pointer;text-decoration:underline}
+.cr-seg{max-width:460px;margin:0 auto 26px}
+.cr-seg button small{display:block;margin-top:1px;font-size:12px;font-weight:500}
+.cr-harga[hidden]{display:none}
 .cr-harga .ck-harga-kartu{display:flex;flex-direction:column}
 .cr-harga .ck-harga-satuan{margin-bottom:14px}
 .cr-harga .ck-poin{margin-bottom:18px}
@@ -929,7 +932,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         </div>
         <div class="pc-footer">
           <span class="pc-cta" style="color:#0a6c7b">Lihat Detail →</span>
-          <span style="font-size:12px;color:var(--text3)">Mulai <span class="cb-isi" data-cr="mulai">Rp 500.000</span>/bulan</span>
+          <span style="font-size:12px;color:var(--text3)">Mulai <span class="cb-isi" data-cr="mulai-klinik">Rp 500.000</span>/bulan</span>
         </div>
       </div>
 
@@ -1008,7 +1011,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <div class="cb-logo"><img src="/assets/care/logo-96.png" alt="" width="48" height="48"><div><b>TeknoMedis Care</b><span>Aplikasi pasien, aplikasi dokter, dan chatbot AI</span></div></div>
         <span class="ck-baru">Untuk RS &amp; klinik</span>
         <h3>RS atau klinik Anda, serasa punya aplikasi sendiri</h3>
-        <p>Pasien scan QR di tempat Anda, lalu booking dokter, konsultasi lewat chat, melihat paket promo, dan mengumpulkan koin dari HP-nya. Dokter menjawab dari aplikasinya sendiri. Di WhatsApp, chatbot AI menjawab pasien 24 jam dan pengingat kontrol terkirim otomatis. Mulai <span class="cb-isi" data-cr="mulai">Rp 500.000</span> per bulan, belum termasuk Saldo AI, Saldo WA, dan nomor resmi Meta.</p>
+        <p>Pasien scan QR di tempat Anda, lalu booking dokter, konsultasi lewat chat, melihat paket promo, dan mengumpulkan koin dari HP-nya. Dokter menjawab dari aplikasinya sendiri. Di WhatsApp, chatbot AI menjawab pasien 24 jam dan pengingat kontrol terkirim otomatis. Klinik mulai <span class="cb-isi" data-cr="mulai-klinik">Rp 500.000</span> per bulan, rumah sakit mulai <span class="cb-isi" data-cr="mulai-rs">Rp 1.000.000</span>, belum termasuk Saldo AI, Saldo WA, dan nomor resmi Meta.</p>
         <div class="ck-btns">
           <button class="ck-btn ck-btn-utama" onclick="showProductPage('care')">Lihat TeknoMedis Care →</button>
           <a class="ck-btn ck-btn-garis" href="https://play.google.com/store/apps/details?id=com.teknomedis.care" target="_blank" rel="noopener">Google Play</a>
@@ -1508,7 +1511,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <div><b>2 aplikasi Android</b><span>satu untuk pasien, satu untuk dokter</span></div>
         <div><b>24 jam</b><span>chatbot AI menjawab pasien di WhatsApp dan di aplikasi</span></div>
         <div><b>3 hari sebelumnya</b><span>pasien diingatkan jadwal kontrol, terkirim otomatis</span></div>
-        <div><b>Mulai <span class="cb-isi" data-cr="mulai">Rp 500.000</span></b><span>per bulan (<span class="cb-isi" data-cr="mulai-paket">paket 365 hari</span>), belum termasuk Saldo AI, Saldo WA, dan nomor resmi Meta</span></div>
+        <div><b>Mulai <span class="cb-isi" data-cr="mulai-klinik">Rp 500.000</span></b><span>per bulan untuk klinik, <span class="cb-isi" data-cr="mulai-rs">Rp 1.000.000</span> untuk rumah sakit (<span class="cb-isi" data-cr="mulai-paket">paket 365 hari</span>), belum termasuk Saldo AI, Saldo WA, dan nomor resmi Meta</span></div>
       </div>
       <div class="cr-app-kepala">
         <img src="/assets/care/ikon-pasien.png" alt="" width="64" height="64">
@@ -1683,7 +1686,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
             <tr><td>Konsultasi online berbayar</td><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Ada"><path d="M20 6 9 17l-5-5"/></svg></td><td><span class="kosong" role="img" aria-label="Tidak ada">–</span></td></tr>
             <tr><td>Paket, promo &amp; artikel di HP pasien</td><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Ada"><path d="M20 6 9 17l-5-5"/></svg></td><td><span class="kosong" role="img" aria-label="Tidak ada">–</span></td></tr>
             <tr><td>Member, koin &amp; voucher</td><td><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Ada"><path d="M20 6 9 17l-5-5"/></svg></td><td><span class="kosong" role="img" aria-label="Tidak ada">–</span></td></tr>
-            <tr><td>Langganan per bulan<small>belum termasuk saldo dan nomor resmi Meta</small></td><td>mulai <span class="cb-isi" data-cr="mulai">Rp 500.000</span></td><td>mulai <span class="cb-isi" data-cb="mulai">Rp 291.667</span></td></tr>
+            <tr><td>Langganan per bulan<small>belum termasuk saldo dan nomor resmi Meta</small></td><td>mulai <span class="cb-isi" data-cr="mulai-klinik">Rp 500.000</span><small>rumah sakit mulai <span class="cb-isi" data-cr="mulai-rs">Rp 1.000.000</span></small></td><td>mulai <span class="cb-isi" data-cb="mulai">Rp 291.667</span></td></tr>
           </tbody>
         </table>
       </div>
@@ -1699,10 +1702,19 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <h2 class="ck-judul">Fiturnya sama di setiap paket</h2>
         <p class="ck-desk">Bedanya lama langganan, jumlah akun staf, dan bonusnya. Harga <b>belum termasuk Saldo AI, Saldo WA, dan nomor resmi Meta</b>. Tanpa biaya pemasangan.</p>
       </div>
-      <div class="ck-harga cr-harga" id="cr-harga-grid">
+      <div class="cr-seg" role="group" aria-label="Harga untuk">
+        <button type="button" class="aktif" aria-pressed="true" data-jenis="klinik" onclick="crJenis('klinik')">Klinik<small>mulai <span class="cb-isi" data-cr="mulai-klinik">Rp 500.000</span>/bulan</small></button>
+        <button type="button" aria-pressed="false" data-jenis="rs" onclick="crJenis('rs')">Rumah Sakit<small>mulai <span class="cb-isi" data-cr="mulai-rs">Rp 1.000.000</span>/bulan</small></button>
+      </div>
+      <div class="ck-harga cr-harga" id="cr-harga-klinik">
         <div class="ck-harga-kartu"><div class="ck-harga-nama">30 hari</div><div class="ck-harga-angka">Rp 600.000</div><div class="ck-harga-satuan">untuk 30 hari</div><ul class="ck-poin kecil"><li>5 akun staf</li></ul><a class="ck-btn ck-btn-terang" href="https://hub.teknomedis.com?product=care&amp;paket=Premium" target="_blank" rel="noopener">Pilih paket</a></div>
         <div class="ck-harga-kartu"><div class="ck-harga-nama">180 hari</div><div class="ck-harga-angka">Rp 540.000</div><div class="ck-harga-satuan">per bulan · Rp 3.240.000 untuk 180 hari</div><div class="cb-hemat">Hemat 10%</div><ul class="ck-poin kecil"><li>10 akun staf</li><li>Bonus Saldo AI Rp 100.000 untuk langganan pertama</li></ul><a class="ck-btn ck-btn-terang" href="https://hub.teknomedis.com?product=care&amp;paket=Premium%20180" target="_blank" rel="noopener">Pilih paket</a></div>
         <div class="ck-harga-kartu sorot"><div class="ck-label-sorot">PALING HEMAT</div><div class="ck-harga-nama">365 hari</div><div class="ck-harga-angka">Rp 500.000</div><div class="ck-harga-satuan">per bulan · Rp 6.000.000 untuk 365 hari</div><div class="cb-hemat">Hemat 18%</div><ul class="ck-poin kecil"><li>15 akun staf</li><li>Bonus Saldo AI Rp 100.000 untuk langganan pertama</li></ul><a class="ck-btn ck-btn-utama" href="https://hub.teknomedis.com?product=care&amp;paket=Premium-Yearly" target="_blank" rel="noopener">Pilih paket</a></div>
+      </div>
+      <div class="ck-harga cr-harga" id="cr-harga-rs" hidden>
+        <div class="ck-harga-kartu"><div class="ck-harga-nama">30 hari</div><div class="ck-harga-angka">Rp 1.200.000</div><div class="ck-harga-satuan">untuk 30 hari</div><ul class="ck-poin kecil"><li>5 akun staf</li></ul><a class="ck-btn ck-btn-terang" href="https://hub.teknomedis.com?product=care&amp;paket=RS-30" target="_blank" rel="noopener">Pilih paket</a></div>
+        <div class="ck-harga-kartu"><div class="ck-harga-nama">180 hari</div><div class="ck-harga-angka">Rp 1.080.000</div><div class="ck-harga-satuan">per bulan · Rp 6.480.000 untuk 180 hari</div><div class="cb-hemat">Hemat 10%</div><ul class="ck-poin kecil"><li>10 akun staf</li><li>Bonus Saldo AI Rp 100.000 untuk langganan pertama</li></ul><a class="ck-btn ck-btn-terang" href="https://hub.teknomedis.com?product=care&amp;paket=RS-180" target="_blank" rel="noopener">Pilih paket</a></div>
+        <div class="ck-harga-kartu sorot"><div class="ck-label-sorot">PALING HEMAT</div><div class="ck-harga-nama">365 hari</div><div class="ck-harga-angka">Rp 1.000.000</div><div class="ck-harga-satuan">per bulan · Rp 12.000.000 untuk 365 hari</div><div class="cb-hemat">Hemat 18%</div><ul class="ck-poin kecil"><li>15 akun staf</li><li>Bonus Saldo AI Rp 100.000 untuk langganan pertama</li></ul><a class="ck-btn ck-btn-utama" href="https://hub.teknomedis.com?product=care&amp;paket=RS-365" target="_blank" rel="noopener">Pilih paket</a></div>
       </div>
       <div class="ck-dua">
         <div class="ck-panel">
@@ -3654,28 +3666,36 @@ window.addEventListener('scroll', () => {
 })();
 // Harga "mulai Rp…" di sorotan beranda ikut angka langsung dari SiChatBot.
 document.addEventListener('DOMContentLoaded', () => { cbMuatHarga(); sjMuatHarga(); crMuatHarga(); });
-// Harga Care ikut Panel (Care, Katalog). Kalau tidak terbaca, angka yang tertulis di halaman tetap tampil.
+function crJenis(jenis) {
+  for (const j of ['klinik', 'rs']) document.getElementById('cr-harga-' + j).hidden = j !== jenis;
+  document.querySelectorAll('.cr-seg button').forEach((b) => { const ini = b.dataset.jenis === jenis; b.classList.toggle('aktif', ini); b.setAttribute('aria-pressed', ini); });
+}
+// Harga Care ikut Panel (Care, Katalog), klinik dan rumah sakit sendiri-sendiri. Kalau tidak terbaca, angka yang tertulis di halaman tetap tampil.
 function crMuatHarga() {
   const rp = (n) => 'Rp ' + Math.round(n).toLocaleString('id-ID'), aman = (t) => String(t).replace(/[^\w .%-]/g, '');
   fetch('/api/catalog', { cache: 'no-store' }).then((r) => r.json()).then((d) => {
     const care = (d.products || []).find((p) => p.code === 'care');
-    const paket = ((care && care.packages) || []).filter((p) => p.price > 0 && p.days > 0).sort((a, b) => a.days - b.days);
-    if (!paket.length) return;
-    const bulan = (p) => p.per_bulan || p.price * 30 / p.days, murah = paket.reduce((a, b) => (bulan(b) < bulan(a) ? b : a));
-    const isi = { mulai: rp(bulan(murah)), 'mulai-paket': `paket ${murah.days} hari` };
+    const semua = ((care && care.packages) || []).filter((p) => p.price > 0 && p.days > 0).sort((a, b) => a.days - b.days);
+    const bulan = (p) => p.per_bulan || p.price * 30 / p.days, isi = {};
+    for (const jenis of ['klinik', 'rs']) {
+      const paket = semua.filter((p) => !p.untuk || p.untuk === jenis);
+      if (!paket.length) continue;
+      const murah = paket.reduce((a, b) => (bulan(b) < bulan(a) ? b : a));
+      isi['mulai-' + jenis] = rp(bulan(murah)); isi['mulai-paket'] = `paket ${murah.days} hari`;
+      document.getElementById('cr-harga-' + jenis).innerHTML = paket.map((p) => {
+        const sorot = paket.length > 1 && p === murah, hub = withAffiliateRef('https://hub.teknomedis.com?product=care&paket=' + encodeURIComponent(p.id));
+        return `<div class="ck-harga-kartu${sorot ? ' sorot' : ''}">
+          ${sorot ? '<div class="ck-label-sorot">PALING HEMAT</div>' : ''}
+          <div class="ck-harga-nama">${p.days} hari</div>
+          <div class="ck-harga-angka">${rp(bulan(p))}</div>
+          <div class="ck-harga-satuan">${p.days > 31 ? `per bulan · ${rp(p.price)} untuk ${p.days} hari` : `untuk ${p.days} hari`}</div>
+          ${p.hemat ? `<div class="cb-hemat">${aman(p.hemat)}</div>` : ''}
+          <ul class="ck-poin kecil"><li>${p.users >= 999 ? 'Akun staf tanpa batas' : `${Number(p.users)} akun staf`}</li>${p.bonus_ai > 0 ? `<li>Bonus Saldo AI ${rp(p.bonus_ai)} untuk langganan pertama</li>` : ''}</ul>
+          <a class="ck-btn ${sorot ? 'ck-btn-utama' : 'ck-btn-terang'}" href="${hub.replace(/"/g, '')}" target="_blank" rel="noopener">Pilih paket</a>
+        </div>`;
+      }).join('');
+    }
     document.querySelectorAll('[data-cr]').forEach((el) => { if (isi[el.dataset.cr]) el.textContent = isi[el.dataset.cr]; });
-    document.getElementById('cr-harga-grid').innerHTML = paket.map((p) => {
-      const sorot = paket.length > 1 && p === murah, hub = withAffiliateRef('https://hub.teknomedis.com?product=care&paket=' + encodeURIComponent(p.id));
-      return `<div class="ck-harga-kartu${sorot ? ' sorot' : ''}">
-        ${sorot ? '<div class="ck-label-sorot">PALING HEMAT</div>' : ''}
-        <div class="ck-harga-nama">${p.days} hari</div>
-        <div class="ck-harga-angka">${rp(bulan(p))}</div>
-        <div class="ck-harga-satuan">${p.days > 31 ? `per bulan · ${rp(p.price)} untuk ${p.days} hari` : `untuk ${p.days} hari`}</div>
-        ${p.hemat ? `<div class="cb-hemat">${aman(p.hemat)}</div>` : ''}
-        <ul class="ck-poin kecil"><li>${p.users >= 999 ? 'Akun staf tanpa batas' : `${Number(p.users)} akun staf`}</li>${p.bonus_ai > 0 ? `<li>Bonus Saldo AI ${rp(p.bonus_ai)} untuk langganan pertama</li>` : ''}</ul>
-        <a class="ck-btn ${sorot ? 'ck-btn-utama' : 'ck-btn-terang'}" href="${hub.replace(/"/g, '')}" target="_blank" rel="noopener">Pilih paket</a>
-      </div>`;
-    }).join('');
   }).catch(() => {});
 }
 // Harga SiJaspel ikut Panel (SiJaspel, Katalog). Kalau tidak terbaca, angka yang tertulis di halaman tetap tampil.

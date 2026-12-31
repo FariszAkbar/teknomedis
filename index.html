@@ -458,6 +458,9 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
 .cb-logo img{width:48px;height:48px;border-radius:12px;flex-shrink:0}
 .cb-logo b{display:block;font-size:20px;font-weight:800;letter-spacing:-.2px;line-height:1.15}
 .cb-logo span{display:block;font-size:12.5px;color:rgba(255,255,255,.6);margin-top:2px}
+.cb-logo.cr-logo{display:block}
+.cb-logo.cr-logo img{display:block;width:176px;height:auto;border-radius:0}
+.cb-logo.cr-logo span{margin-top:8px}
 /* IG & FB "segera hadir" (15 Des 2026): balas otomatis IG/FB masih pilot, belum dibuka untuk semua faskes */
 .cb-segera{display:flex;align-items:center;flex-wrap:wrap;gap:6px 8px;margin:14px 0 20px;font-size:13.5px;color:rgba(255,255,255,.8)}
 .cb-segera b{font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#EDE4FF;background:rgba(167,139,250,.22);border:1px solid rgba(196,181,253,.5);padding:3px 9px;border-radius:999px}
@@ -828,7 +831,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
     <button type="button" class="nav-tombol" aria-expanded="false" aria-controls="menu-utama"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg><span>Menu</span></button>
     <div class="nav-links" id="menu-utama">
       <button onclick="showPage('home');smoothTo('produk')">Produk &amp; Harga</button>
-      <button onclick="showProductPage('poliku')" class="nav-produk nav-cr"><img src="/assets/poliku/logo-96.png" alt="">Poliku<small>Aplikasi pasien, aplikasi dokter, chatbot AI</small></button>
+      <button onclick="showProductPage('poliku')" class="nav-produk nav-cr"><img src="/assets/poliku/ikon.svg" alt="">Poliku<small>Aplikasi pasien, aplikasi dokter, chatbot AI</small></button>
       <button onclick="showProductPage('cekrek')" class="nav-produk nav-ck"><img src="/assets/cekrek/cekrek-app-192.png" alt="">Cekrek<span class="nav-ck-baru">Baru</span><small>Absensi, jadwal, dan gaji karyawan</small></button>
       <button onclick="showProductPage('chatbot')" class="nav-produk nav-cb"><img src="/assets/logo-chatbot.png?v=3" alt="">SiChatBot<small>Chatbot AI di WhatsApp, menjawab 24 jam</small></button>
       <button onclick="showProductPage('sijaspel')" class="nav-produk nav-sj"><img src="/assets/sijaspel/logo-192.png" alt="">SiJaspel<span class="nav-sj-baru">Baru</span><small>Pembagian jasa pelayanan RS &amp; klinik</small></button>
@@ -918,7 +921,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       <div class="product-card" onclick="showProductPage('poliku')">
         <div class="pc-top">
           <div class="pc-icon">
-            <img src="/assets/poliku/logo.png" alt="Poliku" onerror="this.style.display='none'" style="width:100%;height:100%;object-fit:contain">
+            <img src="/assets/poliku/ikon.svg" alt="Poliku" onerror="this.style.display='none'" style="width:100%;height:100%;object-fit:contain">
           </div>
           <span class="product-status status-saas">Tersedia · SaaS</span>
         </div>
@@ -1008,7 +1011,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
   <div class="container">
     <div class="ck-teaser cr-tema">
       <div>
-        <div class="cb-logo"><img src="/assets/poliku/logo-96.png" alt="" width="48" height="48"><div><b>Poliku</b><span>by TeknoMedis · Aplikasi pasien, dokter, dan chatbot AI</span></div></div>
+        <div class="cb-logo cr-logo"><img src="/assets/poliku/logo-gelap.svg" alt="Poliku by TeknoMedis" width="176" height="72"><span>Aplikasi pasien, dokter, dan chatbot AI</span></div>
         <span class="ck-baru">Untuk RS &amp; klinik</span>
         <h3>RS atau klinik Anda, serasa punya aplikasi sendiri</h3>
         <p>Pasien scan QR di tempat Anda, lalu booking dokter, konsultasi lewat chat, melihat paket promo, dan mengumpulkan koin dari HP-nya. Dokter menjawab dari aplikasinya sendiri. Di WhatsApp, chatbot AI menjawab pasien 24 jam dan pengingat kontrol terkirim otomatis. Klinik mulai <span class="cb-isi" data-cr="mulai-klinik">Rp 500.000</span> per bulan, rumah sakit mulai <span class="cb-isi" data-cr="mulai-rs">Rp 1.000.000</span>, belum termasuk Saldo AI, Saldo WA, dan nomor resmi Meta.</p>
@@ -1315,7 +1318,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       </div>
 
       <div class="app-card">
-        <div class="app-icon" style="background:transparent"><img src="/assets/poliku/ikon-pasien.png" alt="Poliku" width="192" height="192" style="width:100%;height:100%;object-fit:contain"></div>
+        <div class="app-icon" style="background:transparent"><img src="/assets/poliku/app-pasien.png" alt="Poliku" width="192" height="192" style="width:100%;height:100%;object-fit:contain"></div>
         <div>
           <div class="app-subtitle">Pasien</div>
           <div class="app-title">Poliku by TeknoMedis</div>
@@ -1326,7 +1329,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       </div>
 
       <div class="app-card">
-        <div class="app-icon" style="background:transparent"><img src="/assets/poliku/ikon-dokter.png" alt="Poliku Dokter" width="192" height="192" style="width:100%;height:100%;object-fit:contain"></div>
+        <div class="app-icon" style="background:transparent"><img src="/assets/poliku/app-dokter.png" alt="Poliku Dokter" width="192" height="192" style="width:100%;height:100%;object-fit:contain"></div>
         <div>
           <div class="app-subtitle">Dokter</div>
           <div class="app-title">Poliku Dokter</div>
@@ -1461,7 +1464,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
       <button class="ck-kembali" onclick="showPage('home')">← Semua produk TeknoMedis</button>
       <div class="ck-hero-grid">
         <div>
-          <div class="cb-logo"><img src="/assets/poliku/logo-96.png" alt="" width="48" height="48"><div><b>Poliku</b><span>by TeknoMedis · Aplikasi pasien, dokter, dan chatbot AI</span></div></div>
+          <div class="cb-logo cr-logo"><img src="/assets/poliku/logo-gelap.svg" alt="Poliku by TeknoMedis" width="176" height="72"><span>Aplikasi pasien, dokter, dan chatbot AI</span></div>
           <div class="ck-eyebrow">Rumah Sakit · Klinik</div>
           <h1>RS atau klinik Anda, <span>serasa punya aplikasi sendiri</span></h1>
           <p class="ck-lead">Satu aplikasi untuk pasien, satu aplikasi untuk dokter, dan chatbot AI yang menjawab WhatsApp 24 jam. Pasien booking, konsultasi dengan dokter, menukar koin, sampai diingatkan jadwal kontrolnya. Petugas memantau semuanya dari satu layar.</p>
@@ -1514,7 +1517,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <div><b>Mulai <span class="cb-isi" data-cr="mulai-klinik">Rp 500.000</span></b><span>per bulan untuk klinik, <span class="cb-isi" data-cr="mulai-rs">Rp 1.000.000</span> untuk rumah sakit (<span class="cb-isi" data-cr="mulai-paket">paket 365 hari</span>), belum termasuk Saldo AI, Saldo WA, dan nomor resmi Meta</span></div>
       </div>
       <div class="cr-app-kepala">
-        <img src="/assets/poliku/ikon-pasien.png" alt="" width="64" height="64">
+        <img src="/assets/poliku/app-pasien.png" alt="" width="64" height="64">
         <div>
           <div class="ck-tag">Aplikasi pasien</div>
           <h2 class="ck-judul">Pasien scan QR, isinya langsung RS atau klinik Anda</h2>
@@ -1565,7 +1568,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
   <section id="cr-dokter" class="cr-dokter">
     <div class="container">
       <div class="cr-app-kepala">
-        <img src="/assets/poliku/ikon-dokter.png" alt="" width="64" height="64">
+        <img src="/assets/poliku/app-dokter.png" alt="" width="64" height="64">
         <div>
           <div class="ck-tag">Aplikasi dokter</div>
           <h2 class="ck-judul">Dokter cukup membuka satu aplikasi</h2>

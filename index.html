@@ -1605,6 +1605,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
           <ul class="ck-poin">
             <li><b>Menjawab dari data Anda:</b> jadwal dan cuti dokter, tarif, layanan, lokasi, dan persiapan pemeriksaan.</li>
             <li><b>Paham BPJS sejak awal:</b> rujukan, antrean Mobile JKN, dan faskes perujuk.</li>
+            <li><b>Membaca foto pasien:</b> surat kontrol, rujukan, atau tiket Mobile JKN dicocokkan dengan jadwal dokter Anda. Fotonya kurang jelas? Bot minta foto ulang, tidak menebak.</li>
             <li><b>Kenal tanggal merah:</b> petugas cukup menjawab sekali, buka atau tutup, lalu semua dokter langsung tercatat.</li>
             <li><b>Pendaftaran dan ganti jadwal kontrol</b> diisi pasien lewat formulir di chat, lalu petugas yang memprosesnya.</li>
             <li><b>Tidak tahu, tidak mengarang:</b> pertanyaan yang belum ada datanya ditawarkan ke petugas, dan HP petugas dikabari.</li>
@@ -1725,7 +1726,8 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
           <h4>Belum termasuk di harga langganan</h4>
           <table class="ck-tabel">
             <tr><td>Saldo AI: balasan bot<span class="rumus">contoh 1.000 balasan = ± Rp 85.000</span></td><td class="angka">umumnya <span style="white-space:nowrap">Rp 75–90</span> / balasan</td></tr>
-            <tr><td>Saldo AI: AI Assistant &amp; baca foto<span class="rumus">dipotong tiap dipakai</span></td><td class="angka">sesuai pemakaian</td></tr>
+            <tr><td>Saldo AI: baca foto pasien<span class="rumus">surat kontrol, rujukan, tiket Mobile JKN</span></td><td class="angka">± <span style="white-space:nowrap">Rp 75</span> / foto</td></tr>
+            <tr><td>Saldo AI: AI Assistant<span class="rumus">dipotong tiap dipakai</span></td><td class="angka">sesuai pemakaian</td></tr>
             <tr><td>Saldo WA: broadcast lewat scan QR<span class="rumus">balasan chat tidak dipotong</span></td><td class="angka">Rp 25 / pesan</td></tr>
             <tr><td>Nomor resmi Meta, tidak wajib<span class="rumus">khusus broadcast, ditambah biaya pesan Meta</span></td><td class="angka">Rp 100.000 / nomor / bulan</td></tr>
           </table>
@@ -1787,7 +1789,7 @@ footer{background:var(--dark);color:rgba(255,255,255,0.45);padding:36px 0}
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Ada masa coba gratis?<span class="faq-chevron">▼</span></button>
           <div class="faq-a">Tidak ada, tetapi tim kami bisa menunjukkan cara kerjanya lewat demo dengan contoh alur di tempat Anda. Kalau cocok, Anda bisa mulai dari paket 30 hari. <a data-wa-link data-wa-text="Halo TeknoMedis, saya ingin melihat demo Poliku." href="https://wa.me/6288211213393?text=Halo%20TeknoMedis%2C%20saya%20ingin%20melihat%20demo%20Poliku." target="_blank" rel="noopener" style="color:var(--ck-tua);font-weight:600">Minta demo lewat WhatsApp</a>.</div></div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Bagaimana dengan data pasien?<span class="faq-chevron">▼</span></button>
-          <div class="faq-a">Data milik Anda dan terpisah dari RS atau klinik lain, disimpan di server di Indonesia. Untuk menyusun balasan, isi pesan pasien diproses penyedia layanan AI yang servernya di luar Indonesia; nama dan nomor rekam medis dari data Anda tidak ikut dikirim, tetapi yang ditulis pasien sendiri di chat ikut terbaca. Datanya tidak dipakai untuk melatih AI. Asisten AI bisa dimatikan kapan saja.</div></div>
+          <div class="faq-a">Data milik Anda dan terpisah dari RS atau klinik lain, disimpan di server di Indonesia. Untuk menyusun balasan, isi pesan dan foto pasien diproses penyedia layanan AI yang servernya di luar Indonesia; nama dan nomor rekam medis dari data Anda tidak ikut dikirim, tetapi yang ditulis atau difoto pasien sendiri di chat ikut terbaca. Datanya tidak dipakai untuk melatih AI. Asisten AI bisa dimatikan kapan saja.</div></div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Bagaimana kalau langganan habis?<span class="faq-chevron">▼</span></button>
           <div class="faq-a">Layanan terkunci sementara: bot, broadcast, dan kiriman data dari SIMRS berhenti, dan tempat Anda tidak muncul di pencarian aplikasi pasien. Datanya masih disimpan 30 hari: begitu diperpanjang, semuanya langsung aktif lagi, dan salinan datanya bisa diminta. Sesudah 30 hari, data dan akunnya dihapus permanen. Kami mengirim email pengingat 14 hari dan 3 hari sebelumnya.</div></div>
       </div>
